@@ -1,4 +1,5 @@
 name: Crowdin / Download translations
+# Upstream-only: the job is gated on github.repository == 'mastodon/mastodon' and is skipped on this fork.
 on:
   schedule:
     - cron: '17 4 * * *' # Every day

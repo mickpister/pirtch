@@ -1,4 +1,5 @@
 name: PR Needs Rebase
+# Upstream-only: the job is gated on github.repository == 'mastodon/mastodon' and is skipped on this fork.
 
 on:
   schedule:
