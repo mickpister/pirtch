@@ -1,7 +1,7 @@
 Authors
 =======
 
-Pirtch is available on [GitHub](https://github.com/mastodon/mastodon)
+Pirtch is available on [GitHub](https://github.com/mickpister/pirtch)
 and provided thanks to the work of the following contributors:
 
 * [Gargron](https://github.com/Gargron)

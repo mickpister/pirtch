@@ -87,7 +87,7 @@ and API docs. Improvements are made via PRs to the [documentation repository].
 [Crowdin]: https://crowdin.com/project/mastodon
 [DEVELOPMENT]: docs/DEVELOPMENT.md
 [documentation repository]: https://github.com/mastodon/documentation
-[GitHub Issues]: https://github.com/mastodon/mastodon/issues
+[GitHub Issues]: https://github.com/mickpister/pirtch/issues
 [keepachangelog]: https://keepachangelog.com/en/1.0.0/
 [Pirtch documentation]: https://docs.joinmastodon.org
 [SECURITY]: SECURITY.md
