@@ -1,4 +1,4 @@
-import ready from '../mastodon/ready';
+import ready from '../pirtch/ready';
 
 ready(() => {
   const image = document.querySelector<HTMLImageElement>('img');

@@ -2,8 +2,8 @@ import { fromJS } from 'immutable';
 
 import type { PartialDeep } from 'type-fest';
 
-import { normalizeStatus } from '@/mastodon/actions/importer/statuses';
-import type { ApiCollectionJSON } from '@/mastodon/api_types/collections';
+import { normalizeStatus } from '@/pirtch/actions/importer/statuses';
+import type { ApiCollectionJSON } from '@/pirtch/api_types/collections';
 import type {
   ApiAudioAttachmentJSON,
   ApiGifvAttachmentJSON,
@@ -11,28 +11,28 @@ import type {
   ApiMediaAttachmentJSON,
   ApiVideoAttachmentJSON,
   BaseApiMediaAttachmentJSON,
-} from '@/mastodon/api_types/media_attachments';
-import type { ApiPollJSON } from '@/mastodon/api_types/polls';
-import type { ApiQuotedStatusJSON } from '@/mastodon/api_types/quotes';
-import type { ApiRelationshipJSON } from '@/mastodon/api_types/relationships';
+} from '@/pirtch/api_types/media_attachments';
+import type { ApiPollJSON } from '@/pirtch/api_types/polls';
+import type { ApiQuotedStatusJSON } from '@/pirtch/api_types/quotes';
+import type { ApiRelationshipJSON } from '@/pirtch/api_types/relationships';
 import type {
   ApiPreviewCardJSON,
   ApiStatusJSON,
-} from '@/mastodon/api_types/statuses';
+} from '@/pirtch/api_types/statuses';
 import type {
   CustomEmojiData,
   UnicodeEmojiData,
-} from '@/mastodon/features/emoji/types';
-import type { AccountShapeFull } from '@/mastodon/models/account';
+} from '@/pirtch/features/emoji/types';
+import type { AccountShapeFull } from '@/pirtch/models/account';
 import {
   accountDefaultValues,
   createAccountFromServerJSON,
-} from '@/mastodon/models/account';
-import type { AnnualReport } from '@/mastodon/models/annual_report';
-import { CustomEmojiFactory } from '@/mastodon/models/custom_emoji';
-import type { Poll } from '@/mastodon/models/poll';
-import type { Status } from '@/mastodon/models/status';
-import type { ApiAccountJSON } from 'mastodon/api_types/accounts';
+} from '@/pirtch/models/account';
+import type { AnnualReport } from '@/pirtch/models/annual_report';
+import { CustomEmojiFactory } from '@/pirtch/models/custom_emoji';
+import type { Poll } from '@/pirtch/models/poll';
+import type { Status } from '@/pirtch/models/status';
+import type { ApiAccountJSON } from 'pirtch/api_types/accounts';
 
 /**
  * Naming conventions for factories:

@@ -130,7 +130,7 @@ es-AR:
         admin/accounts: Administración de cuentas
         admin/all: Todas las funciones administrativas
         admin/reports: Administración de denuncias
-        all: Acceso total a tu cuenta de Mastodon
+        all: Acceso total a tu cuenta de Pirtch
         blocks: Bloqueos
         bookmarks: Marcadores
         conversations: Conversaciones
@@ -143,7 +143,7 @@ es-AR:
         media: Adjuntos de medios
         mutes: Silenciados
         notifications: Notificaciones
-        profile: Tu perfil de Mastodon
+        profile: Tu perfil de Pirtch
         push: Notificaciones push
         reports: Denuncias
         search: Buscar

@@ -88,12 +88,12 @@ RSpec.describe 'credentials API' do
 
     context 'when limited federation mode is enabled' do
       around do |example|
-        original = Rails.configuration.x.mastodon.limited_federation_mode
-        Rails.configuration.x.mastodon.limited_federation_mode = true
+        original = Rails.configuration.x.pirtch.limited_federation_mode
+        Rails.configuration.x.pirtch.limited_federation_mode = true
 
         example.run
 
-        Rails.configuration.x.mastodon.limited_federation_mode = original
+        Rails.configuration.x.pirtch.limited_federation_mode = original
       end
 
       it_behaves_like 'common behavior'

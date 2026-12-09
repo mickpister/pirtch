@@ -1,7 +1,7 @@
 # frozen_string_literal: true
 
 module SystemHelpers
-  FRONTEND_TRANSLATIONS = JSON.parse Rails.root.join('app', 'javascript', 'mastodon', 'locales', 'en.json').read
+  FRONTEND_TRANSLATIONS = JSON.parse Rails.root.join('app', 'javascript', 'pirtch', 'locales', 'en.json').read
 
   def submit_button
     I18n.t('generic.save_changes')

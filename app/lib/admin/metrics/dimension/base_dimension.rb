@@ -82,6 +82,6 @@ class Admin::Metrics::Dimension::BaseDimension
   end
 
   def snowflake_id(datetime)
-    Mastodon::Snowflake.id_at(datetime, with_random: false)
+    Pirtch::Snowflake.id_at(datetime, with_random: false)
   end
 end

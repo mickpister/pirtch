@@ -201,7 +201,7 @@ RSpec.describe 'The /.well-known/webfinger endpoint' do
 
     context 'with limited federation mode' do
       before do
-        allow(Rails.configuration.x.mastodon).to receive(:limited_federation_mode).and_return(true)
+        allow(Rails.configuration.x.pirtch).to receive(:limited_federation_mode).and_return(true)
       end
 
       it 'does not return avatar in response' do

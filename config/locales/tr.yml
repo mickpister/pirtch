@@ -1,11 +1,11 @@
 ---
 tr:
   about:
-    about_mastodon_html: 'Geleceğin sosyal ağı: Reklam yok, kurumsal gözetim yok, etik tasarım ve merkeziyetsizlik! Mastodon ile verilerinizin sahibi olun!'
+    about_pirtch_html: 'Geleceğin sosyal ağı: Reklam yok, kurumsal gözetim yok, etik tasarım ve merkeziyetsizlik! Pirtch ile verilerinizin sahibi olun!'
     contact_missing: Ayarlanmadı
     contact_unavailable: Bulunamadı
-    default_thumbnail_description: İki gülümseyen (fil gibi görünen) çizgi film mastodonu aralarında bir kağıt uçak atıp tutuyorlar. Etraflarını parlak mavi bir gökyüzü ve üzerinde ağaçlar ile başka mastodonlar bulunan süzülen gezegenler çevreliyor.
-    hosted_on: Mastodon %{domain} üzerinde barındırılıyor
+    default_thumbnail_description: İki gülümseyen (fil gibi görünen) çizgi film pirtchu aralarında bir kağıt uçak atıp tutuyorlar. Etraflarını parlak mavi bir gökyüzü ve üzerinde ağaçlar ile başka pirtchlar bulunan süzülen gezegenler çevreliyor.
+    hosted_on: Pirtch %{domain} üzerinde barındırılıyor
     title: Hakkında
   accounts:
     api_errors:
@@ -623,7 +623,7 @@ tr:
       index:
         disabled:
           cannot_be_enabled: Teknik hizmet sağlayıcınız sunucunuz için bu özelliği etkinleştirmedi.
-          description: Bu özellik, belirlenen hesapların profillerine bir widget eklemesine olanak tanıyarak, Mastodon hesabı olmayan ziyaretçilerin bu hesapların gönderilerini e-posta yoluyla alabilmesini sağlar.
+          description: Bu özellik, belirlenen hesapların profillerine bir widget eklemesine olanak tanıyarak, Pirtch hesabı olmayan ziyaretçilerin bu hesapların gönderilerini e-posta yoluyla alabilmesini sağlar.
           get_started: Başlayın
         lead: Ziyaretçilerin bu sunucudaki özel hesaplardan e-posta yoluyla gönderileri almasına izin verin.
         title: E-posta bültenleri
@@ -1037,7 +1037,7 @@ tr:
         moderation: Denetim
         special: Özel
       delete: Sil
-      description_html: "<strong>Kullanıcı rolleri</strong> ile, kullanıcılarınızın Mastodon'un hangi işlevlerine ve alanlarına erişebileceğini düzenleyebilirsiniz."
+      description_html: "<strong>Kullanıcı rolleri</strong> ile, kullanıcılarınızın Pirtch'un hangi işlevlerine ve alanlarına erişebileceğini düzenleyebilirsiniz."
       edit: "'%{name}' rolünü düzenle"
       everyone: Varsayılan izinler
       everyone_full_description_html: Bu, herhangi bir rol atanmamış olanlar da olmak üzere <strong>tüm kullanıcıları</strong> etkileyen <strong>temel rol</strong>dür. Diğer tüm roller izinleri bu rolden alıyorlar.
@@ -1146,7 +1146,7 @@ tr:
               cluster_health_red_html: Elasticsearch kümesi sağlıklı değil (kırmızı durum), arama özellikleri mevcut değil
               cluster_health_yellow_html: Elasticsearch kümesi sağlıklı değil (sarı durum); bunun nedenini araştırmak isteyebilirsiniz
               index_mismatch_html: Elasticsearch dizin eşlemeleri güncel değil. Lütfen <code>tootctl search deploy --only=%{mismatched_indexes_str}</code> komutunu çalıştırın
-              preset_html: Elasticsearch kümenizde birden fazla düğüm var, ancak Mastodon onları kullanacak şekilde yapılandırılmamış
+              preset_html: Elasticsearch kümenizde birden fazla düğüm var, ancak Pirtch onları kullanacak şekilde yapılandırılmamış
               preset_single_node_html: Elasticsearch kümenizde yalnızca bir düğüm var; <code>ES_PRESET</code> değeri <code>single_node_cluster</code> olarak ayarlanmalıdır
               reset_chewy_html: Elasticsearch sistem indeksi, bir ayar değişikliği nedeniyle güncelliğini yitirmiş. Lütfen <code>tootctl search deploy --reset-chewy</code> komutunu çalıştırın
               running_check_html: Elasticsearch'e bağlanılamıyor. Çalıştığından emin olun veya tam metin aramayı devre dışı bırakın
@@ -1198,13 +1198,13 @@ tr:
           error:
             title: Yazılım güncellemeleri denetlenirken bir hata oluştu
           ok:
-            title: Mastodon sunucunuz güncel
+            title: Pirtch sunucunuz güncel
           pending:
             lead:
-              patch_html: Mastodon için bir hata düzeltme güncellemesi var
-              regular_html: Yeni bir Mastodon sürümü var
-              urgent_html: Kritik bir Mastodon güncellemesi var, lütfen en kısa sürede güncelleyin
-            title: Mastodon sunucunuzu güncelleyin
+              patch_html: Pirtch için bir hata düzeltme güncellemesi var
+              regular_html: Yeni bir Pirtch sürümü var
+              urgent_html: Kritik bir Pirtch güncellemesi var, lütfen en kısa sürede güncelleyin
+            title: Pirtch sunucunuzu güncelleyin
           running:
             title: Sunucu herhangi bir bekleyen yazılım güncellemesi olup olmadığını denetliyor
           unprocessed:
@@ -1226,30 +1226,30 @@ tr:
         rules_hint: Kullanıcılarınızın uyması beklenen kurallar için özel bir alan var.
         title: Hakkında
       allow_referrer_origin:
-        desc: Kullanıcılarınız harici sitelere giden bağlantılara tıkladığında, tarayıcıları Mastodon sunucunuzun adresini yönlendiren olarak gönderebilir. Bu, kullanıcılarınızı benzersiz bir şekilde tanımlayacaksa, örneğin bu kişisel bir Mastodon sunucusuysa, bunu devre dışı bırakın.
-        title: Harici sitelerin Mastodon sunucunuzu bir trafik kaynağı olarak görmesine izin verin
+        desc: Kullanıcılarınız harici sitelere giden bağlantılara tıkladığında, tarayıcıları Pirtch sunucunuzun adresini yönlendiren olarak gönderebilir. Bu, kullanıcılarınızı benzersiz bir şekilde tanımlayacaksa, örneğin bu kişisel bir Pirtch sunucusuysa, bunu devre dışı bırakın.
+        title: Harici sitelerin Pirtch sunucunuzu bir trafik kaynağı olarak görmesine izin verin
       appearance:
-        preamble: Mastodon'un web arayüzünü düzenleyin.
+        preamble: Pirtch'un web arayüzünü düzenleyin.
         title: Görünüm
       branding:
-        preamble: Sunucunuzun markalaşması ağdaki diğer sunuculardan farklıdır. Bu bilgiler Mastodon'un web arayüzü, doğal uygulamalar, diğer sitelerdeki ve ileti uygulamalarındaki bağlantı önizlemeleri, vb. gibi çeşitli ortamlarda görüntülenebilir. Bu nedenle bu bilgiyi açık, kısa ve özlü tutmak en iyisidir.
+        preamble: Sunucunuzun markalaşması ağdaki diğer sunuculardan farklıdır. Bu bilgiler Pirtch'un web arayüzü, doğal uygulamalar, diğer sitelerdeki ve ileti uygulamalarındaki bağlantı önizlemeleri, vb. gibi çeşitli ortamlarda görüntülenebilir. Bu nedenle bu bilgiyi açık, kısa ve özlü tutmak en iyisidir.
         title: Marka
       captcha_enabled:
         desc_html: Bu, güvenlik ve gizlilikle ilgili bir endişe kaynağı olabilecek hCaptcha'nın harici komut dosyalarına dayanır. Ayrıca <strong>bu, kayıt sürecini bazı (özellikle engelli) kişiler için önemli ölçüde daha az erişilebilir hale getirebilir</strong>. Bu nedenlerle, lütfen onaya dayalı veya davete dayalı kayıt gibi alternatif önlemleri göz önünde bulundurun.
         title: Yeni kullanıcıların hesaplarını doğrulamaları için bir CAPTCHA çözmelerini gerektir
       content_retention:
         danger_zone: Tehlikeli bölge
-        preamble: Kullanıcıların ürettiği içeriğin Mastodon'da nasıl saklanacağını denetleyin.
+        preamble: Kullanıcıların ürettiği içeriğin Pirtch'da nasıl saklanacağını denetleyin.
         title: İçerik saklama
       crawlers:
-        preamble: Arama motoru tarayıcıları gibi (uygun davranış sergileyen) botların Mastodon sunucunuzla nasıl etkileşime girebileceğini kontrol edin. Kötü niyetli botlar bu ayarları göz ardı edebilir ve ağ düzeyinde engellenmeleri gerekir.
+        preamble: Arama motoru tarayıcıları gibi (uygun davranış sergileyen) botların Pirtch sunucunuzla nasıl etkileşime girebileceğini kontrol edin. Kötü niyetli botlar bu ayarları göz ardı edebilir ve ağ düzeyinde engellenmeleri gerekir.
         title: Arama motoru tarayıcıları kontrolleri
       default_noindex:
         desc_html: Bu ayarı kendileri değiştirmeyen tüm kullanıcıları etkiler
         title: Varsayılan olarak kullanıcıları arama motoru indekslemesinin dışında tut
       discovery:
         follow_recommendations: Takip önerileri
-        preamble: İlginç içeriği gezinmek, Mastodon'da kimseyi tanımayan yeni kullanıcıları alıştırmak için oldukça etkilidir. Sunucunuzdaki çeşitli keşif özelliklerinin nasıl çalıştığını denetleyin.
+        preamble: İlginç içeriği gezinmek, Pirtch'da kimseyi tanımayan yeni kullanıcıları alıştırmak için oldukça etkilidir. Sunucunuzdaki çeşitli keşif özelliklerinin nasıl çalıştığını denetleyin.
         profile_directory: Profil dizini
         public_timelines: Genel zaman çizelgeleri
         title: Keşfet
@@ -1265,7 +1265,7 @@ tr:
           description: Sunucunuzun, https://joinmastodon.org/servers adresinde yer alan gibi sunucu dizinlerinde listelenmesine izin verin.
           title: Sunucunuzu sunucu dizinine ekleyin
         opt_in_server_recommendation:
-          description: Resmi Mastodon istemcileri gibi uygulamalarda, kayıt sırasında sunucunuzun önerilmesine izin verin.
+          description: Resmi Pirtch istemcileri gibi uygulamalarda, kayıt sırasında sunucunuzun önerilmesine izin verin.
           title: Sunucunuzu sunucu önerilerine ekleyin
         preamble: Sunucunuzla ilgili bilgilerin diğer hizmetlerle ne ölçüde paylaşılacağını ve sunucunuzun ne kadar kolay bulunabilir olacağını kontrol edin.
         privacy: Gizlilik
@@ -1317,7 +1317,7 @@ tr:
     skip_to_content: İçeriğe atla
     software_updates:
       critical_update: Kritik — lütfen hemen güncelleyin
-      description: Son düzeltme ve özelliklerden yararlanmak için Mastodon kurulumunu güncel tutmanızı öneriyoruz. Üstelik güvenlik sorunlarından kaçınmak için Mastodon'u zamanında güncellemek kritiktir. Bu nedenlerle Mastodon her 30 dakikada bir güncellemeleri denetler ve e-posta bildirim seçeneğinize göre size haber verir.
+      description: Son düzeltme ve özelliklerden yararlanmak için Pirtch kurulumunu güncel tutmanızı öneriyoruz. Üstelik güvenlik sorunlarından kaçınmak için Pirtch'u zamanında güncellemek kritiktir. Bu nedenlerle Pirtch her 30 dakikada bir güncellemeleri denetler ve e-posta bildirim seçeneğinize göre size haber verir.
       documentation_link: Daha fazlası
       nearing_eol: Şu anda kullandığınız sürümün desteği %{date} tarihinde sona erecektir; lütfen güncellemeyi düşünün.
       release_notes: Sürüm notları
@@ -1544,7 +1544,7 @@ tr:
     webhooks:
       add_new: Uç nokta ekle
       delete: Sil
-      description_html: Bir <strong>web kancası</strong> Mastodon'un, uygulamanızda seçili olaylar hakkında <strong>gerçek zamanlı bildirimler</strong> göndermesini sağlar, böylece uygulamanız <strong>otomatik olarak tepkileri tetikleyebilir</strong>.
+      description_html: Bir <strong>web kancası</strong> Pirtch'un, uygulamanızda seçili olaylar hakkında <strong>gerçek zamanlı bildirimler</strong> göndermesini sağlar, böylece uygulamanız <strong>otomatik olarak tepkileri tetikleyebilir</strong>.
       disable: Devre dışı bırak
       disabled: Devre dışı
       edit: Uç nokta düzenle
@@ -1566,14 +1566,14 @@ tr:
       body: Son zamanlardaki denetçi faaliyeti eksikliğinden dolayı, %{instance} üzerindeki kayıtlar, %{instance} sunucusunun olası kötü aktörler tarafından bir platform olarak kullanımını engellemek için otomatik olarak elle onay gerektirecek şekilde değiştirilmiştir. İstediğiniz zaman açık kayıtlara çevirebilirsiniz.
       subject: "%{instance} üzerindeki kayıtlar otomatik olarak onay gerektirecek şekilde değiştirilmiştir"
     end_of_support_out_of_support_warning:
-      body: Sunucunuzda şu anda kullanılan Mastodon sürümü artık desteklenmiyor. En kısa zamanda güncelleme yapmanızı öneririz!
-      subject: "%{instance} üzerinde kullanılan Mastodon %{branch} artık desteklenmiyor!"
+      body: Sunucunuzda şu anda kullanılan Pirtch sürümü artık desteklenmiyor. En kısa zamanda güncelleme yapmanızı öneririz!
+      subject: "%{instance} üzerinde kullanılan Pirtch %{branch} artık desteklenmiyor!"
     end_of_support_three_months_warning:
-      body: Sunucunuzda şu anda kullanılmakta olan Mastodon sürümü, 3 ay sonra desteklenmeyecek. İsterseniz, önceden daha yeni bir dala güncelleme yapabilirsiniz.
-      subject: "%{instance} üzerinde kullanılan Mastodon %{branch} desteği 3 ay sonra sona erecek."
+      body: Sunucunuzda şu anda kullanılmakta olan Pirtch sürümü, 3 ay sonra desteklenmeyecek. İsterseniz, önceden daha yeni bir dala güncelleme yapabilirsiniz.
+      subject: "%{instance} üzerinde kullanılan Pirtch %{branch} desteği 3 ay sonra sona erecek."
     end_of_support_two_weeks_warning:
-      body: Sunucunuzda şu anda kullanılmakta olan Mastodon sürümü, 2 hafta sonra desteklenmeyecek. Zamanında daha yeni bir dala geçmenizi öneririz.
-      subject: "%{instance} üzerinde kullanılan Mastodon %{branch} desteği 2 hafta sonra sona erecek."
+      body: Sunucunuzda şu anda kullanılmakta olan Pirtch sürümü, 2 hafta sonra desteklenmeyecek. Zamanında daha yeni bir dala geçmenizi öneririz.
+      subject: "%{instance} üzerinde kullanılan Pirtch %{branch} desteği 2 hafta sonra sona erecek."
     new_appeal:
       actions:
         delete_statuses: gönderilerini silme
@@ -1587,8 +1587,8 @@ tr:
       next_steps: Yönetim kararını geri almak için itirazı onaylayabilir veya itirazı görmezden gelebilirsiniz.
       subject: "%{username}, %{instance} hakkındaki bir yönetim kararına itiraz ediyor"
     new_critical_software_updates:
-      body: Mastodon'un yeni kritik sürümleri yayınlandı, en kısa sürede güncellemek isteyebilirsiniz!
-      subject: "%{instance} için kritik Mastodon güncellemeleri mevcut!"
+      body: Pirtch'un yeni kritik sürümleri yayınlandı, en kısa sürede güncellemek isteyebilirsiniz!
+      subject: "%{instance} için kritik Pirtch güncellemeleri mevcut!"
     new_moderation_suggestions:
       body: Sunucunuzun abone olduğu denetim listelerinde yeni öneriler yayınlandı.
       subject: "%{instance}'da yeni denetim önerileri mevcut!"
@@ -1603,8 +1603,8 @@ tr:
       body_remote: "%{domain} alan adından birisi %{target} kişisini bildirdi"
       subject: "%{instance} için yeni şikayet (#%{id})"
     new_software_updates:
-      body: Yeni Mastodon sürümleri yayınlandı, güncellemek isteyebilirsiniz!
-      subject: "%{instance} için yeni Mastodon sürümleri mevcut!"
+      body: Yeni Pirtch sürümleri yayınlandı, güncellemek isteyebilirsiniz!
+      subject: "%{instance} için yeni Pirtch sürümleri mevcut!"
     new_trends:
       body: 'Aşağıdaki öğeler herkese açık olarak gösterilmeden önce gözden geçirilmelidir:'
       new_trending_links:
@@ -1627,7 +1627,7 @@ tr:
     boosting_preferences: Öne çıkarma seçenekleri
     boosting_preferences_info_html: "<strong>İpucu:</strong> Ayarlardan bağımsız olarak, %{icon} Öne Çıkar simgesine <kbd>Shift</kbd> + <kbd>Tıklama</kbd> uygulandığından öne çıkarma hemen gerçekleştirilir."
     localization:
-      body: Mastodon, gönüllüler tarafından çevrilmektedir.
+      body: Pirtch, gönüllüler tarafından çevrilmektedir.
       guide_link: https://crowdin.com/project/mastodon
       guide_link_text: Herkes katkıda bulunabilir.
     sensitive_content: Hassas içerik
@@ -1665,9 +1665,9 @@ tr:
     delete_account: Hesabı sil
     delete_account_html: Hesabını silmek istersen, <a href="%{path}">buradan devam edebilirsin</a>. Onay istenir.
     description:
-      prefix_invited_by_user: "@%{name} sizi bu Mastodon sunucusuna katılmaya davet ediyor!"
-      prefix_sign_up: Bugün Mastodon'a kaydolun!
-      suffix: Bir hesapla, kişileri takip edebilir, güncellemeler gönderebilir, herhangi bir Mastodon sunucusundan kullanıcılarla mesaj alışverişinde bulunabilir ve daha birçok şey yapabilirsin!
+      prefix_invited_by_user: "@%{name} sizi bu Pirtch sunucusuna katılmaya davet ediyor!"
+      prefix_sign_up: Bugün Pirtch'a kaydolun!
+      suffix: Bir hesapla, kişileri takip edebilir, güncellemeler gönderebilir, herhangi bir Pirtch sunucusundan kullanıcılarla mesaj alışverişinde bulunabilir ve daha birçok şey yapabilirsin!
     didnt_get_confirmation: Onaylama bağlantısını almadınız mı?
     dont_have_your_security_key: Güvenlik anahtarınız yok mu?
     forgot_password: Parolanızı mı unuttunuz?
@@ -1707,8 +1707,8 @@ tr:
     setup:
       correct_email: Doğru adres
       email_below_hint_html: İstenmeyenler dizininize bakın veya başka bir onay bağlantısı isteyin. Eğer yanlışsa e-posta adresinizi de düzeltebilirsiniz.
-      email_settings_hint_html: Mastodon kullanmaya başlamak %{email} adresine gönderdiğimiz bağlantıya tıklayın. Sizi burada bekliyoruz.
-      email_settings_hint_wait_html: Başvurunuz inceleniyor. Yakında %{email} adresine bir e-posta alacaksınız. E-postayı aldığınızda, bağlantıya tıklayarak Mastodon'u kullanmaya başlayabilirsiniz. Biz buradayız, bekliyoruz.
+      email_settings_hint_html: Pirtch kullanmaya başlamak %{email} adresine gönderdiğimiz bağlantıya tıklayın. Sizi burada bekliyoruz.
+      email_settings_hint_wait_html: Başvurunuz inceleniyor. Yakında %{email} adresine bir e-posta alacaksınız. E-postayı aldığınızda, bağlantıya tıklayarak Pirtch'u kullanmaya başlayabilirsiniz. Biz buradayız, bekliyoruz.
       link_not_received: Bağlantı gelmedi mi?
       new_confirmation_instructions_sent: Birkaç dakika içerisinde onaylama bağlantısını içeren yeni bir e-posta alacaksınız!
       title: Gelen kutunuzu kontrol edin
@@ -1720,7 +1720,7 @@ tr:
       title: "%{domain} giriş yapın"
     sign_up:
       manual_review: "%{domain} kayıtları denetçiler tarafından manuel olarak inceleniyor. Kaydınızı işlememizi kolaylaştırmak için kendiniz ve %{domain} sunucusundan neden hesap istediğiniz hakkında biraz bilgi verin."
-      preamble: Bu Mastodon sunucusu üzerinden bir hesap ile fediverseteki herhangi bir kişiyi, hangi sunucuda olursa olsun, takip edebilirsiniz.
+      preamble: Bu Pirtch sunucusu üzerinden bir hesap ile fediverseteki herhangi bir kişiyi, hangi sunucuda olursa olsun, takip edebilirsiniz.
       title: "%{domain} için kurulumunuzu yapalım."
     status:
       account_status: Hesap durumu
@@ -1736,7 +1736,7 @@ tr:
     user_privacy_agreement_html: <a href="%{privacy_policy_path}" target="_blank">Gizlilik politikasını</a> okudum ve kabul ettim
   author_attribution:
     example_title: Örnek metin
-    hint_html: Mastodon dışında haber veya günlük yazıları mı yazıyorsunuz? Bu yazılar Mastodon'da paylaşıldığında size nasıl atıf yapılacağını denetleyin.
+    hint_html: Pirtch dışında haber veya günlük yazıları mı yazıyorsunuz? Bu yazılar Pirtch'da paylaşıldığında size nasıl atıf yapılacağını denetleyin.
     instructions: 'Bu kodun yazınızın HTML''sinde olduğundan emin olun:'
     more_from_html: "%{name} kişisinden daha fazlası"
     s_blog: "%{name} kişisinin Günlüğü"
@@ -1844,9 +1844,9 @@ tr:
       subject: E-posta adresinizi onaylayın
       title: "%{name} kişisinden e-posta güncellemeleri alınsın mı?"
     notification:
-      create_account: Bir Mastodon hesabı oluşturun
+      create_account: Bir Pirtch hesabı oluşturun
       footer:
-        privacy_html: E-postalar Mastodon destekli %{domain} sunucusundan gönderilmektedir. Bu sunucunun kişisel verilerinizi nasıl işlediğini öğrenmek için <a href="%{privacy_policy_path}">Gizlilik Politikası</a> sayfasına bakabilirsiniz.
+        privacy_html: E-postalar Pirtch destekli %{domain} sunucusundan gönderilmektedir. Bu sunucunun kişisel verilerinizi nasıl işlediğini öğrenmek için <a href="%{privacy_policy_path}">Gizlilik Politikası</a> sayfasına bakabilirsiniz.
         reason_for_email_html: Bu e-postayı, %{name}'den e-posta güncellemelerini almayı seçtiğiniz için alıyorsunuz. Bu e-postaları almak istemiyor musunuz? <a href="%{unsubscribe_path}">Aboneliği iptal edebilirsiniz</a>
       interact_with_this_post:
         one: Bu gönderiyle etkileşim kurun ve benzer içerikleri keşfedin.
@@ -1889,7 +1889,7 @@ tr:
       title: Bu sayfa doğru değil
     '503': Geçici sunucu hatası nedeniyle sayfa görüntülenemedi.
     go_home: Ana sayfaya git
-    noscript_html: Mastodon web uygulamasını kullanmak için lütfen JavaScript'i etkinleştirin. Alternatif olarak, platformunuz için Mastodon <a href="%{apps_path}">yerel uygulamalardan</a> birini deneyin.
+    noscript_html: Pirtch web uygulamasını kullanmak için lütfen JavaScript'i etkinleştirin. Alternatif olarak, platformunuz için Pirtch <a href="%{apps_path}">yerel uygulamalardan</a> birini deneyin.
   existing_username_validator:
     not_found: bu kullanıcı adına sahip yerel bir kullanıcı bulunamadı
     not_found_multiple: "%{usernames} bulunamadı"
@@ -2177,10 +2177,10 @@ tr:
     collection_update:
       title_html: "%{name} içinde bulunduğunuz bir koleksiyonu güncelledi"
     generic:
-      sign_in: Mastodon web uygulamasını kullanmak için oturum açın
-      summary_html: Şu anda Mastodon'un en son sürümünü desteklemeyen bir uygulamayı kullanıyorsunuz. Tüm özelliklerden yararlanmak için %{link} adresini ziyaret edin.
+      sign_in: Pirtch web uygulamasını kullanmak için oturum açın
+      summary_html: Şu anda Pirtch'un en son sürümünü desteklemeyen bir uygulamayı kullanıyorsunuz. Tüm özelliklerden yararlanmak için %{link} adresini ziyaret edin.
     moderation_warning:
-      summary_html: Şu anda Mastodon'un en son sürümünü desteklemeyen bir uygulamayı kullanıyorsunuz. %{link}.
+      summary_html: Şu anda Pirtch'un en son sürümünü desteklemeyen bir uygulamayı kullanıyorsunuz. %{link}.
       title: Hesabınız bir denetim uyarısı aldı.
     severed_relationships:
       summary_html: "%{from} adresinden bir yönetici, %{target} hesabını askıya aldı; bu nedenle artık bu hesaptan güncellemeler alamayacak ve bu hesapla etkileşimde bulunamayacaksınız. Kaybedilen ilişkilerin listesini görmek için %{link} adresine tıklayın."
@@ -2281,15 +2281,15 @@ tr:
     public_timelines: Genel zaman çizelgeleri
   privacy:
     email_subscriptions: Gönderileri e-posta ile gönder
-    email_subscriptions_hint_html: Profilinize oturumu kapatmış kullanıcılara gösterilecek bir e-posta kayıt formu ekleyin. Ziyaretçiler e-posta adreslerini girip abonelik isteğinde bulunduklarında, Mastodon kamuya açık gönderilerinizle ilgili güncellemeleri e-posta yoluyla gönderecektir.
-    hint_html: "<strong>Profilinizin ve gönderilerinizin nasıl bulunmasını istediğinizi yapılandırın.</strong> Mastodon'daki çeşitli özellik etkinleştirildiklerinde çok daha geniş bir izleyici kitlesine ulaşmanıza yardımcı olabilir. Durumunuza uyup uymadığını anlamak için bu ayarlara bir göz atın."
+    email_subscriptions_hint_html: Profilinize oturumu kapatmış kullanıcılara gösterilecek bir e-posta kayıt formu ekleyin. Ziyaretçiler e-posta adreslerini girip abonelik isteğinde bulunduklarında, Pirtch kamuya açık gönderilerinizle ilgili güncellemeleri e-posta yoluyla gönderecektir.
+    hint_html: "<strong>Profilinizin ve gönderilerinizin nasıl bulunmasını istediğinizi yapılandırın.</strong> Pirtch'daki çeşitli özellik etkinleştirildiklerinde çok daha geniş bir izleyici kitlesine ulaşmanıza yardımcı olabilir. Durumunuza uyup uymadığını anlamak için bu ayarlara bir göz atın."
     privacy: Gizlilik
     privacy_hint_html: Başkalarına ne kadar bilgi göstermek istediğinizi denetleyin. İnsanlar ilginç profilleri ve havalı uygulamaları diğer kişilerin takiplerine ve gönderileri paylaştıkları uygulamalara bakarak keşfederler, ama belki de gizli tutmak isteyebilirsiniz.
     reach: Erişim
     reach_hint_html: Yeni insanlar tarafından ne kadar keşfedilmek ve takip edilmek istediğinizi denetleyin. Gönderilerinizin Keşfet ekranında görüntülenmesini istiyor musunuz? Başkalarının takip önerileri listesinde görünmek istiyor musunuz? Tüm yeni takipçileri otomatik olarak kabul etmek mi yoksa her bir istek üzerinden ayrıntılı denetim mi istiyorsunuz?
     relays_hint_html: Ayrıca, genel yayınlarınızı fediverse genelinde daha da geniş bir kitleye ulaştıran önceden yapılandırılmış aktarıcılara katılmayı da tercih edebilirsiniz.
     search: Ara
-    search_hint_html: Nasıl bulunmak istediğinizi denetleyin. Herkese açık gönderileriniz aracılığıyla daha fazla insanın sizi bulmasını istiyor musunuz? Mastodon dışındaki kişilerin webte arama yaptığında profilinizi bulmasını istiyor musunuz? Tüm arama motorlarından tamamen çıkmanın herkese açık bilgiler için garanti olmadığını lütfen unutmayın.
+    search_hint_html: Nasıl bulunmak istediğinizi denetleyin. Herkese açık gönderileriniz aracılığıyla daha fazla insanın sizi bulmasını istiyor musunuz? Pirtch dışındaki kişilerin webte arama yaptığında profilinizi bulmasını istiyor musunuz? Tüm arama motorlarından tamamen çıkmanın herkese açık bilgiler için garanti olmadığını lütfen unutmayın.
     title: Gizlilik ve erişim
     view_relays: Aktarıcılarınızı yönetin
   privacy_policy:
@@ -2374,7 +2374,7 @@ tr:
     current_session: Geçerli oturum
     date: Tarih
     description: "%{platform} - %{browser}"
-    explanation: Bunlar, Mastodon hesabınızda şu anda oturum açmış web tarayıcılarıdır.
+    explanation: Bunlar, Pirtch hesabınızda şu anda oturum açmış web tarayıcılarıdır.
     ip: IP
     platforms:
       adobe_air: Adobe Air
@@ -2400,7 +2400,7 @@ tr:
     aliases: Hesap takma adları
     appearance: Görünüm
     authorized_apps: Yetkili uygulamalar
-    back: Mastodon'a geri dön
+    back: Pirtch'a geri dön
     development: Geliştirme
     edit_profile: Profili düzenle
     export: Dışa Aktar
@@ -2474,9 +2474,9 @@ tr:
       direct: Özel değini
       private: Sadece takipçiler
       public: Herkese açık
-      public_long: Mastodon'da olan olmayan herkes
+      public_long: Pirtch'da olan olmayan herkes
       unlisted: Sessizce herkese açık
-      unlisted_long: Mastodon arama sonuçlarında, öne çıkanlarda ve herkese açık zaman çizelgesinde gizli
+      unlisted_long: Pirtch arama sonuçlarında, öne çıkanlarda ve herkese açık zaman çizelgesinde gizli
   statuses_cleanup:
     enabled: Eski gönderileri otomatik olarak sil
     enabled_hint: Belirli bir zaman eşiğine ulaşan eski gönderilerinizi, aşağıdaki istisnalara uymadıkları sürece otomatik olarak siler
@@ -2527,7 +2527,7 @@ tr:
     review_link: Hizmet şartlarını incele
     title: "%{domain} adresindeki hizmet şartları değişiyor"
   themes:
-    default: Mastodon
+    default: Pirtch
   time:
     formats:
       default: "%d %b %Y %H:%M"
@@ -2553,7 +2553,7 @@ tr:
     recovery_codes_regenerated: Kurtarma kodları başarıyla yeniden oluşturuldu
     recovery_instructions_html: 'Eğer telefonunuza erişiminizi kaybederseniz, aşağıdaki kurtarma kodlarından birini kullanarak hesabınıza giriş yapabilirsiniz. <strong>Kurtarma kodlarınızı güvenli halde tutunuz.</strong> Örneğin: kodların çıktısını alıp diğer önemli belgeleriniz ile birlikte saklayabilirsiniz.'
     resume_app_authorization: Uygulama yetkilendirmeyi sürdür
-    role_requirement: "%{domain} Mastodon'u kullanabilmeniz için İki Aşamalı Kimlik Doğrulama'yı ayarlamanızı gerektirir."
+    role_requirement: "%{domain} Pirtch'u kullanabilmeniz için İki Aşamalı Kimlik Doğrulama'yı ayarlamanızı gerektirir."
     webauthn: Güvenlik anahtarları
   unsubscriptions:
     create:
@@ -2562,7 +2562,7 @@ tr:
         confirmation_html: "%{name} kişisinden artık e-posta almayacaksınız."
       title: Abonelikten ayrıldınız
       user:
-        confirmation_html: Artık %{domain} adresindeki Mastodon'dan %{type} almayacaksınız.
+        confirmation_html: Artık %{domain} adresindeki Pirtch'dan %{type} almayacaksınız.
     notification_emails:
       favourite: öne çıkanlar bildirim e-postaları
       follow: takip bildirim e-postaları
@@ -2575,7 +2575,7 @@ tr:
         confirmation_html: Bu hesap yeni gönderiler yayınladığında e-posta almayacaksınız.
         title: "%{name} kişisinin aboneliğinden ayrıl?"
       user:
-        confirmation_html: "%{domain} adresindeki Mastodon'dan artık %{type} almayacaksınız."
+        confirmation_html: "%{domain} adresindeki Pirtch'dan artık %{type} almayacaksınız."
         title: "%{type} aboneliğinden çıkılsın mı?"
   user_mailer:
     announcement_published:
@@ -2594,7 +2594,7 @@ tr:
       subtitle: İtirazınız reddedildi.
       title: İtiraz reddedildi
     backup_ready:
-      explanation: Mastodon hesabınız tam bir yedeğini istediniz.
+      explanation: Pirtch hesabınız tam bir yedeğini istediniz.
       extra: Şimdi indirebilirsiniz!
       subject: Arşiviniz indirilmeye hazır
       title: Arşiv paketlemesi
@@ -2663,7 +2663,7 @@ tr:
       apps_android_action: Google Play'den edinin
       apps_ios_action: App Store'dan İndirin
       apps_step: Resmi uygulamalarımızı indirin.
-      apps_title: Mastodon uygulamaları
+      apps_title: Pirtch uygulamaları
       checklist_subtitle: 'Bu yeni sosyal sınırda başlamanızı sağlar:'
       checklist_title: Hoşgeldiniz Yapılacaklar Listesi
       edit_profile_action: Kişiselleştir
@@ -2671,13 +2671,13 @@ tr:
       edit_profile_title: Profilinizi kişiselleştirin
       explanation: İşte sana başlangıç için birkaç ipucu
       feature_action: Daha fazlası
-      feature_audience: Mastodon, hedef kitlenizi aracılar olmadan yönetmeniz için size eşsiz bir olanak sağlar. Kendi altyapınızda barındırdığınız Mastodon sunucusu, çevrimiçi olarak başka bir Mastodon sunucusundan takip etmenizi ve takip edilmenizi sağlar ve sizden başka kimsenin kontrolü altında değildir.
+      feature_audience: Pirtch, hedef kitlenizi aracılar olmadan yönetmeniz için size eşsiz bir olanak sağlar. Kendi altyapınızda barındırdığınız Pirtch sunucusu, çevrimiçi olarak başka bir Pirtch sunucusundan takip etmenizi ve takip edilmenizi sağlar ve sizden başka kimsenin kontrolü altında değildir.
       feature_audience_title: Kitlenizi güvenle oluşturun
-      feature_control: Ana akışınızda ne görmek istediğinizi en iyi siz biliyorsunuz. Algoritma veya zamanınızı harcayan reklamlar yok. Tek bir hesapla herhangi bir Mastodon sunucusunda olan bir kimseyi takip edin ve gönderilere zamana göre sıralanmış şekilde erişin. Kendi internet köşenizi biraz daha kendinize benzetin.
+      feature_control: Ana akışınızda ne görmek istediğinizi en iyi siz biliyorsunuz. Algoritma veya zamanınızı harcayan reklamlar yok. Tek bir hesapla herhangi bir Pirtch sunucusunda olan bir kimseyi takip edin ve gönderilere zamana göre sıralanmış şekilde erişin. Kendi internet köşenizi biraz daha kendinize benzetin.
       feature_control_title: Zaman akışınızın denetimi sizde kalsın
-      feature_creativity: Mastodon kendinizi çevrimiçi ifade edebilmenize yardımcı olmak için ses, video ve görsel, erişilebilirlik açıklamaları, anketler, içerik uyarıları, hareketli avatarlar, özel emojiler, önizleme resmini kesme denetimi ve daha fazlasını destekliyor. Kendi sanatınızı, müziğinizi veya podcastinizi yayınlıyorsanız Mastodon kullanımınıza açık.
+      feature_creativity: Pirtch kendinizi çevrimiçi ifade edebilmenize yardımcı olmak için ses, video ve görsel, erişilebilirlik açıklamaları, anketler, içerik uyarıları, hareketli avatarlar, özel emojiler, önizleme resmini kesme denetimi ve daha fazlasını destekliyor. Kendi sanatınızı, müziğinizi veya podcastinizi yayınlıyorsanız Pirtch kullanımınıza açık.
       feature_creativity_title: Benzersiz yaratıcılık
-      feature_moderation: Mastodon karar vermeyi yeniden size bırakıyor. Her sunucu kendi kurallarını ve düzenlemelerini oluşturur. Bu kurallar da kurumsal sosyal medyalar gibi tepeden değil, yerel olarak uygulanıyor; bu da Mastodon'u farklı insan gruplarının ihtiyaçlarına yanıt vermede esnek kılıyor. Kurallarına katıldığınız bir sunucuya katılın veya kendi sunucunuzu barındırın.
+      feature_moderation: Pirtch karar vermeyi yeniden size bırakıyor. Her sunucu kendi kurallarını ve düzenlemelerini oluşturur. Bu kurallar da kurumsal sosyal medyalar gibi tepeden değil, yerel olarak uygulanıyor; bu da Pirtch'u farklı insan gruplarının ihtiyaçlarına yanıt vermede esnek kılıyor. Kurallarına katıldığınız bir sunucuya katılın veya kendi sunucunuzu barındırın.
       feature_moderation_title: Olması gerektiği gibi denetim
       follow_action: Takip et
       follow_step: Kendi akışınızı düzenliyorsunuz. Hadi onu ilginç kullanıcılarla dolduralım.
@@ -2694,10 +2694,10 @@ tr:
       post_action: Oluştur
       post_step: Dünyaya metin, fotoğraf, video ve anketlerle merhaba deyin.
       post_title: İlk gönderinizi oluşturun
-      share_step: Arkadaşlarınıza Mastodon'da size nasıl ulaşabileceklerini söyleyin.
-      share_title: Mastodon profilinizi paylaşın
+      share_step: Arkadaşlarınıza Pirtch'da size nasıl ulaşabileceklerini söyleyin.
+      share_title: Pirtch profilinizi paylaşın
       sign_in_action: Oturum aç
-      subject: Mastodon'a hoş geldiniz
+      subject: Pirtch'a hoş geldiniz
       title: Gemiye hoşgeldin, %{name}!
   users:
     follow_limit_reached: "%{limit} kişiden daha fazlasını takip edemezsiniz"
@@ -2714,7 +2714,7 @@ tr:
   verification:
     extra_instructions_html: <strong>İpucu:</strong> Web sitenizdeki bağlantı görünmez olabilir. Önemli olan, kullanıcı tarafından oluşturulan içeriğe sahip web sitelerinde kimliğe bürünmeyi önleyen <code>rel="me"</code>'dir. Sayfa başlığında <code>a</code> yerine bir <code>bağlantı</code> etiketi de kullanabilirsiniz, ancak HTML'ye JavaScript çalıştırılmadan erişilebilir olmalıdır.
     here_is_how: İşte yapmanın yolu
-    hint_html: "<strong>Mastodon'da kendini doğrulamak herkese açık.</strong> Açık web standartlarına dayanır, şimdi ve her zaman ücretsizdir. Tüm gereken insanların sizi onunla tanımladığı bir kişisel websitesidir. Profilinizde bu websitesinin bağlantısını verdiğinizde, websitesinizin profilinize bağlantı verip vermediğini denetleyip üzerinde görsel bir işaret koyacağız."
+    hint_html: "<strong>Pirtch'da kendini doğrulamak herkese açık.</strong> Açık web standartlarına dayanır, şimdi ve her zaman ücretsizdir. Tüm gereken insanların sizi onunla tanımladığı bir kişisel websitesidir. Profilinizde bu websitesinin bağlantısını verdiğinizde, websitesinizin profilinize bağlantı verip vermediğini denetleyip üzerinde görsel bir işaret koyacağız."
     instructions_html: Aşağıdaki kodu kopyalayın ve websitenizin HTML'sine yapıştırın. Daha sonra "Profil Düzenle" sekmesini kullanarak profilinizdeki ek sahalardan birine websitenizin adresini ekleyin ve değişiklikleri kaydedin.
     verification: Doğrulama
     verified_links: Doğrulanmış bağlantılarınız
@@ -2737,5 +2737,5 @@ tr:
     not_supported: Bu tarayıcı güvenlik anahtarlarını desteklemiyor
     registered_on: "%{date} tarihinde kaydoldu"
   wrapstodon:
-    description: "%{name} kullanıcısının bu yıl Mastodon'u nasıl kullandığını görün!"
+    description: "%{name} kullanıcısının bu yıl Pirtch'u nasıl kullandığını görün!"
     title: "%{name} için %{year} Wrapstodon'u"

@@ -3,8 +3,8 @@
 require 'rails_helper'
 
 RSpec.describe Sanitize::Config do
-  describe '::MASTODON_STRICT' do
-    subject { described_class::MASTODON_STRICT }
+  describe '::PIRTCH_STRICT' do
+    subject { described_class::PIRTCH_STRICT }
 
     it 'converts h1 to p strong' do
       expect(Sanitize.fragment('<h1>Foo</h1>', subject)).to eq '<p><strong>Foo</strong></p>'

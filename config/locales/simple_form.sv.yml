@@ -4,10 +4,10 @@ sv:
     hints:
       account:
         attribution_domains: En per rad. Skyddar mot falska attributioner.
-        discoverable: Du kan finnas med i samlingar som skapats av andra användare. Du och dina offentliga inlägg kan också föreslås för användare i andra upptäcktsupplevelser inom Mastodon.
+        discoverable: Du kan finnas med i samlingar som skapats av andra användare. Du och dina offentliga inlägg kan också föreslås för användare i andra upptäcktsupplevelser inom Pirtch.
         display_name: Ditt fullständiga namn eller ditt roliga namn.
         fields: Din hemsida, ditt pronomen, din ålder, vadhelst du vill.
-        indexable: Dina offentliga inlägg kan visas i sökresultat på Mastodon. Personer som har interagerat med dina inlägg kan söka dem oavsett.
+        indexable: Dina offentliga inlägg kan visas i sökresultat på Pirtch. Personer som har interagerat med dina inlägg kan söka dem oavsett.
         note: 'Du kan @nämna andra personer eller #hashtaggar.'
         show_collections: Andra kan se vem du följer och vem som följer dig. De du följer kan alltid se att du följer dem.
         unlocked: Andra kommer att kunna följa dig utan att begära godkännande. Avmarkera om du vill granska följeslagare och välja om du vill acceptera eller avvisa nya följare.
@@ -57,11 +57,11 @@ sv:
         password: Använd minst 8 tecken
         phrase: Matchas oavsett användande i text eller innehållsvarning för ett inlägg
         scopes: 'Vilka API: er applikationen kommer tillåtas åtkomst till. Om du väljer en omfattning på högstanivån behöver du inte välja individuella sådana.'
-        setting_advanced_layout: Visa Mastodon med en layout med flera kolumner, så att du kan se tidslinjen, aviseringar, och en tredje kolumn som du väljer själv. Rekommenderas inte för mindre skärmar.
+        setting_advanced_layout: Visa Pirtch med en layout med flera kolumner, så att du kan se tidslinjen, aviseringar, och en tredje kolumn som du väljer själv. Rekommenderas inte för mindre skärmar.
         setting_aggregate_reblogs: Visa inte nya boostar för inlägg som nyligen blivit boostade (påverkar endast nymottagna boostar)
-        setting_always_send_emails: E-postnotiser kommer vanligtvis inte skickas när du aktivt använder Mastodon
+        setting_always_send_emails: E-postnotiser kommer vanligtvis inte skickas när du aktivt använder Pirtch
         setting_boost_modal: När den är aktiverad kommer boostningen först att öppna en dialogruta där du kan ändra synligheten på din boost.
-        setting_default_quote_policy_private: Inlägg som endast är för följare och som författats på Mastodon kan inte citeras av andra.
+        setting_default_quote_policy_private: Inlägg som endast är för följare och som författats på Pirtch kan inte citeras av andra.
         setting_default_quote_policy_unlisted: När folk citerar dig, kommer deras inlägg också att döljas från trendande tidslinjer.
         setting_default_sensitive: Känslig media döljs som standard och kan visas med ett klick
         setting_display_media_default: Varna innan du visar media markerad som känslig
@@ -93,7 +93,7 @@ sv:
         bootstrap_timeline_accounts: Dessa konton kommer att fästas på toppen av nya användares följ-rekommendationer. Ange en kommaseparerad lista över konton.
         closed_registrations_message: Visas när nyregistreringar är avstängda
         content_cache_retention_period: Alla inlägg från andra servrar (inklusive boostar och svar) raderas efter det angivna antalet dagar, utan hänsyn till lokal användarinteraktion med dessa inlägg. Det gäller även inlägg som en lokal användare har lagt till som bokmärke eller favorit. Privata omnämnanden mellan användare på olika instanser går också förlorade och kan inte återställas. Den här inställningen är avsedd för specialiserade instanser och bryter mot många användares förväntningar om den används på allmänna instanser.
-        custom_css: Du kan använda anpassade stilar på webbversionen av Mastodon.
+        custom_css: Du kan använda anpassade stilar på webbversionen av Pirtch.
         custom_robots_html: <a href="%{path}">Syntax</a>
         email_footer_text: Valfri text som endast visas i sidfoten av e-post om nyhetsbrev.
         favicon: WEBP, PNG, GIF eller JPG. Används på mobila enheter istället för appens egen ikon.
@@ -103,11 +103,11 @@ sv:
         min_age: Användare kommer att bli ombedda att bekräfta sitt födelsedatum under registreringen
         override_robots: Här kan du anpassa åtkomstregler för skötsamma sökrobotar.
         peers_api_enabled: En lista över domänen den här servern har stött på i fediversum. Ingen data inkluderas om du har federerat med servern, bara att din server känner till den. Detta används av tjänster som samlar statistik om federering i allmänhet.
-        postpone_confirmation_emails: När den här inställningen är aktiverad skickas bekräftelsemeddelanden för konton som väntar på godkännande först när dessa konton har godkänts. Detta kan ge en sämre registreringserfarenhet för användare eftersom de fortfarande kommer att behöva bekräfta sin e-postadress i tid efter att ha fått e-postmeddelandet men kommer inte att ha kontroll över när det skickas längre. Dessutom kan detta ge en ökad arbetsbelastning för moderatorer, eftersom Mastodon inte kommer att kunna filtrera bort väntande konton med en ogiltig e-postadress innan de godkänns.
+        postpone_confirmation_emails: När den här inställningen är aktiverad skickas bekräftelsemeddelanden för konton som väntar på godkännande först när dessa konton har godkänts. Detta kan ge en sämre registreringserfarenhet för användare eftersom de fortfarande kommer att behöva bekräfta sin e-postadress i tid efter att ha fått e-postmeddelandet men kommer inte att ha kontroll över när det skickas längre. Dessutom kan detta ge en ökad arbetsbelastning för moderatorer, eftersom Pirtch inte kommer att kunna filtrera bort väntande konton med en ogiltig e-postadress innan de godkänns.
         profile_directory: Profilkatalogen visar alla användare som har samtyckt till att bli upptäckbara.
         require_invite_text: Gör fältet "Varför vill du gå med?" obligatoriskt när nyregistreringar kräver manuellt godkännande
         site_contact_email: Hur människor kan nå dig för juridiska spörsmål eller supportfrågor.
-        site_contact_username: Hur folk kan nå dig på Mastodon.
+        site_contact_username: Hur folk kan nå dig på Pirtch.
         site_extended_description: Eventuell övrig information som kan vara användbar för besökare och dina användare. Kan struktureras med Markdown-syntax.
         site_short_description: En kort beskrivning för att unikt identifiera din server. Vem är det som driver den, vilka är den till för?
         site_terms: Använd din egen sekretesspolicy eller lämna tomt för att använda standardinställningen. Kan struktureras med Markdown-syntax.
@@ -118,11 +118,11 @@ sv:
         thumbnail_description: En beskrivning av bilden för att hjälpa personer med synnedsättning förstå dess innehåll.
         trendable_by_default: Hoppa över manuell granskning av trendande innehåll. Enskilda objekt kan ändå raderas från trender retroaktivt.
         trends: Trender visar vilka inlägg, hashtaggar och nyheter det pratas om på din server.
-        wrapstodon: Erbjud lokala användare att generera en lekfull sammanfattning av deras Mastodon-användning under året. Denna funktion är tillgänglig mellan den 10 och 31 december varje år, och erbjuds till användare som gjort minst ett Offentligt eller Tyst Offentligt inlägg och använt minst en hashtag under året.
+        wrapstodon: Erbjud lokala användare att generera en lekfull sammanfattning av deras Pirtch-användning under året. Denna funktion är tillgänglig mellan den 10 och 31 december varje år, och erbjuds till användare som gjort minst ett Offentligt eller Tyst Offentligt inlägg och använt minst en hashtag under året.
       form_challenge:
         current_password: Du går in i ett säkert område
       imports:
-        data: CSV-fil som exporterats från en annan Mastodon-server
+        data: CSV-fil som exporterats från en annan Pirtch-server
       invite_request:
         text: Detta kommer hjälpa oss att granska din ansökan
       ip_block:
@@ -180,7 +180,7 @@ sv:
         name: Offentligt namn på rollen, om rollen är inställd på att visas som ett emblem
         permissions_as_keys: Användare med denna roll kommer ha tillgång till...
         position: Högre roll avgör konfliktlösning i vissa situationer. Vissa åtgärder kan endast utföras på roller med lägre prioritet
-        require_2fa: Användare med denna roll kommer att krävas för att ställa in tvåfaktorsautentisering för att använda Mastodon
+        require_2fa: Användare med denna roll kommer att krävas för att ställa in tvåfaktorsautentisering för att använda Pirtch
       username_block:
         allow_with_approval: I stället för att förhindra direkt registrering kräver matchning av registreringar ditt godkännande
         comparison: Var uppmärksam på Scunthorpe Problem vid blockering av partiella matcher
@@ -370,7 +370,7 @@ sv:
       notification_emails:
         appeal: Någon överklagar ett moderatorbeslut
         digest: Skicka e-postsammandrag
-        end_of_support: Stödet för den nuvarande Mastodon-versionen kommer snart att upphöra
+        end_of_support: Stödet för den nuvarande Pirtch-versionen kommer snart att upphöra
         favourite: Någon favoritmarkerar ditt inlägg
         follow: Någon följt dig
         follow_request: Någon begärt att följa dig
@@ -383,7 +383,7 @@ sv:
         software_updates:
           all: Meddela om alla uppdateringar
           critical: Meddela endast om kritiska uppdateringar
-          label: En ny version av Mastodon är tillgänglig
+          label: En ny version av Pirtch är tillgänglig
           none: Meddela inte om uppdateringar (rekommenderas inte)
           patch: Meddela vid buggfix-uppdateringar
         trending_tag: En ny trend kräver granskning

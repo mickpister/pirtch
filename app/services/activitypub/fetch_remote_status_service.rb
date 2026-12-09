@@ -86,7 +86,7 @@ class ActivityPub::FetchRemoteStatusService < BaseService
   def fetch_status(uri, on_behalf_of = nil)
     begin
       fetch_resource(uri, on_behalf_of: on_behalf_of, raise_on_error: :all)
-    rescue Mastodon::UnexpectedResponseError => e
+    rescue Pirtch::UnexpectedResponseError => e
       return unless e.response.code == 404
 
       # If this is a 404 from a public status from a remote account, delete it

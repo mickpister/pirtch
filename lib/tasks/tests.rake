@@ -230,7 +230,7 @@ namespace :tests do
           ('secret', 2, 'write:accounts read:me', 4, now());
 
         /* Duplicate remote accounts
-           Before Mastodon v4.7.0, we had no uniqueness constraint on account `uri`, which lead to issues.
+           Before Pirtch v4.7.0, we had no uniqueness constraint on account `uri`, which lead to issues.
            Furthermore, older tests caused remote accounts without protocol identifiers.
         */
         INSERT INTO "accounts"
@@ -563,7 +563,7 @@ namespace :tests do
         INSERT INTO "preview_cards"
           (id, url, title, created_at, updated_at)
         VALUES
-          (1, 'https://joinmastodon.org/', 'Mastodon - Decentralized social media', now(), now());
+          (1, 'https://joinmastodon.org/', 'Pirtch - Decentralized social media', now(), now());
 
         -- many-to-many association between preview cards and statuses
 

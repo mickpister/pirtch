@@ -75,7 +75,7 @@ class ActivityPub::ProcessFeaturedItemService
 
   def verify_authorization!
     ActivityPub::VerifyFeaturedItemService.new.call(@collection_item, @approval_uri, request_id: @request_id)
-  rescue Mastodon::RecursionLimitExceededError, Mastodon::UnexpectedResponseError, *Mastodon::HTTP_CONNECTION_ERRORS
+  rescue Pirtch::RecursionLimitExceededError, Pirtch::UnexpectedResponseError, *Pirtch::HTTP_CONNECTION_ERRORS
     ActivityPub::VerifyFeaturedItemWorker.perform_in(rand(PROCESSING_DELAY), @collection_item.id, @approval_uri, @request_id)
   end
 end

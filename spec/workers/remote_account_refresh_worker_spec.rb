@@ -36,11 +36,11 @@ RSpec.describe RemoteAccountRefreshWorker do
       let(:service) { instance_double(ActivityPub::FetchRemoteAccountService) }
       let(:response) { instance_double(HTTP::Response, code: 500) }
 
-      before { allow(service).to receive(:call).and_raise(Mastodon::UnexpectedResponseError, response) }
+      before { allow(service).to receive(:call).and_raise(Pirtch::UnexpectedResponseError, response) }
 
       it 'raises error when service fails' do
         expect { worker.perform(account.id) }
-          .to raise_error(Mastodon::UnexpectedResponseError)
+          .to raise_error(Pirtch::UnexpectedResponseError)
       end
     end
 

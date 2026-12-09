@@ -108,7 +108,7 @@ RSpec.describe 'API V1 Annual Reports' do
           travel_to Time.utc(2025, 12, 20)
 
           # Define the ID manually as it is otherwise handled by the database, which is not affected by `travel_to`
-          status = Fabricate(:status, visibility: :public, account: user.account, id: Mastodon::Snowflake.id_at(Time.now.utc))
+          status = Fabricate(:status, visibility: :public, account: user.account, id: Pirtch::Snowflake.id_at(Time.now.utc))
           status.tags << Fabricate(:tag)
         end
 
@@ -131,7 +131,7 @@ RSpec.describe 'API V1 Annual Reports' do
           travel_to Time.utc(2025, 6, 20)
 
           # Define the ID manually as it is otherwise handled by the database, which is not affected by `travel_to`
-          status = Fabricate(:status, visibility: :public, account: user.account, id: Mastodon::Snowflake.id_at(Time.now.utc))
+          status = Fabricate(:status, visibility: :public, account: user.account, id: Pirtch::Snowflake.id_at(Time.now.utc))
           status.tags << Fabricate(:tag)
         end
 
@@ -189,7 +189,7 @@ RSpec.describe 'API V1 Annual Reports' do
           expect(response)
             .to have_http_status(202)
 
-          expect(response.headers['Mastodon-Async-Refresh']).to be_present
+          expect(response.headers['Pirtch-Async-Refresh']).to be_present
         end
       end
     end

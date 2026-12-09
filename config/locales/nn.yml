@@ -1,11 +1,11 @@
 ---
 nn:
   about:
-    about_mastodon_html: 'Framtidas sosiale nettverk: Ingen annonsar, ingen verksemder som overvaker deg, etisk design og desentralisering! Eig dataene dine med Mastodon!'
+    about_pirtch_html: 'Framtidas sosiale nettverk: Ingen annonsar, ingen verksemder som overvaker deg, etisk design og desentralisering! Eig dataene dine med Pirtch!'
     contact_missing: Ikkje sett
     contact_unavailable: I/T
-    default_thumbnail_description: To smilande teikneseriemastodontar (som ser ut som elefantar) kastar eit papirfly til kvarandre. Dei er omgjevne av klårblå himmel og flytande planetar med tre og fleire mastodontar på.
-    hosted_on: "%{domain} er vert for Mastodon"
+    default_thumbnail_description: To smilande teikneseriepirtchtar (som ser ut som elefantar) kastar eit papirfly til kvarandre. Dei er omgjevne av klårblå himmel og flytande planetar med tre og fleire pirtchtar på.
+    hosted_on: "%{domain} er vert for Pirtch"
     title: Om
   accounts:
     errors:
@@ -573,7 +573,7 @@ nn:
       index:
         disabled:
           cannot_be_enabled: Den tekniske leverandøren din har ikkje teke i bruk denne funksjonen på tenaren din.
-          description: Med denne funksjonen kan du la dei gjevne brukarane få leggja til småprogram på profilane sine, slik at lesarar utan Mastodon-brukarkontoar kan få innlegga deira på epost.
+          description: Med denne funksjonen kan du la dei gjevne brukarane få leggja til småprogram på profilane sine, slik at lesarar utan Pirtch-brukarkontoar kan få innlegga deira på epost.
           get_started: Kom i gang
         lead: Lat lesarar få innlegga frå utvalde folk på denne tenaren på epost.
         title: Nytt på epost
@@ -871,7 +871,7 @@ nn:
         moderation: Moderering
         special: Særskild
       delete: Slett
-      description_html: Med <strong>brukarroller</strong> kan du kontrollera kva funksjonar og område av Mastodon brukarane dine har tilgang til.
+      description_html: Med <strong>brukarroller</strong> kan du kontrollera kva funksjonar og område av Pirtch brukarane dine har tilgang til.
       edit: Endr rollen '%{name}'
       everyone: Standard-tillatelser
       everyone_full_description_html: Dette er <strong>grunnrolla</strong> som påverkar <strong>alle brukarar</strong>, jamvel dei utan ei tildelt rolle. Alle andre rollar arvar tilgangsløve frå denne.
@@ -947,32 +947,32 @@ nn:
         rules_hint: Det er eit eige område for reglar som brukarar må retta seg etter.
         title: Om
       allow_referrer_origin:
-        desc: Når medlemene dine klikkar på lenker til eksterne sider, kan nettlesaren deira òg senda adressa til Mastodon-tenaren som referanse. Skru av dette viss det ville identifisera medlemene dine, til dømes viss dette er ein personleg Mastodon-tenar.
-        title: Gje eksterne sider lov til å sjå at Mastodon-tenaren din er kjelde til trafikken
+        desc: Når medlemene dine klikkar på lenker til eksterne sider, kan nettlesaren deira òg senda adressa til Pirtch-tenaren som referanse. Skru av dette viss det ville identifisera medlemene dine, til dømes viss dette er ein personleg Pirtch-tenar.
+        title: Gje eksterne sider lov til å sjå at Pirtch-tenaren din er kjelde til trafikken
       appearance:
         preamble: Tilpasse web-grensesnittet.
         title: Utsjånad
       branding:
-        preamble: Profileringa av tenaren din skil den frå andre tenarar i nettverket. Informasjonen kan bli vist ulike stader, til dømes i Mastodon sitt web-grensesnitt, i eigne applikasjonar, i førehandsvisningar på andre nettsider, i meldingsappar og så bortetter. På grunn av dette er det best at denne informasjonen er enkel, kort og treffande.
+        preamble: Profileringa av tenaren din skil den frå andre tenarar i nettverket. Informasjonen kan bli vist ulike stader, til dømes i Pirtch sitt web-grensesnitt, i eigne applikasjonar, i førehandsvisningar på andre nettsider, i meldingsappar og så bortetter. På grunn av dette er det best at denne informasjonen er enkel, kort og treffande.
         title: Profilering
       captcha_enabled:
         desc_html: Dette baserer seg på eksterne skript frå hCaptcha, noko som kan vera eit tryggleiks- og personvernsproblem. <strong>I tillegg kan dette gjera registreringsprosessen monaleg mindre tilgjengeleg (særleg for folk med nedsett funksjonsevne)</strong>. Dette gjer at du bør du vurdera alternative tiltak, som til dømes godkjennings- eller invitasjonsbasert registrering.
         title: Krev at nye brukarar løyser ein CAPTCHA for å bekrefte kontoen sin
       content_retention:
         danger_zone: Faresone
-        preamble: Styr korleis brukargenerert innhald blir lagra i Mastodon.
+        preamble: Styr korleis brukargenerert innhald blir lagra i Pirtch.
         title: Bevaring av innhald
       default_noindex:
         desc_html: Påverkar alle brukarar som ikkje har justert denne innstillinga sjølve
         title: Ikkje la brukarar indekserast av søkjemotorar som standard
       discovery:
         follow_recommendations: Fylgjeforslag
-        preamble: Å framheva interessant innhald er viktig for å ta imot nye brukarar som ikkje nødvendigvis kjenner nokon på Mastodon. Kontroller korleis oppdagingsfunksjonane på tenaren din fungerer.
+        preamble: Å framheva interessant innhald er viktig for å ta imot nye brukarar som ikkje nødvendigvis kjenner nokon på Pirtch. Kontroller korleis oppdagingsfunksjonane på tenaren din fungerer.
         profile_directory: Profilkatalog
         public_timelines: Offentlege tidsliner
         title: Oppdaging
         trends: Populært
-        wrapstodon: Mastodon-året
+        wrapstodon: Pirtch-året
       domain_blocks:
         all: Til alle
         disabled: Til ingen
@@ -1014,7 +1014,7 @@ nn:
     skip_to_content: Hopp til innhaldet
     software_updates:
       critical_update: Kritisk – gjer vel og oppdater snart
-      description: Me rår til å halda Mastodon-installasjonen oppdatert for å dra nytte av nye feilrettingar og funksjonar. Dessutan er det av og til kritisk å oppdatera Mastodon til rett tid for å ungå sikkerheitsproblem. På grunn av dette vil Mastodon sjå etter oppdateringar kvart 30. minutt og halda deg orientert etter innstillingane du har sett for e-postvarsling.
+      description: Me rår til å halda Pirtch-installasjonen oppdatert for å dra nytte av nye feilrettingar og funksjonar. Dessutan er det av og til kritisk å oppdatera Pirtch til rett tid for å ungå sikkerheitsproblem. På grunn av dette vil Pirtch sjå etter oppdateringar kvart 30. minutt og halda deg orientert etter innstillingane du har sett for e-postvarsling.
       documentation_link: Lær meir
       nearing_eol: Støtte for utgåva du køyrer vil enda %{date}. Du bør vurdera å oppdatera.
       release_notes: Oppdateringsnotat
@@ -1109,7 +1109,7 @@ nn:
       history: Historikk
       live: Direkte
       no_history: Det er ikkje registrert nokon endringar i bruksvilkåra enno.
-      no_terms_of_service_html: Du har ingen bruksvilkår for Mastodon-tenaren din. Slike vilkår klårgjer plikter og rettar for bruk av tenesta, og kan avgrensa ansvaret ditt viss du kjem opp i usemje med brukarar.
+      no_terms_of_service_html: Du har ingen bruksvilkår for Pirtch-tenaren din. Slike vilkår klårgjer plikter og rettar for bruk av tenesta, og kan avgrensa ansvaret ditt viss du kjem opp i usemje med brukarar.
       notified_on_html: Brukarane vart varsla %{date}
       notify_users: Varsle brukarane
       preview:
@@ -1222,7 +1222,7 @@ nn:
     webhooks:
       add_new: Legg til endepunkt
       delete: Slett
-      description_html: Ei <strong>vevkopling</strong> gjer det mogleg for Mastodon å senda <strong>varsel i sanntid</strong> om utvalde hendingar til ditt eige program, slik at programmet ditt kan <strong>reagera automatisk</strong>.
+      description_html: Ei <strong>vevkopling</strong> gjer det mogleg for Pirtch å senda <strong>varsel i sanntid</strong> om utvalde hendingar til ditt eige program, slik at programmet ditt kan <strong>reagera automatisk</strong>.
       disable: Skru av
       disabled: Skrudd av
       edit: Rediger endepunkt
@@ -1244,14 +1244,14 @@ nn:
       body: På grunn av mangel på nyleg moderatoraktivitet, er registreringar på %{instance} automatisk bytt til å krevje manuell gjennomgang, for å hindre at %{instance} vert brukt som ein plattform for potensielle dårlege aktørar. Du kan byte tilbake for å opne registreringar når som helst.
       subject: Registreringar for %{instance} er automatisk bytt til å krevje godkjenning
     end_of_support_out_of_support_warning:
-      body: Denne utgåva av Mastodon er ikkje støtta lenger. Me rår til at du oppgraderer så snart som råd!
-      subject: Mastodon %{branch} som er brukt på %{instance} er ikkje støtta lenger!
+      body: Denne utgåva av Pirtch er ikkje støtta lenger. Me rår til at du oppgraderer så snart som råd!
+      subject: Pirtch %{branch} som er brukt på %{instance} er ikkje støtta lenger!
     end_of_support_three_months_warning:
-      body: Mastodon-versjonen som er i bruk på tenaren din, vil ikkje vera støtta lenger enn tre månader frå no. Du bør oppdatera til ei nyare utgåve før den tid.
-      subject: Støtte for Mastodon %{branch}, som er i bruk på %{instance}, vil enda om tre månader.
+      body: Pirtch-versjonen som er i bruk på tenaren din, vil ikkje vera støtta lenger enn tre månader frå no. Du bør oppdatera til ei nyare utgåve før den tid.
+      subject: Støtte for Pirtch %{branch}, som er i bruk på %{instance}, vil enda om tre månader.
     end_of_support_two_weeks_warning:
-      body: Mastodon-versjonen som er i bruk på tenaren din, vil ikkje vera støtta lenger enn to veker frå no. Du bør oppdatera til ei nyare utgåve før den tid.
-      subject: Støtte for Mastodon %{branch}, som er i bruk på %{instance}, vil enda om to veker.
+      body: Pirtch-versjonen som er i bruk på tenaren din, vil ikkje vera støtta lenger enn to veker frå no. Du bør oppdatera til ei nyare utgåve før den tid.
+      subject: Støtte for Pirtch %{branch}, som er i bruk på %{instance}, vil enda om to veker.
     new_appeal:
       actions:
         delete_statuses: å slette sine innlegg
@@ -1265,8 +1265,8 @@ nn:
       next_steps: Du kan godkjenna anken for å endra modereringsavgjerda, eller du kan oversjå anken.
       subject: "%{username} ankar ei modereringsavgjer på %{instance}"
     new_critical_software_updates:
-      body: Nye kritiske versjonar av Mastodon er tilgjengeleg. Du vil kanskje oppdatera så snart som mogleg!
-      subject: Kritiske Mastodon-oppdateringar er tilgjengeleg for %{instance}!
+      body: Nye kritiske versjonar av Pirtch er tilgjengeleg. Du vil kanskje oppdatera så snart som mogleg!
+      subject: Kritiske Pirtch-oppdateringar er tilgjengeleg for %{instance}!
     new_pending_account:
       body: Detaljer om den nye kontoen er nedenfor. Du kan godkjenne eller avvise denne søknaden.
       subject: Ny konto opp til vurdering på %{instance} (%{username})
@@ -1275,8 +1275,8 @@ nn:
       body_remote: Nokon frå %{domain} har meldt %{target}
       subject: Ny rapport for %{instance} (#%{id})
     new_software_updates:
-      body: Nye versjonar av Mastodon er tilgjengeleg, du vil kanskje oppdatera!
-      subject: Nye versjonar av Mastodon er tilgjengeleg for %{instance}!
+      body: Nye versjonar av Pirtch er tilgjengeleg, du vil kanskje oppdatera!
+      subject: Nye versjonar av Pirtch er tilgjengeleg for %{instance}!
     new_trends:
       body: 'Du må sjå gjennom desse elementa før dei kan visast offentleg:'
       new_trending_links:
@@ -1299,7 +1299,7 @@ nn:
     boosting_preferences: Innstillingar for framheving
     boosting_preferences_info_html: "<strong>Tips:</strong> Å trykkja <kbd>Shift</kbd> + <kbd>klikk</kbd> på %{icon} framhev-ikonet vil framheva innlegget uansett innstillingar."
     localization:
-      body: Mastodon er omsett av friviljuge.
+      body: Pirtch er omsett av friviljuge.
       guide_link: https://crowdin.com/project/mastodon
       guide_link_text: Alle kan bidra.
     sensitive_content: Ømtolig innhald
@@ -1337,9 +1337,9 @@ nn:
     delete_account: Slett konto
     delete_account_html: Om du vil sletta kontoen din, kan du <a href="%{path}">gå hit</a>. Du vert spurd etter stadfesting.
     description:
-      prefix_invited_by_user: "@%{name} spør deg om å verta med i ein Mastodon-tenar!"
-      prefix_sign_up: Meld deg på Mastodon i dag!
-      suffix: Med ein konto kan du fylgja folk, skriva innlegg og veksla meldingar med brukarar frå kva som helst annan Mastodon-tenar og meir!
+      prefix_invited_by_user: "@%{name} spør deg om å verta med i ein Pirtch-tenar!"
+      prefix_sign_up: Meld deg på Pirtch i dag!
+      suffix: Med ein konto kan du fylgja folk, skriva innlegg og veksla meldingar med brukarar frå kva som helst annan Pirtch-tenar og meir!
     didnt_get_confirmation: Fekk du ikkje stadfestingslenka?
     dont_have_your_security_key: Har du ikke sikkerhetsnøkkelen din?
     forgot_password: Har du gløymt passordet ditt?
@@ -1378,7 +1378,7 @@ nn:
     set_new_password: Lag nytt passord
     setup:
       email_below_hint_html: Sjekk søppelpostmappa di, eller be om ein ny. Du kan endra e-postadressa di dersom ho er feil.
-      email_settings_hint_html: Klikk på lenka me sende til %{email} for å byrja å bruka Mastodon. Me ventar her til så lenge.
+      email_settings_hint_html: Klikk på lenka me sende til %{email} for å byrja å bruka Pirtch. Me ventar her til så lenge.
       link_not_received: Fekk du ikkje lenka?
       new_confirmation_instructions_sent: Du vil få ein ny e-post med stadfestingslenke innan nokre minutt!
       title: Sjekk innboksen din
@@ -1387,7 +1387,7 @@ nn:
       title: Logg inn på %{domain}
     sign_up:
       manual_review: Når du lagar ein konto på %{domain}, vil moderatorane våre gå gjennom påmeldinga di manuelt. For å hjelpa oss med påmeldinga di, er det fint om du skriv litt om deg sjølv og kvifor du vil ha ein konto på %{domain}.
-      preamble: Med ein konto på denne Mastodon-tenaren kan du fylgja andre folk på allheimen, uansett kvar dei har brukarkontoen sin.
+      preamble: Med ein konto på denne Pirtch-tenaren kan du fylgja andre folk på allheimen, uansett kvar dei har brukarkontoen sin.
       title: La oss få deg satt i gang på %{domain}.
     status:
       account_status: Kontostatus
@@ -1403,7 +1403,7 @@ nn:
     user_privacy_agreement_html: Eg har lese og godtar <a href="%{privacy_policy_path}" target="_blank">personvernerklæringa</a>
   author_attribution:
     example_title: Eksempeltekst
-    hint_html: Skriv du nyhende eller blogginnlegg utanfor Mastodon? Her kan du kontrollera korleis du blir kreditert når artiklane dine blir delte på Mastodon.
+    hint_html: Skriv du nyhende eller blogginnlegg utanfor Pirtch? Her kan du kontrollera korleis du blir kreditert når artiklane dine blir delte på Pirtch.
     instructions: 'Sjå til at denne koden er i HTML-koden i artikkelen din:'
     more_from_html: Meir frå %{name}
     s_blog: Bloggen til %{name}
@@ -1501,9 +1501,9 @@ nn:
       subject: Stadfest epostadressa di
       title: Vil du ha epostoppdateringar frå %{name}?
     notification:
-      create_account: Lag ein Mastodon-konto
+      create_account: Lag ein Pirtch-konto
       footer:
-        privacy_html: Epostane kjem frå %{domain}, som er ein tenar driven av Mastodon. Les <a href="%{privacy_policy_path}">personvernsida</a> for å sjå korleis tenaren bruker personopplysingane dine.
+        privacy_html: Epostane kjem frå %{domain}, som er ein tenar driven av Pirtch. Les <a href="%{privacy_policy_path}">personvernsida</a> for å sjå korleis tenaren bruker personopplysingane dine.
         reason_for_email_html: Du får denne eposten fordi du ville ha epostoppdateringar frå %{name}. Vil du ikkje ha fleire slike? <a href="%{unsubscribe_path}">Stopp abonnementet</a>
       interact_with_this_post:
         one: Gjer noko med dette innlegget og oppdag fleire som det.
@@ -1545,7 +1545,7 @@ nn:
       content: Orsak. Vi har gjort noko feil.
       title: Denne sida er ikkje rett
     '503': Siden kunne ikke vises på grunn av en midlertidig serverfeil.
-    noscript_html: For å bruke Mastodon webapplikasjon må du aktivere JavaScript. Alternativt kan du forsøke en av de mange <a href="%{apps_path}">integrerte appene</a> for Mastodon til din plattform.
+    noscript_html: For å bruke Pirtch webapplikasjon må du aktivere JavaScript. Alternativt kan du forsøke en av de mange <a href="%{apps_path}">integrerte appene</a> for Pirtch til din plattform.
   existing_username_validator:
     not_found: fann ingen lokalbrukar med det namnet
     not_found_multiple: fann ikkje %{usernames}
@@ -1826,10 +1826,10 @@ nn:
     collection_update:
       title_html: "%{name} oppdaterte ei samling du er med i"
     generic:
-      sign_in: Logg på Mastodon-vevsida
-      summary_html: Du bruker ein app som ikkje støttar siste utgåva av Mastodon. %{link} for å få alle funksjonane.
+      sign_in: Logg på Pirtch-vevsida
+      summary_html: Du bruker ein app som ikkje støttar siste utgåva av Pirtch. %{link} for å få alle funksjonane.
     moderation_warning:
-      summary_html: Du bruker ein app som ikkje støttar siste utgåva av Mastodon. %{link}.
+      summary_html: Du bruker ein app som ikkje støttar siste utgåva av Pirtch. %{link}.
       title: Du har fått ei moderasjonsåtvaring.
     severed_relationships:
       summary_html: Ein administrator på %{from} har kasta ut %{target}, som tyder at du ikkje får oppdateringar eller kan samhandla med dei lenger. %{link} for å få ei liste over dei tapte sambanda.
@@ -1928,14 +1928,14 @@ nn:
     public_timelines: Offentlege tidsliner
   privacy:
     email_subscriptions: Send innlegg via e-post
-    email_subscriptions_hint_html: Lag eit skjema for epost-påmelding til profilen din for utlogga brukarar. Når folk skriv inn epostadressa og melder seg på, vil Mastodon senda epostoppdateringar for dei offentlege innlegga dine.
-    hint_html: "<strong>Tilpass korleis du vil at andre skal finna profilen og innlegga dine.</strong> Mastodon har fleire funksjonar du kan ta i bruk for å få kontakt med eit større publikum. Sjå gjerne gjennom innstillingane slik at du er sikker på at dei passar til deg og din bruk."
+    email_subscriptions_hint_html: Lag eit skjema for epost-påmelding til profilen din for utlogga brukarar. Når folk skriv inn epostadressa og melder seg på, vil Pirtch senda epostoppdateringar for dei offentlege innlegga dine.
+    hint_html: "<strong>Tilpass korleis du vil at andre skal finna profilen og innlegga dine.</strong> Pirtch har fleire funksjonar du kan ta i bruk for å få kontakt med eit større publikum. Sjå gjerne gjennom innstillingane slik at du er sikker på at dei passar til deg og din bruk."
     privacy: Personvern
     privacy_hint_html: Kontroller kor mykje du vil dela. Folk finn interessante profilar og fine appar ved å sjå gjennom kva andre fylgjer og kva appar dei legg ut innlegg med, men det kan henda du vil gøyma desse opplysingane.
     reach: Nå andre
     reach_hint_html: Hald styring med om du vil at andre skal kunna oppdaga og fylgja deg. Vil du at innlegga dine skal stå på Utforsk-sida? Vil du at andre skal sjå deg i tilrådingane for kven dei skal fylgja? Vil du ta imot nye fylgjarar automatisk, eller vil du kontrollera kvar einskild fylgjar?
     search: Søk
-    search_hint_html: Kontroller korleis du vil at folk skal finna deg. Vil du at folk skal finna deg ut frå dei offentlege innlegga dine? Vil du at folk utanfor Mastodon skal kunna finna profilen din når dei søkjer på nettet? Ver merksam på at det er uråd å garantera heilt for at søkjemotorar ikkje finn deg.
+    search_hint_html: Kontroller korleis du vil at folk skal finna deg. Vil du at folk skal finna deg ut frå dei offentlege innlegga dine? Vil du at folk utanfor Pirtch skal kunna finna profilen din når dei søkjer på nettet? Ver merksam på at det er uråd å garantera heilt for at søkjemotorar ikkje finn deg.
     title: Personvern og rekkjevidd
   privacy_policy:
     title: Retningslinjer for personvern
@@ -2008,7 +2008,7 @@ nn:
     current_session: Noverande økt
     date: Dato
     description: "%{browser} på %{platform}"
-    explanation: Desse nettlesarane er logga inn på Mastodon-kontoen din.
+    explanation: Desse nettlesarane er logga inn på Pirtch-kontoen din.
     ip: IP-adresse
     platforms:
       adobe_air: Adobe Air
@@ -2034,7 +2034,7 @@ nn:
     aliases: Kallenamn til kontoen
     appearance: Utsjånad
     authorized_apps: Godkjende appar
-    back: Tilbake til Mastodon
+    back: Tilbake til Pirtch
     development: Utvikling
     edit_profile: Endr profil
     export: Eksporter
@@ -2108,9 +2108,9 @@ nn:
       direct: Privat omtale
       private: Berre fylgjarar
       public: Offentleg
-      public_long: Alle på og utanfor Mastodon
+      public_long: Alle på og utanfor Pirtch
       unlisted: Stille offentleg
-      unlisted_long: Gøymt frå søkjeresultat, populært og offentleg på Mastodon
+      unlisted_long: Gøymt frå søkjeresultat, populært og offentleg på Pirtch
   statuses_cleanup:
     enabled: Slett gamle innlegg automatisk
     enabled_hint: Sletter innleggene dine automatisk når de oppnår en angitt alder, med mindre de samsvarer med ett av unntakene nedenfor
@@ -2161,7 +2161,7 @@ nn:
     review_link: Les gjennom brukarvilkåra
     title: Brukarvilkåra på %{domain} er endra
   themes:
-    default: Mastodon
+    default: Pirtch
   time:
     formats:
       default: "%d.%b %Y, %H:%M"
@@ -2187,7 +2187,7 @@ nn:
     recovery_codes_regenerated: Generering av reservekoder fullført
     recovery_instructions_html: Hvis du skulle miste tilgang til telefonen din, kan du bruke en av gjenopprettingskodene nedenfor til å gjenopprette tilgang til din konto. <strong>Oppbevar gjenopprettingskodene sikkert</strong>, for eksempel ved å skrive dem ut og gjemme dem på et lurt sted bare du vet om.
     resume_app_authorization: Hald fram å godkjenna applikasojnen
-    role_requirement: "%{domain} krev at du set opp tofaktorinnlogging før du kan bruka Mastodon."
+    role_requirement: "%{domain} krev at du set opp tofaktorinnlogging før du kan bruka Pirtch."
     webauthn: Sikkerhetsnøkler
   unsubscriptions:
     create:
@@ -2196,7 +2196,7 @@ nn:
         confirmation_html: Du får ikkje fleire epostar frå %{name}.
       title: Du har meldt deg av
       user:
-        confirmation_html: Du får ikkje lenger %{type} frå Mastodon på %{domain}.
+        confirmation_html: Du får ikkje lenger %{type} frå Pirtch på %{domain}.
     notification_emails:
       favourite: epostar om favorittmarkeringar
       follow: epostar om nye fylgjarar
@@ -2209,7 +2209,7 @@ nn:
         confirmation_html: Du får ikkje fleire epostar om når denne brukarkontoen legg ut nye innlegg.
         title: Stopp å abonnera på %{name}?
       user:
-        confirmation_html: Du sluttar å få %{type} frå Mastodon på %{domain}.
+        confirmation_html: Du sluttar å få %{type} frå Pirtch på %{domain}.
         title: Stopp å abonnera på %{type}?
   user_mailer:
     announcement_published:
@@ -2228,7 +2228,7 @@ nn:
       subtitle: Klaga di vart avvist.
       title: Anke avvist
     backup_ready:
-      explanation: Du ba om ein fullstendig tryggingskopi av Mastodon-kontoen din.
+      explanation: Du ba om ein fullstendig tryggingskopi av Pirtch-kontoen din.
       extra: No kan du lasta han ned!
       subject: Arkivet ditt er klart til å lastes ned
       title: Nedlasting av arkiv
@@ -2289,7 +2289,7 @@ nn:
       apps_android_action: Få det på Google Play
       apps_ios_action: Last ned på App Store
       apps_step: Last ned dei offisielle appane våre.
-      apps_title: Mastodon-appar
+      apps_title: Pirtch-appar
       checklist_subtitle: 'La oss hjelpa deg i gang på denne nye sosiale reisa:'
       checklist_title: Kom i gang
       edit_profile_action: Tilpass til deg
@@ -2297,16 +2297,16 @@ nn:
       edit_profile_title: Tilpass profilen din
       explanation: Her er nokre tips for å koma i gang
       feature_action: Lær meir
-      feature_audience: Mastodon gjev deg eit unikt høve til å styra kven som ser innhaldet ditt, utan mellommenn. Viss du installerer Mastodon på din eigen tenar, kan du fylgja og bli fylgt frå alle andre Mastodon-tenarar på nett, og det er ingen andre enn du som har kontrollen.
+      feature_audience: Pirtch gjev deg eit unikt høve til å styra kven som ser innhaldet ditt, utan mellommenn. Viss du installerer Pirtch på din eigen tenar, kan du fylgja og bli fylgt frå alle andre Pirtch-tenarar på nett, og det er ingen andre enn du som har kontrollen.
       feature_audience_title: Få tilhengjarar på ein trygg måte
-      feature_control: Du veit best kva du vil ha på tidslina di. Her er ingen algoritmar eller reklame som kastar bort tida. Du kan fylgja folk på ein kvar Mastodon-tenar frå brukarkontoen din, få innlegga deira i kronologisk rekkjefylgje, og gjera ditt eige hjørne av internett litt meir ditt.
+      feature_control: Du veit best kva du vil ha på tidslina di. Her er ingen algoritmar eller reklame som kastar bort tida. Du kan fylgja folk på ein kvar Pirtch-tenar frå brukarkontoen din, få innlegga deira i kronologisk rekkjefylgje, og gjera ditt eige hjørne av internett litt meir ditt.
       feature_control_title: Hald kontroll over tidslina di
-      feature_creativity: På Mastodon kan du laga innlegg med lyd, film og bilete, du kan skildra media for betre tilgjenge, du kan laga avrøystingar, innhaldsåtvaringar og eigne smilefjes, du kan klyppa til småbilete og endå meir for å uttrykkja deg på nettet. Mastodon passar for deg, anten du vil skriva eller leggja ut kunst, musikk eller podkastar.
+      feature_creativity: På Pirtch kan du laga innlegg med lyd, film og bilete, du kan skildra media for betre tilgjenge, du kan laga avrøystingar, innhaldsåtvaringar og eigne smilefjes, du kan klyppa til småbilete og endå meir for å uttrykkja deg på nettet. Pirtch passar for deg, anten du vil skriva eller leggja ut kunst, musikk eller podkastar.
       feature_creativity_title: Ustoppeleg kreativt
-      feature_moderation: Med Mastodon bestemmer du sjølv. Kvar tenar har sine eigne reglar og retningsliner som blir laga lokalt og ikkje sentralt i eit stort firma, slik det er med andre sosiale nettverk. Det gjer at alle slags grupper kan få ein Mastodon-tenar som passar til dei. Du kan bli med på ein tenar som har reglar du er samd med, eller du kan laga din eigen tenar.
+      feature_moderation: Med Pirtch bestemmer du sjølv. Kvar tenar har sine eigne reglar og retningsliner som blir laga lokalt og ikkje sentralt i eit stort firma, slik det er med andre sosiale nettverk. Det gjer at alle slags grupper kan få ein Pirtch-tenar som passar til dei. Du kan bli med på ein tenar som har reglar du er samd med, eller du kan laga din eigen tenar.
       feature_moderation_title: Moderering slik det bør vera
       follow_action: Fylg
-      follow_step: Å fylgja interessante folk er det det handlar om på Mastodon.
+      follow_step: Å fylgja interessante folk er det det handlar om på Pirtch.
       follow_title: Tilpass tidslina di
       follows_subtitle: Fylg kjende folk
       follows_title: Kven du kan fylgja
@@ -2320,10 +2320,10 @@ nn:
       post_action: Skriv
       post_step: Sei hei til verda med tekst, bilete, filmar eller meiningsmålingar.
       post_title: Skriv ditt fyrste innlegg
-      share_step: Fortel venene dine korleis dei finn deg på Mastodon.
-      share_title: Del Mastodon-profilen din
+      share_step: Fortel venene dine korleis dei finn deg på Pirtch.
+      share_title: Del Pirtch-profilen din
       sign_in_action: Logg inn
-      subject: Velkomen til Mastodon
+      subject: Velkomen til Pirtch
       title: Velkomen om bord, %{name}!
   users:
     follow_limit_reached: Du kan ikkje fylgja fleire enn %{limit} folk
@@ -2336,7 +2336,7 @@ nn:
   verification:
     extra_instructions_html: <strong>Tips:</strong> Linken på nettsida di kan vera usynleg. Den viktige delen er <code>rel="me"</code>, som på nettstader med brukargenerert innhald vil hindra at andre kan låst som dei er deg. Du kan til og med bruka <code>link</code> i staden for <code>a</code> i toppteksten til sida, men HTML-koden må vera tilgjengeleg utan å måtte køyra JavaScript.
     here_is_how: Slik gjer du
-    hint_html: "<strong>Stadfesting av eigen identitet på Mastodon er for alle.</strong> Basert på opne nettstandardar, gratis no og for alltid. Alt du treng er ei personleg nettside der folk kjenner deg att. Om du lagar ein link som peikar på denne nettsida frå profilen din, vil profilen din få ein synleg indikator i dei tilfella der nettsida har ein link som peikar attende på profilen."
+    hint_html: "<strong>Stadfesting av eigen identitet på Pirtch er for alle.</strong> Basert på opne nettstandardar, gratis no og for alltid. Alt du treng er ei personleg nettside der folk kjenner deg att. Om du lagar ein link som peikar på denne nettsida frå profilen din, vil profilen din få ein synleg indikator i dei tilfella der nettsida har ein link som peikar attende på profilen."
     instructions_html: Kopier og lim inn i koden nedanfor i HTML-koden for nettsida di. Legg deretter adressa til nettsida di til i ei av ekstrafelta på profilen din frå fana "Rediger profil" og lagre endringane.
     verification: Stadfesting
     verified_links: Dine verifiserte lenker
@@ -2359,5 +2359,5 @@ nn:
     not_supported: Denne nettleseren støtter ikke sikkerhetsnøkler
     registered_on: Registrert den %{date}
   wrapstodon:
-    description: Sjå korleis %{name} brukte Mastodon i år!
-    title: Mastodon-året %{year} for %{name}
+    description: Sjå korleis %{name} brukte Pirtch i år!
+    title: Pirtch-året %{year} for %{name}

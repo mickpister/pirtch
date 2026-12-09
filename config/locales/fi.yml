@@ -1,11 +1,11 @@
 ---
 fi:
   about:
-    about_mastodon_html: 'Tulevaisuuden sosiaalinen verkosto: ei mainoksia, ei valvontaa, toteutettu avoimilla protokollilla ja hajautettu rakenne! Pidä tietosi ominasi Mastodonin avulla!'
+    about_pirtch_html: 'Tulevaisuuden sosiaalinen verkosto: ei mainoksia, ei valvontaa, toteutettu avoimilla protokollilla ja hajautettu rakenne! Pidä tietosi ominasi Pirtchin avulla!'
     contact_missing: Ei asetettu
     contact_unavailable: Ei saatavilla
-    default_thumbnail_description: Kaksi hymyilevää sarjakuvamastodonttia (jotka näyttävät norsuilta) heittelee paperilennokkia toisilleen. Taustalla on kirkkaansininen taivas ja kelluvia planeettoja, joilla on puita ja lisää mastodontteja.
-    hosted_on: Mastodon palvelimella %{domain}
+    default_thumbnail_description: Kaksi hymyilevää sarjakuvapirtchttia (jotka näyttävät norsuilta) heittelee paperilennokkia toisilleen. Taustalla on kirkkaansininen taivas ja kelluvia planeettoja, joilla on puita ja lisää pirtchtteja.
+    hosted_on: Pirtch palvelimella %{domain}
     title: Tietoja
   accounts:
     api_errors:
@@ -607,7 +607,7 @@ fi:
       index:
         disabled:
           cannot_be_enabled: Tekninen palveluntarjoajasi ei ole ottanut tätä omainaisuutta käyttöön palvelimellasi.
-          description: Tämä omainaisuus antaa määrättyjen käyttäjien lisätä profiiliinsa pienoisohjelman, jolloin vierailijat, joilla ei ole Mastodon-tiliä, voivat vastaanottaa hänen julkaisunsa sähköpostitse.
+          description: Tämä omainaisuus antaa määrättyjen käyttäjien lisätä profiiliinsa pienoisohjelman, jolloin vierailijat, joilla ei ole Pirtch-tiliä, voivat vastaanottaa hänen julkaisunsa sähköpostitse.
           get_started: Aloita
         lead: Salli vierailijoiden vastaanottaa määrättyjen tämän palvelimen tilien julkaisut sähköpostitse.
         title: Sähköpostiuutiskirjeet
@@ -979,7 +979,7 @@ fi:
         moderation: Moderointi
         special: Erityistä
       delete: Poista
-      description_html: "<strong>Käyttäjärooleilla</strong> voit mukauttaa sitä, mihin Mastodonin toimintoihin ja alueisiin käyttäjilläsi on pääsy."
+      description_html: "<strong>Käyttäjärooleilla</strong> voit mukauttaa sitä, mihin Pirtchin toimintoihin ja alueisiin käyttäjilläsi on pääsy."
       edit: Muokkaa roolia ”%{name}”
       everyone: Oletuskäyttöoikeudet
       everyone_full_description_html: Tämä on <strong>perusrooli</strong>, joka vaikuttaa <strong>kaikkiin käyttäjiin</strong>, jopa ilman asetettua roolia. Kaikki muut roolit perivät sen käyttöoikeudet.
@@ -1104,9 +1104,9 @@ fi:
             title: Palvelin ei ole vielä tarkistanut Sidekiq-määritystä
         software_version:
           ok:
-            title: Mastodon-palvelimesi on ajan tasalla
+            title: Pirtch-palvelimesi on ajan tasalla
           pending:
-            title: Päivitä Mastodon-palvelimesi
+            title: Päivitä Pirtch-palvelimesi
           unprocessed:
             title: Palvelin ei ole vielä tarkistanut ohjelmistopäivityksiä
       ignore:
@@ -1126,27 +1126,27 @@ fi:
         rules_hint: On olemassa erityinen alue sääntöjä, joita käyttäjien odotetaan noudattavan.
         title: Tietoja
       allow_referrer_origin:
-        desc: Kun käyttäjät napsauttavat ulkoisille sivustoille johtavia linkkejä, heidän selaimensa saattaa lähettää Mastodon-palvelimesi osoitteen viittauksena. Poista tämä käytöstä, jos se yksilöi käyttäjäsi, esimerkiksi jos tämä on henkilökohtainen Mastodon-palvelin.
-        title: Salli ulkoisten sivustojen nähdä Mastodon-palvelin liikenteen lähteenä
+        desc: Kun käyttäjät napsauttavat ulkoisille sivustoille johtavia linkkejä, heidän selaimensa saattaa lähettää Pirtch-palvelimesi osoitteen viittauksena. Poista tämä käytöstä, jos se yksilöi käyttäjäsi, esimerkiksi jos tämä on henkilökohtainen Pirtch-palvelin.
+        title: Salli ulkoisten sivustojen nähdä Pirtch-palvelin liikenteen lähteenä
       appearance:
-        preamble: Mukauta Mastodonin selainkäyttöliittymää.
+        preamble: Mukauta Pirtchin selainkäyttöliittymää.
         title: Ulkoasu
       branding:
-        preamble: Palvelimesi brändäys erottaa sen muista verkon palvelimista. Nämä tiedot voivat näkyä monissa eri ympäristöissä, kuten Mastodonin selainkäyttöliittymässä, natiivisovelluksissa, linkkien esikatseluissa muilla sivustoilla, viestintäsovelluksissa ja niin edelleen. Siksi nämä tiedot kannattaa pitää selvinä, lyhyinä ja ytimekkäinä.
+        preamble: Palvelimesi brändäys erottaa sen muista verkon palvelimista. Nämä tiedot voivat näkyä monissa eri ympäristöissä, kuten Pirtchin selainkäyttöliittymässä, natiivisovelluksissa, linkkien esikatseluissa muilla sivustoilla, viestintäsovelluksissa ja niin edelleen. Siksi nämä tiedot kannattaa pitää selvinä, lyhyinä ja ytimekkäinä.
         title: Brändäys
       captcha_enabled:
         desc_html: Tämä perustuu ulkoisiin hCaptchan skripteihin, mikä voi olla turvallisuus- ja yksityisyysongelma. Lisäksi <strong>tämä voi tehdä rekisteröitymisprosessista joillekin (erityisesti vammaisille) ihmisille huomattavasti vähemmän saavutettavan</strong>. Harkitse siksi vaihtoehtoisia toimia, kuten hyväksymis- tai kutsuperusteista rekisteröitymistä.
         title: Vaadi uusia käyttäjiä vahvistaamaan tilinsä ratkaisemalla CAPTCHA-vahvistus
       content_retention:
         danger_zone: Vaaravyöhyke
-        preamble: Määritä, miten käyttäjän luoma sisältö tallennetaan Mastodoniin.
+        preamble: Määritä, miten käyttäjän luoma sisältö tallennetaan Pirtchiin.
         title: Sisällön säilytys
       default_noindex:
         desc_html: Vaikuttaa kaikkiin käyttäjiin, jotka eivät ole muuttaneet tätä asetusta itse
         title: Jätä käyttäjät oletusarvoisesti hakukoneindeksoinnin ulkopuolelle
       discovery:
         follow_recommendations: Seurantasuositukset
-        preamble: Mielenkiintoisen sisällön esille tuominen on keskeistä perehdyttäessä uusia käyttäjiä, jotka eivät ehkä tunne ketään Mastodonissa. Hallitse, miten eri löydettävyysominaisuudet toimivat palvelimellasi.
+        preamble: Mielenkiintoisen sisällön esille tuominen on keskeistä perehdyttäessä uusia käyttäjiä, jotka eivät ehkä tunne ketään Pirtchissa. Hallitse, miten eri löydettävyysominaisuudet toimivat palvelimellasi.
         profile_directory: Profiilihakemisto
         public_timelines: Julkiset aikajanat
         title: Löydettävyys
@@ -1204,7 +1204,7 @@ fi:
     skip_to_content: Siirry sisältöön
     software_updates:
       critical_update: Kriittinen – päivitä viivyttelemättä
-      description: On suositeltavaa pitää Mastodon-asennus ajantasaisena ja siten hyödyntää uusimpia korjauksia sekä ominaisuuksia. Lisäksi joskus on ratkaisevan tärkeää päivittää Mastodon ajoissa tietoturvaongelmien välttämiseksi. Näistä syistä Mastodon tarkistaa päivitykset 30 minuutin välein, ja ilmoittaa sinulle sähköposti-ilmoitusasetustesi mukaisesti.
+      description: On suositeltavaa pitää Pirtch-asennus ajantasaisena ja siten hyödyntää uusimpia korjauksia sekä ominaisuuksia. Lisäksi joskus on ratkaisevan tärkeää päivittää Pirtch ajoissa tietoturvaongelmien välttämiseksi. Näistä syistä Pirtch tarkistaa päivitykset 30 minuutin välein, ja ilmoittaa sinulle sähköposti-ilmoitusasetustesi mukaisesti.
       documentation_link: Lue lisää
       nearing_eol: Tällä hetkellä käytössä olevan haaran tuki päättyy %{date}. Harkitse päivittämistä.
       release_notes: Julkaisutiedot
@@ -1425,7 +1425,7 @@ fi:
     webhooks:
       add_new: Lisää päätepiste
       delete: Poista
-      description_html: "<strong>Webhookin</strong> avulla Mastodon voi puskea sovellukseesi <strong>reaaliaikaisia ilmoituksia</strong> valituista tapahtumista, jotta sovelluksesi voi <strong>laukaista reaktioita automaattisesti</strong>."
+      description_html: "<strong>Webhookin</strong> avulla Pirtch voi puskea sovellukseesi <strong>reaaliaikaisia ilmoituksia</strong> valituista tapahtumista, jotta sovelluksesi voi <strong>laukaista reaktioita automaattisesti</strong>."
       disable: Poista käytöstä
       disabled: Poissa käytöstä
       edit: Muokkaa päätepistettä
@@ -1447,13 +1447,13 @@ fi:
       body: Palvelimen %{instance} moderaattorit eivät ole olleet viime aikoina aktiivisia. Tästä syystä rekisteröitymismenettely on automaattisesti vaihdettu erillishyväksyntöjä edellyttäväksi. Näin vähennetään riskiä palvelimen %{instance} käyttöön haitallisten toimijoiden alustana. Voit milloin tahansa palauttaa käyttöön vapaat rekisteröitymiset.
       subject: Rekisteröitymiset palvelimelle %{instance} on automaattisesti vaihdettu vaatimaan hyväksyntää
     end_of_support_out_of_support_warning:
-      body: Tällä hetkellä käytössä olevaa Mastodon-versiota ei enää tueta. Suosittelemme, että päivität mahdollisimman pian!
-      subject: Palvelimella %{instance} käytössä olevaa Mastodon-haaraa %{branch} ei enää tueta!
+      body: Tällä hetkellä käytössä olevaa Pirtch-versiota ei enää tueta. Suosittelemme, että päivität mahdollisimman pian!
+      subject: Palvelimella %{instance} käytössä olevaa Pirtch-haaraa %{branch} ei enää tueta!
     end_of_support_three_months_warning:
-      body: Tällä hetkellä palvelimellasi käytössä olevan Mastodon-version tuki päättyy 3 kuukauden kuluttua. Saatat haluta päivittää uudempaan haaraan etukäteen.
+      body: Tällä hetkellä palvelimellasi käytössä olevan Pirtch-version tuki päättyy 3 kuukauden kuluttua. Saatat haluta päivittää uudempaan haaraan etukäteen.
       subject: Palvelimella %{instance} käytössä olevan haaran %{branch} tuki päättyy 3 kuukauden kuluttua.
     end_of_support_two_weeks_warning:
-      body: Tällä hetkellä palvelimellasi käytössä olevan Mastodon-version tuki päättyy 2 viikon kuluttua. Suosittelemme päivittämään uudempaan haaraan etukäteen.
+      body: Tällä hetkellä palvelimellasi käytössä olevan Pirtch-version tuki päättyy 2 viikon kuluttua. Suosittelemme päivittämään uudempaan haaraan etukäteen.
       subject: Palvelimella %{instance} käytössä olevan haaran %{branch} tuki päättyy 2 viikon kuluttua.
     new_appeal:
       actions:
@@ -1468,8 +1468,8 @@ fi:
       next_steps: Voit hyväksyä valituksen, jolloin moderointipäätös kumoutuu, tai sivuuttaa sen.
       subject: "%{username} valittaa palvelinta %{instance} koskevasta moderointipäätöksestä"
     new_critical_software_updates:
-      body: Mastodonin uusia kriittisen tärkeitä versioita on julkaistu, joten saatat haluta päivittää niin pian kuin mahdollista!
-      subject: Palvelimelle %{instance} on saatavilla kriittisiä Mastodon-päivityksiä!
+      body: Pirtchin uusia kriittisen tärkeitä versioita on julkaistu, joten saatat haluta päivittää niin pian kuin mahdollista!
+      subject: Palvelimelle %{instance} on saatavilla kriittisiä Pirtch-päivityksiä!
     new_moderation_suggestions:
       subject: Uusia moderointiehdotuksia on saatavilla palvelimella %{instance}!
     new_pending_account:
@@ -1480,8 +1480,8 @@ fi:
       body_remote: Joku palvelimelta %{domain} raportoi kohteen %{target}
       subject: Uusi raportti palvelimelta %{instance} (nro %{id})
     new_software_updates:
-      body: Uusia Mastodon-versioita on julkaistu, joten saatat haluta päivittää!
-      subject: Palvelimelle %{instance} ovat saatavilla uusia Mastodon-versioita!
+      body: Uusia Pirtch-versioita on julkaistu, joten saatat haluta päivittää!
+      subject: Palvelimelle %{instance} ovat saatavilla uusia Pirtch-versioita!
     new_trends:
       body: 'Seuraavat kohteet on tarkistettava ennen kuin ne voidaan näyttää julkisesti:'
       new_trending_links:
@@ -1504,7 +1504,7 @@ fi:
     boosting_preferences: Tehostusasetukset
     boosting_preferences_info_html: "<strong>Vinkki:</strong> Asetuksista riippumatta <kbd>Vaihto</kbd> + <kbd>napsautus</kbd> %{icon} Tehosta-kuvakkeeseen tehostaa välittömästi."
     localization:
-      body: Mastodonin ovat kääntäneet vapaaehtoiset.
+      body: Pirtchin ovat kääntäneet vapaaehtoiset.
       guide_link: https://crowdin.com/project/mastodon
       guide_link_text: Kaikki voivat osallistua.
     sensitive_content: Arkaluonteinen sisältö
@@ -1542,8 +1542,8 @@ fi:
     delete_account: Poista tili
     delete_account_html: Jos haluat poistaa tilisi, voit <a href="%{path}">edetä tästä</a>. Sinua pyydetään vahvistamaan poisto.
     description:
-      prefix_invited_by_user: "@%{name} kutsuu sinut liittymään tälle Mastodonin palvelimelle!"
-      prefix_sign_up: Liity Mastodoniin tänään!
+      prefix_invited_by_user: "@%{name} kutsuu sinut liittymään tälle Pirtchin palvelimelle!"
+      prefix_sign_up: Liity Pirtchiin tänään!
       suffix: Tilillä voit seurata ihmisiä, julkaista päivityksiä ja lähetellä viestejä muille käyttäjille miltä palvelimelta tahansa ja paljon muuta!
     didnt_get_confirmation: Etkö saanut vahvistuslinkkiä?
     dont_have_your_security_key: Eikö sinulla ole suojausavainta?
@@ -1584,7 +1584,7 @@ fi:
     setup:
       correct_email: Korjaa osoite
       email_below_hint_html: Tarkista roskapostikansiosi tai pyydä uusi viesti. Voit korjata sähköpostiosoitteesi tarvittaessa.
-      email_settings_hint_html: Jotta voit aloittaa Mastodonin käytön, napsauta linkkiä, jonka lähetimme osoitteeseen %{email}. Odotamme täällä.
+      email_settings_hint_html: Jotta voit aloittaa Pirtchin käytön, napsauta linkkiä, jonka lähetimme osoitteeseen %{email}. Odotamme täällä.
       link_not_received: Etkö saanut linkkiä?
       new_confirmation_instructions_sent: Saat pian uuden vahvistuslinkin sisältävän sähköpostiviestin!
       title: Tarkista sähköpostilaatikkosi
@@ -1595,7 +1595,7 @@ fi:
       title: Kirjaudu palvelimelle %{domain}
     sign_up:
       manual_review: Palvelimen %{domain} ylläpito tarkastaa rekisteröitymiset käsin. Helpottaaksesi rekisteröitymisesi käsittelyä kerro hieman itsestäsi ja siitä, miksi haluat luoda käyttäjätilin palvelimelle %{domain}.
-      preamble: Kun sinulla on tili tällä Mastodon-palvelimella, voit seurata kaikkia muita fediversumin käyttäjiä riippumatta siitä, missä heidän tilinsä on.
+      preamble: Kun sinulla on tili tällä Pirtch-palvelimella, voit seurata kaikkia muita fediversumin käyttäjiä riippumatta siitä, missä heidän tilinsä on.
       title: Otetaan %{domain} käyttöösi.
     status:
       account_status: Tilin tila
@@ -1611,7 +1611,7 @@ fi:
     user_privacy_agreement_html: Olen lukenut ja hyväksyn <a href="%{privacy_policy_path}" target="_blank">tietosuojakäytännön</a>
   author_attribution:
     example_title: Esimerkkiteksti
-    hint_html: Kirjoitatko uutisia tai blogitekstejä Mastodonin ulkopuolella? Määrää, kuinka tulet tunnustetuksi, kun niitä jaetaan Mastodonissa.
+    hint_html: Kirjoitatko uutisia tai blogitekstejä Pirtchin ulkopuolella? Määrää, kuinka tulet tunnustetuksi, kun niitä jaetaan Pirtchissa.
     instructions: 'Varmista, että artikkelisi HTML:ssä on tämä koodi:'
     more_from_html: Lisää tekijältä %{name}
     s_blog: Käyttäjän %{name} blogi
@@ -1719,9 +1719,9 @@ fi:
       subject: Vahvista sähköpostiosoitteesi
       title: Otetaanko vastaan sähköpostipäivityksiä käyttäjältä %{name}?
     notification:
-      create_account: Luo Mastodon-tili
+      create_account: Luo Pirtch-tili
       footer:
-        privacy_html: Sähköposti lähetetään verkkotunnuksesta %{domain}, Mastodonin tarjoamalta palvelimelta. Jos haluat ymmärtää, miten tämä palvelin käsittelee henkilötietojasi, katso <a href="%{privacy_policy_path}">tietosuojakäytäntö</a>.
+        privacy_html: Sähköposti lähetetään verkkotunnuksesta %{domain}, Pirtchin tarjoamalta palvelimelta. Jos haluat ymmärtää, miten tämä palvelin käsittelee henkilötietojasi, katso <a href="%{privacy_policy_path}">tietosuojakäytäntö</a>.
         reason_for_email_html: Saat tämän sähköpostiviestin, koska olet tilannut sähköpostipäivitykset käyttäjältä %{name}. Etkö halua näitä sähköpostiviestejä? <a href="%{unsubscribe_path}">Peruuta tilaus</a>
       interact_with_this_post:
         one: Ole vuorovaikutuksessa tämän julkaisun kanssa ja löydä lisää sen kaltaista.
@@ -1764,7 +1764,7 @@ fi:
       title: Sivu ei ole oikein
     '503': Sivua ei voitu näyttää palvelimen väliaikaisen vian vuoksi.
     go_home: Siirry kotiin
-    noscript_html: Käyttääksesi Mastodonin verkkosovellusta, ota JavaScript käyttöön. Vaihtoehtoisesti voit kokeilla käyttämällesi alustalle kehitettyjä Mastodonin <a href="%{apps_path}">natiivisovelluksia</a>.
+    noscript_html: Käyttääksesi Pirtchin verkkosovellusta, ota JavaScript käyttöön. Vaihtoehtoisesti voit kokeilla käyttämällesi alustalle kehitettyjä Pirtchin <a href="%{apps_path}">natiivisovelluksia</a>.
   existing_username_validator:
     not_found: paikallista käyttäjää ei löydy kyseisellä käyttäjänimellä
     not_found_multiple: käyttäjänimiä %{usernames} ei löytynyt
@@ -2052,10 +2052,10 @@ fi:
     collection_update:
       title_html: "%{name} päivitti kokoelman, jossa olet"
     generic:
-      sign_in: Kirjaudu sisään Mastodonin selainsovellukseen
-      summary_html: Olet sovelluksessa, joka ei tue uusinta Mastodonin versiota. %{link} täyden toiminnallisuuden mahdollistamiseksi.
+      sign_in: Kirjaudu sisään Pirtchin selainsovellukseen
+      summary_html: Olet sovelluksessa, joka ei tue uusinta Pirtchin versiota. %{link} täyden toiminnallisuuden mahdollistamiseksi.
     moderation_warning:
-      summary_html: Olet sovelluksessa, joka ei tue uusinta Mastodonin versiota. %{link}.
+      summary_html: Olet sovelluksessa, joka ei tue uusinta Pirtchin versiota. %{link}.
       title: Olet saanut moderointivaroituksen.
     severed_relationships:
       summary_html: Palvelimen %{from} ylläpitäjä on jäädyttänyt palvelimen %{target}, mikä tarkoitaa, että et voi enää vastaanottaa päivityksiä sieltä etkä olla vuorovaikutuksessa sen kanssa. %{link} nähdäksesi luettelon menetetyistä suhteista.
@@ -2156,14 +2156,14 @@ fi:
     public_timelines: Julkiset aikajanat
   privacy:
     email_subscriptions: Lähetä julkaisut sähköpostitse
-    email_subscriptions_hint_html: Lisää profiiliisi sähköpostintilauslomake, joka näkyy kirjautumattomille käyttäjille. Kun vierailijat syöttävät sähköpostiosoitteensa ja hyväksyvät tilauksen, Mastodon lähettää sähköpostipäivityksiä julkisista julkaisuistasi.
-    hint_html: "<strong>Määritä, kuinka haluat profiilisi ja julkaisujesi löytyvän.</strong> Mastodonissa on monia ominaisuuksia, joiden käyttöönotto voi auttaa sinua tavoittamaan laajemman yleisön. Käytä hetki tarkistaaksesi, sopivatko nämä asetukset käyttöösi."
+    email_subscriptions_hint_html: Lisää profiiliisi sähköpostintilauslomake, joka näkyy kirjautumattomille käyttäjille. Kun vierailijat syöttävät sähköpostiosoitteensa ja hyväksyvät tilauksen, Pirtch lähettää sähköpostipäivityksiä julkisista julkaisuistasi.
+    hint_html: "<strong>Määritä, kuinka haluat profiilisi ja julkaisujesi löytyvän.</strong> Pirtchissa on monia ominaisuuksia, joiden käyttöönotto voi auttaa sinua tavoittamaan laajemman yleisön. Käytä hetki tarkistaaksesi, sopivatko nämä asetukset käyttöösi."
     privacy: Yksityisyys
     privacy_hint_html: Määritä, kuinka paljon muita avustavia tietoja haluat paljastaa. Käyttäjät löytävät kiinnostavia profiileja ja hienoja sovelluksia, kun he selaavat toisten seuraamia käyttäjiä ja kun he näkevät, millä sovelluksilla nämä julkaisevat. Saatat kuitenkin haluta piilottaa nämä tiedot.
     reach: Tavoittavuus
     reach_hint_html: Määritä, haluatko tulla uusien käyttäjien löytämäksi ja seuraamaksi. Haluatko julkaisujesi näkyvän Selaa-sivulla? Haluatko muiden käyttäjien näkevän sinut seurantasuosituksissaan? Haluatko hyväksyä kaikki uudet seuraajat automaattisesti vai päättää jokaisesta erikseen?
     search: Haku
-    search_hint_html: Määritä, kuinka haluat tulla löydetyksi. Haluatko, että sinut löydetään julkisten julkaisujesi perusteella? Haluatko, että Mastodonin ulkopuoliset ihmiset löytävät profiilisi tehdessään hakuja verkossa? Otathan huomioon, ettei julkisten tietojen täyttä kaikista hakukoneista poisjäämistä voi taata.
+    search_hint_html: Määritä, kuinka haluat tulla löydetyksi. Haluatko, että sinut löydetään julkisten julkaisujesi perusteella? Haluatko, että Pirtchin ulkopuoliset ihmiset löytävät profiilisi tehdessään hakuja verkossa? Otathan huomioon, ettei julkisten tietojen täyttä kaikista hakukoneista poisjäämistä voi taata.
     title: Yksityisyys ja tavoittavuus
   privacy_policy:
     title: Tietosuojakäytäntö
@@ -2242,7 +2242,7 @@ fi:
     current_session: Nykyinen istunto
     date: Päivämäärä
     description: "%{browser} %{platform}"
-    explanation: Nämä verkkoselaimet ovat parhaillaan kirjautuneena Mastodon-tilillesi.
+    explanation: Nämä verkkoselaimet ovat parhaillaan kirjautuneena Pirtch-tilillesi.
     ip: IP-osoite
     platforms:
       adobe_air: alustalla Adobe Air
@@ -2268,7 +2268,7 @@ fi:
     aliases: Tilin aliakset
     appearance: Ulkoasu
     authorized_apps: Valtuutetut sovellukset
-    back: Takaisin Mastodoniin
+    back: Takaisin Pirtchiin
     development: Kehitys
     edit_profile: Muokkaa profiilia
     export: Vie
@@ -2342,9 +2342,9 @@ fi:
       direct: Yksityismaininta
       private: Vain seuraajat
       public: Julkinen
-      public_long: Kuka tahansa Mastodonissa ja sen ulkopuolella
+      public_long: Kuka tahansa Pirtchissa ja sen ulkopuolella
       unlisted: Vaivihkaa julkinen
-      unlisted_long: Piilotetaan Mastodonin hakutuloksista, trendeistä ja julkisilta aikajanoilta
+      unlisted_long: Piilotetaan Pirtchin hakutuloksista, trendeistä ja julkisilta aikajanoilta
   statuses_cleanup:
     enabled: Poista vanhat julkaisut automaattisesti
     enabled_hint: Poistaa julkaisusi automaattisesti, kun ne saavuttavat valitun ikäkynnyksen, ellei jokin alla olevista poikkeuksista tule kyseeseen
@@ -2395,7 +2395,7 @@ fi:
     review_link: Käy käyttöehdot läpi
     title: Palvelimen %{domain} käyttöehdot muuttuvat
   themes:
-    default: Mastodon
+    default: Pirtch
   time:
     formats:
       default: "%-d.%-m.%Y klo %-H.%M"
@@ -2421,7 +2421,7 @@ fi:
     recovery_codes_regenerated: Uusien palautuskoodien luonti onnistui
     recovery_instructions_html: Jos menetät puhelimesi, voit kirjautua tilillesi jollakin alla olevista palautuskoodeista. <strong>Pidä palautuskoodit hyvässä tallessa</strong>. Voit esimerkiksi tulostaa ne ja säilyttää muiden tärkeiden papereiden joukossa.
     resume_app_authorization: Jatka sovelluksen valtuutusta
-    role_requirement: "%{domain} vaatii ottamaan kaksivaiheisen todennuksen käyttöön ennen kuin voit käyttää Mastodonia."
+    role_requirement: "%{domain} vaatii ottamaan kaksivaiheisen todennuksen käyttöön ennen kuin voit käyttää Pirtchia."
     webauthn: Suojausavaimet
   unsubscriptions:
     create:
@@ -2430,7 +2430,7 @@ fi:
         confirmation_html: Et saa enää sähköpostia käyttäjältä %{name}.
       title: Olet peruuttanut tilauksen
       user:
-        confirmation_html: Et saa enää %{type} Mastodon-palvelimelta %{domain}.
+        confirmation_html: Et saa enää %{type} Pirtch-palvelimelta %{domain}.
     notification_emails:
       favourite: sähköposti-ilmoituksia suosikkeihin lisäämisistä
       follow: sähköposti-ilmoituksia seuraamisista
@@ -2443,7 +2443,7 @@ fi:
         confirmation_html: Lakkaat saamasta sähköpostia, kun tämä tili julkaisee uutta.
         title: Peruutetaanko käyttäjän %{name} tilaus?
       user:
-        confirmation_html: Lakkaat saamasta %{type} Mastodon-palvelimelta %{domain}.
+        confirmation_html: Lakkaat saamasta %{type} Pirtch-palvelimelta %{domain}.
         title: Peruutetaanko tilaus aiheesta %{type}?
   user_mailer:
     announcement_published:
@@ -2462,7 +2462,7 @@ fi:
       subtitle: Valituksesi on hylätty.
       title: Valitus hylätty
     backup_ready:
-      explanation: Olet pyytänyt täyden varmuuskopion Mastodon-tilistäsi.
+      explanation: Olet pyytänyt täyden varmuuskopion Pirtch-tilistäsi.
       extra: Se on nyt valmis ladattavaksi!
       subject: Arkisto on valmiina ladattavaksi
       title: Arkiston tallennus
@@ -2529,7 +2529,7 @@ fi:
       apps_android_action: Hanki Google Playstä
       apps_ios_action: Lataa App Storesta
       apps_step: Lataa viralliset sovelluksemme.
-      apps_title: Mastodon-sovellukset
+      apps_title: Pirtch-sovellukset
       checklist_subtitle: 'Näin pääset alkuun tällä uudella sosiaalisella alustalla:'
       checklist_title: Tervetulon tarkistuslista
       edit_profile_action: Mukauta
@@ -2537,16 +2537,16 @@ fi:
       edit_profile_title: Mukauta profiiliasi
       explanation: Näillä vinkeillä pääset alkuun
       feature_action: Lue lisää
-      feature_audience: Mastodon tarjoaa sinulle ainutlaatuisen mahdollisuuden hallita yleisöäsi ilman välikäsiä. Omassa infrastruktuurissasi toimiva Mastodon on täysin hallinnassasi ja antaa sinun seurata ja tulla seuratuksi miltä tahansa verkon Mastodon-palvelimelta.
+      feature_audience: Pirtch tarjoaa sinulle ainutlaatuisen mahdollisuuden hallita yleisöäsi ilman välikäsiä. Omassa infrastruktuurissasi toimiva Pirtch on täysin hallinnassasi ja antaa sinun seurata ja tulla seuratuksi miltä tahansa verkon Pirtch-palvelimelta.
       feature_audience_title: Rakenna yleisöäsi luottavaisin mielin
-      feature_control: Tiedät itse parhaiten, mitä haluat nähdä kotisyötteessäsi. Ei algoritmeja eikä mainoksia tuhlaamassa aikaasi. Seuraa yhdellä tilillä ketä tahansa, miltä tahansa Mastodon-palvelimelta, vastaanota heidän julkaisunsa aikajärjestyksessä ja tee omasta internetin nurkastasi hieman enemmän omanlaisesi.
+      feature_control: Tiedät itse parhaiten, mitä haluat nähdä kotisyötteessäsi. Ei algoritmeja eikä mainoksia tuhlaamassa aikaasi. Seuraa yhdellä tilillä ketä tahansa, miltä tahansa Pirtch-palvelimelta, vastaanota heidän julkaisunsa aikajärjestyksessä ja tee omasta internetin nurkastasi hieman enemmän omanlaisesi.
       feature_control_title: Pidä aikajanasi hallussasi
-      feature_creativity: Mastodon tukee ääni-, video- ja kuvajulkaisuja, saavutettavuuskuvauksia, äänestyksiä, sisältövaroituksia, animoituja avattaria, mukautettuja emojeita, pikkukuvien rajauksen hallintaa ja paljon muuta, mikä auttaa ilmaisemaan itseäsi verkossa. Julkaisetpa sitten taidetta, musiikkia tai podcastia, Mastodon on sinua varten.
+      feature_creativity: Pirtch tukee ääni-, video- ja kuvajulkaisuja, saavutettavuuskuvauksia, äänestyksiä, sisältövaroituksia, animoituja avattaria, mukautettuja emojeita, pikkukuvien rajauksen hallintaa ja paljon muuta, mikä auttaa ilmaisemaan itseäsi verkossa. Julkaisetpa sitten taidetta, musiikkia tai podcastia, Pirtch on sinua varten.
       feature_creativity_title: Luovuutta vertaansa vailla
-      feature_moderation: Mastodon palauttaa päätöksenteon käsiisi. Jokainen palvelin luo omat sääntönsä ja määräyksensä, joita valvotaan paikallisesti eikä ylhäältä alas kuten kaupallisessa sosiaalisessa mediassa, mikä tekee siitä joustavimman vastaamaan eri ihmisryhmien tarpeisiin. Liity palvelimelle, jonka säännöt sopivat sinulle, tai ylläpidä omaa palvelinta.
+      feature_moderation: Pirtch palauttaa päätöksenteon käsiisi. Jokainen palvelin luo omat sääntönsä ja määräyksensä, joita valvotaan paikallisesti eikä ylhäältä alas kuten kaupallisessa sosiaalisessa mediassa, mikä tekee siitä joustavimman vastaamaan eri ihmisryhmien tarpeisiin. Liity palvelimelle, jonka säännöt sopivat sinulle, tai ylläpidä omaa palvelinta.
       feature_moderation_title: Moderointi juuri kuten sen pitäisi olla
       follow_action: Seuraa
-      follow_step: Mastodonissa on kyse kiinnostavien käyttäjien seuraamisesta.
+      follow_step: Pirtchissa on kyse kiinnostavien käyttäjien seuraamisesta.
       follow_title: Mukauta kotisyötettäsi
       follows_subtitle: Seuraa tunnettuja tilejä
       follows_title: Seurantaehdotuksia
@@ -2560,10 +2560,10 @@ fi:
       post_action: Laadi
       post_step: Tervehdi maailmaa sanoin, kuvin, videoin ja äänestyksin.
       post_title: Tee ensimmäinen julkaisusi
-      share_step: Kerro ystävillesi, kuinka sinut voi löytää Mastodonista.
-      share_title: Jaa Mastodon-profiilisi
+      share_step: Kerro ystävillesi, kuinka sinut voi löytää Pirtchista.
+      share_title: Jaa Pirtch-profiilisi
       sign_in_action: Kirjaudu sisään
-      subject: Tervetuloa Mastodoniin
+      subject: Tervetuloa Pirtchiin
       title: Tervetuloa mukaan, %{name}!
   users:
     follow_limit_reached: Et voi seurata yli %{limit} käyttäjää
@@ -2579,7 +2579,7 @@ fi:
   verification:
     extra_instructions_html: <strong>Vinkki:</strong> Verkkosivustollasi oleva linkki voi olla myös näkymätön. Olennainen osuus on <code>rel="me"</code>, joka estää toiseksi henkilöksi tekeytymisen verkkosivustoilla, joilla on käyttäjien luomaa sisältöä. Voit käyttää jopa <code>link</code>-elementtiä sivun <code>head</code>-osassa elementin <code>a</code> sijaan, mutta HTML:n pitää olla käytettävissä ilman JavaScript-koodin suorittamista.
     here_is_how: Näin se onnistuu
-    hint_html: "<strong>Henkilöllisyyden vahvistaminen on Mastodonissa jokaisen käyttäjän ulottuvilla.</strong> Se perustuu avoimiin standardeihin ja on maksutonta nyt ja aina. Tarvitset vain henkilökohtaisen verkkosivuston, jonka perusteella sinut voidaan tunnistaa. Kun teet linkin tuolle verkkosivulle profiilistasi, tarkistamme, että verkkosivustolla on linkki takaisin profiiliisi, ja näytämme profiilissasi visuaalisen ilmaisimen."
+    hint_html: "<strong>Henkilöllisyyden vahvistaminen on Pirtchissa jokaisen käyttäjän ulottuvilla.</strong> Se perustuu avoimiin standardeihin ja on maksutonta nyt ja aina. Tarvitset vain henkilökohtaisen verkkosivuston, jonka perusteella sinut voidaan tunnistaa. Kun teet linkin tuolle verkkosivulle profiilistasi, tarkistamme, että verkkosivustolla on linkki takaisin profiiliisi, ja näytämme profiilissasi visuaalisen ilmaisimen."
     instructions_html: Kopioi ja liitä seuraava koodi verkkosivustosi HTML-lähdekoodiin. Lisää sitten verkkosivustosi osoite johonkin profiilisi lisäkentistä ”Muokkaa profiilia” -⁠välilehdellä ja tallenna muutokset.
     verification: Vahvistus
     verified_links: Vahvistetut linkkisi
@@ -2602,5 +2602,5 @@ fi:
     not_supported: Tämä selain ei tue suojausavaimia
     registered_on: Rekisteröity %{date}
   wrapstodon:
-    description: Katso, kuinka %{name} käytti Mastodonia tänä vuonna!
+    description: Katso, kuinka %{name} käytti Pirtchia tänä vuonna!
     title: Käyttäjän %{name} Wrapstodon vuodelle %{year}

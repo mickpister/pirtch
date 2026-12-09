@@ -8,7 +8,7 @@ class QuoteIdsToTimestampIds < ActiveRecord::Migration[8.0]
     end
 
     # Make sure we have a sequence to use.
-    Mastodon::Snowflake.ensure_id_sequences_exist
+    Pirtch::Snowflake.ensure_id_sequences_exist
   end
 
   def down

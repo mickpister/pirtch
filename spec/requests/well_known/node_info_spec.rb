@@ -63,7 +63,7 @@ RSpec.describe 'The well-known node-info endpoints' do
 
     let(:expected_metadata) do
       {
-        nodeName:	'Mastodon',
+        nodeName:	'Pirtch',
         nodeDescription:	'',
         optInServerDirectory: 'true',
         optInServerRecommendation: false,

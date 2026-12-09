@@ -147,7 +147,7 @@ class REST::InstanceSerializer < ActiveModel::Serializer
   end
 
   def api_versions
-    Mastodon::Version.api_versions
+    Pirtch::Version.api_versions
   end
 
   def wrapstodon
@@ -165,7 +165,7 @@ class REST::InstanceSerializer < ActiveModel::Serializer
   end
 
   def limited_federation?
-    Rails.configuration.x.mastodon.limited_federation_mode
+    Rails.configuration.x.pirtch.limited_federation_mode
   end
 
   def markdown

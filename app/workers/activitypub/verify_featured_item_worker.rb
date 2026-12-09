@@ -14,7 +14,7 @@ class ActivityPub::VerifyFeaturedItemWorker
   rescue ActiveRecord::RecordNotFound
     # Do nothing
     nil
-  rescue Mastodon::UnexpectedResponseError => e
+  rescue Pirtch::UnexpectedResponseError => e
     raise e unless response_error_unsalvageable?(e.response)
   end
 end

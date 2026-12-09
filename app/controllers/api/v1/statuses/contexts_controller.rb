@@ -61,7 +61,7 @@ class Api::V1::Statuses::ContextsController < Api::BaseController
   def set_status
     @status = Status.find(params[:status_id])
     authorize @status, :show?
-  rescue ActiveRecord::RecordNotFound, Mastodon::NotPermittedError
+  rescue ActiveRecord::RecordNotFound, Pirtch::NotPermittedError
     not_found
   end
 end

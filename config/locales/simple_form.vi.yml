@@ -4,10 +4,10 @@ vi:
     hints:
       account:
         attribution_domains: Nhập mỗi cái một dòng, để tránh bị ghi nhận sai.
-        discoverable: Bạn có thể được nêu bật trong một gói khởi đầu của người khác. Bạn và tút công khai của bạn sẽ được đề xuất trên Mastodon.
+        discoverable: Bạn có thể được nêu bật trong một gói khởi đầu của người khác. Bạn và tút công khai của bạn sẽ được đề xuất trên Pirtch.
         display_name: Tên đầy đủ hoặc biệt danh đều được.
         fields: Website, nghề nghiệp, tuổi hoặc bất kỳ thứ gì bạn thích.
-        indexable: Mọi người có thể tìm kiếm và tương tác với những tút công khai của bạn trên Mastodon.
+        indexable: Mọi người có thể tìm kiếm và tương tác với những tút công khai của bạn trên Pirtch.
         note: 'Bạn có thể @aiđó hoặc #hashtags.'
         show_collections: Mọi người sẽ biết bạn theo dõi ai và ai theo dõi bạn.
         unlocked: Mọi người sẽ theo dõi bạn mà không cần bạn cho phép.
@@ -59,9 +59,9 @@ vi:
         scopes: Ứng dụng sẽ được phép truy cập những API nào. Nếu bạn chọn quyền cấp cao nhất, không cần chọn quyền nhỏ.
         setting_advanced_layout: Bố cục hiển thị nhiều cột. Cho phép bạn xem bảng tin, thông báo và một cột thứ ba tùy ý. Không nên dùng trên màn hình nhỏ.
         setting_aggregate_reblogs: Không hiển thị lại những tút đăng lại đã có đăng lại trước đó (áp dụng cho những tút mới)
-        setting_always_send_emails: Không gởi thông báo qua email khi bạn đang hoạt động trên Mastodon
+        setting_always_send_emails: Không gởi thông báo qua email khi bạn đang hoạt động trên Pirtch
         setting_boost_modal: Nếu bật, trước khi đăng lại sẽ mở hộp thoại xác nhận - trong đó bạn có thể thay đổi mức độ hiển thị tút của mình.
-        setting_default_quote_policy_private: Không thể trích dẫn tút chỉ dành cho người theo dõi trên Mastodon.
+        setting_default_quote_policy_private: Không thể trích dẫn tút chỉ dành cho người theo dõi trên Pirtch.
         setting_default_quote_policy_unlisted: Khi ai đó trích dẫn bạn, tút của họ cũng sẽ bị ẩn khỏi bảng tin công khai.
         setting_default_sensitive: Bắt buộc nhấn vào mới có thể xem
         setting_display_media_default: Cảnh báo trước khi hiện media nhạy cảm
@@ -93,7 +93,7 @@ vi:
         bootstrap_timeline_accounts: Những tài khoản này sẽ được ghim lên đầu danh sách đề xuất theo dõi của người dùng mới. Hãy cung cấp danh sách các tài khoản được phân tách bằng dấu phẩy.
         closed_registrations_message: Được hiển thị khi đóng đăng ký
         content_cache_retention_period: Tất cả tút từ các máy chủ khác (bao gồm cả đăng lại và trả lời) sẽ bị xóa sau số ngày được chỉ định mà không tính đến bất kỳ tương tác nào của người dùng cục bộ với các tút đó. Điều này bao gồm các tút mà người dùng cục bộ đã đánh dấu nó là dấu trang hoặc mục yêu thích. Những lượt nhắc riêng tư giữa những người dùng từ các máy chủ khác nhau cũng sẽ bị mất và không thể khôi phục. Việc sử dụng cài đặt này dành cho các trường hợp có mục đích đặc biệt và phá vỡ nhiều kỳ vọng của người dùng khi được triển khai cho mục đích sử dụng chung.
-        custom_css: Bạn có thể tùy chỉnh phong cách trên bản web của Mastodon.
+        custom_css: Bạn có thể tùy chỉnh phong cách trên bản web của Pirtch.
         custom_robots_html: <a href="%{path}">Cú pháp</a>
         email_footer_text: Văn bản tùy chọn chỉ xuất hiện ở phần chân trang của bản tin email.
         favicon: WEBP, PNG, GIF hoặc JPG. Dùng favicon Maston tùy chỉnh.
@@ -103,11 +103,11 @@ vi:
         min_age: Thành viên sẽ được yêu cầu xác nhận ngày sinh của họ trong quá trình đăng ký
         override_robots: Cho phép bạn tùy chỉnh quyền truy cập của các bot biết-tuân thủ
         peers_api_enabled: Danh sách các máy chủ khác mà máy chủ này đã liên hợp. Không có dữ liệu nào được đưa vào đây về việc bạn có liên kết với một máy chủ nhất định hay không, chỉ là máy chủ của bạn biết về nó. Điều này được sử dụng bởi các dịch vụ thu thập số liệu thống kê về liên kết theo nghĩa chung.
-        postpone_confirmation_emails: Khi cài đặt này được bật, các email xác minh dành cho những tài khoản đang chờ phê duyệt sẽ chỉ được gửi đi sau khi các tài khoản đó đã được phê duyệt. Điều này có thể gây bất tiện cho người dùng trong quá trình đăng ký, vì họ vẫn cần xác nhận địa chỉ email của mình kịp thời sau khi nhận được email, nhưng lại không còn quyền kiểm soát thời điểm email đó được gửi đi. Hơn nữa, điều này có thể làm tăng khối lượng công việc cho người kiểm duyệt, do Mastodon sẽ không thể lọc bỏ các tài khoản đang chờ phê duyệt có địa chỉ email không hợp lệ trước khi chúng được phê duyệt.
+        postpone_confirmation_emails: Khi cài đặt này được bật, các email xác minh dành cho những tài khoản đang chờ phê duyệt sẽ chỉ được gửi đi sau khi các tài khoản đó đã được phê duyệt. Điều này có thể gây bất tiện cho người dùng trong quá trình đăng ký, vì họ vẫn cần xác nhận địa chỉ email của mình kịp thời sau khi nhận được email, nhưng lại không còn quyền kiểm soát thời điểm email đó được gửi đi. Hơn nữa, điều này có thể làm tăng khối lượng công việc cho người kiểm duyệt, do Pirtch sẽ không thể lọc bỏ các tài khoản đang chờ phê duyệt có địa chỉ email không hợp lệ trước khi chúng được phê duyệt.
         profile_directory: Liệt kê tất cả người đã chọn tham gia để có thể khám phá.
         require_invite_text: Khi đăng ký yêu cầu phê duyệt thủ công, hãy đặt câu hỏi "Tại sao bạn muốn tham gia?" nhập văn bản bắt buộc thay vì tùy chọn
         site_contact_email: Cách mọi người có thể liên hệ với bạn khi có thắc mắc về pháp lý hoặc hỗ trợ.
-        site_contact_username: Cách mọi người có thể liên hệ với bạn trên Mastodon.
+        site_contact_username: Cách mọi người có thể liên hệ với bạn trên Pirtch.
         site_extended_description: Bất kỳ thông tin bổ sung nào cũng có thể hữu ích cho khách truy cập và người dùng của bạn. Có thể được soạn bằng cú pháp Markdown.
         site_short_description: Mô tả ngắn gọn để giúp nhận định máy chủ của bạn. Ai đang điều hành nó, nó là cho ai?
         site_terms: Sử dụng chính sách bảo mật của riêng bạn hoặc để trống để sử dụng mặc định. Có thể soạn bằng cú pháp Markdown.
@@ -118,11 +118,11 @@ vi:
         thumbnail_description: Mô tả hình ảnh để giúp người khiếm thị hiểu nội dung của hình ảnh.
         trendable_by_default: Bỏ qua việc duyệt thủ công nội dung xu hướng. Các mục riêng lẻ vẫn có thể bị xóa khỏi xu hướng sau này.
         trends: Hiển thị những tút, hashtag và tin tức đang được thảo luận nhiều trên máy chủ của bạn.
-        wrapstodon: Cho phép người dùng máy chủ tạo bản tóm tắt vui nhộn về việc sử dụng Mastodon của họ trong năm. Tính năng này có sẵn từ ngày 10 đến ngày 31 tháng 12 hàng năm, và được cung cấp cho người dùng đã đăng ít nhất một tút Công khai hoặc Riêng tư và sử dụng ít nhất một hashtag trong năm.
+        wrapstodon: Cho phép người dùng máy chủ tạo bản tóm tắt vui nhộn về việc sử dụng Pirtch của họ trong năm. Tính năng này có sẵn từ ngày 10 đến ngày 31 tháng 12 hàng năm, và được cung cấp cho người dùng đã đăng ít nhất một tút Công khai hoặc Riêng tư và sử dụng ít nhất một hashtag trong năm.
       form_challenge:
         current_password: Biểu mẫu này an toàn
       imports:
-        data: Tệp CSV được xuất từ máy chủ Mastodon khác
+        data: Tệp CSV được xuất từ máy chủ Pirtch khác
       invite_request:
         text: Điều này sẽ giúp chúng tôi phê duyệt đăng ký của bạn
       ip_block:
@@ -179,7 +179,7 @@ vi:
         name: Tên công khai của vai trò, nếu vai trò được đặt để hiển thị dưới dạng huy hiệu
         permissions_as_keys: Người có vai trò này sẽ có quyền truy cập vào...
         position: Vai trò cao hơn sẽ có quyền quyết định xung đột trong các tình huống. Các vai trò có mức độ ưu tiên thấp hơn chỉ có thể thực hiện một số hành động nhất định
-        require_2fa: Tài khoản với vai trò này sẽ bị bắt buộc thiết lập xác thực 2 bước để dùng Mastodon
+        require_2fa: Tài khoản với vai trò này sẽ bị bắt buộc thiết lập xác thực 2 bước để dùng Pirtch
       username_block:
         allow_with_approval: Thay vì cấm đăng ký ngay lập tức, bạn sẽ duyệt phù hợp trước khi đăng ký
         comparison: Xin hãy lưu ý đến Vấn đề Scunthorpe khi chặn các từ trùng khớp một phần
@@ -369,7 +369,7 @@ vi:
       notification_emails:
         appeal: Ai đó khiếu nại kiểm duyệt
         digest: Gửi email định kỳ
-        end_of_support: Phiên bản Mastodon hiện tại sắp kết thúc hỗ trợ
+        end_of_support: Phiên bản Pirtch hiện tại sắp kết thúc hỗ trợ
         favourite: Ai đó thích tút của bạn
         follow: Ai đó theo dõi bạn
         follow_request: Ai đó yêu cầu theo dõi bạn
@@ -382,7 +382,7 @@ vi:
         software_updates:
           all: Thông báo về mọi bản cập nhật
           critical: Chỉ thông báo bản cập nhật quan trọng
-          label: Đã có phiên bản Mastodon mới
+          label: Đã có phiên bản Pirtch mới
           none: Không bao giờ thông báo (không đề xuất)
           patch: Thông báo bản cập sửa lỗi
         trending_tag: Phê duyệt xu hướng mới

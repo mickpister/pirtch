@@ -1,11 +1,11 @@
 ---
 is:
   about:
-    about_mastodon_html: 'Samfélagsnet framtíðarinnar: Engar auglýsingar, ekkert eftirlit stórfyrirtækja, siðleg hönnun og engin miðstýring! Þú átt þín eigin gögn í Mastodon!'
+    about_pirtch_html: 'Samfélagsnet framtíðarinnar: Engar auglýsingar, ekkert eftirlit stórfyrirtækja, siðleg hönnun og engin miðstýring! Þú átt þín eigin gögn í Pirtch!'
     contact_missing: Ekki skilgreint
     contact_unavailable: Ekki til staðar
     default_thumbnail_description: Tveir brosandi teiknimyndaloðfílar (sem líkjast fílum) henda pappírsskutlu á milli sín. Umhverfis þá er blár himinn og fljótandi plánetur með trjám og fleiri loðfílum á þeim.
-    hosted_on: Mastodon hýst á %{domain}
+    hosted_on: Pirtch hýst á %{domain}
     title: Um hugbúnaðinn
   accounts:
     api_errors:
@@ -623,7 +623,7 @@ is:
       index:
         disabled:
           cannot_be_enabled: Tæknilega þjónustan hefur ekki virkjað þennan eiginleika á netþjóninum þínum.
-          description: Þessi eiginleiki gerir tilteknum notendum kleift að bæta við viðmótshluta á notendasniðin sín, sem gerir gestum án Mastodon-aðgangs kleift að fá færslurnar þeirra í tölvupósti.
+          description: Þessi eiginleiki gerir tilteknum notendum kleift að bæta við viðmótshluta á notendasniðin sín, sem gerir gestum án Pirtch-aðgangs kleift að fá færslurnar þeirra í tölvupósti.
           get_started: Byrjum á þessu
         lead: Leyfa gestum að sjá færslur frá útvöldum notendum á þessum netþjóni.
         title: Fréttabréf í tölvupósti
@@ -1037,7 +1037,7 @@ is:
         moderation: Umsjón
         special: Sérstakt
       delete: Eyða
-      description_html: Með <strong>hlutverkum notenda</strong> geturðu sérsniðið að hvaða aðgerðum og hvaða svæðum í Mastodon notendurnir þínir hafa aðgang.
+      description_html: Með <strong>hlutverkum notenda</strong> geturðu sérsniðið að hvaða aðgerðum og hvaða svæðum í Pirtch notendurnir þínir hafa aðgang.
       edit: Breyta hlutverki fyrir '%{name}'
       everyone: Sjálfgefnar heimildir
       everyone_full_description_html: Þetta er <strong>grunnhlutverk</strong> sem <strong>allir notendur</strong> fá, líka þeir sem ekki hafa fengið neitt sérstakt hlutverk. Öll önnur hlutverk erfa heimildir frá þessu.
@@ -1146,7 +1146,7 @@ is:
               cluster_health_red_html: Elasticsearch-klasinn er ekki í góðu standi (rauð staða), leitareiginleikar eru ekki tiltækir
               cluster_health_yellow_html: Elasticsearch-klasinn er ekki í góðu standi (gul staða), þú gætir viljað rannsaka málið
               index_mismatch_html: Elasticsearch atriðaskráningin er úrelt. Þú ættir að keyra <code>tootctl search deploy --only=%{mismatched_indexes_str}</code>
-              preset_html: Elasticsearch-klasinn þinn er með meira en einn hnút, en Mastodon er ekki sett upp til að nota þá
+              preset_html: Elasticsearch-klasinn þinn er með meira en einn hnút, en Pirtch er ekki sett upp til að nota þá
               preset_single_node_html: Elasticsearch-klasinn þinn er með aðeins einn hnút, <code>ES_PRESET</code> ætti að vera stillt á <code>single_node_cluster</code>
               reset_chewy_html: Elasticsearch-kerfisatriðaskráin þín er úrelt vegna breytinga á stillingum. Þú ættir að keyra <code>tootctl search deploy --reset-chewy</code> til að uppfæra hana
               running_check_html: Gat ekki tengst við Elasticsearch. Gakktu úr skugga um að það sé í gangi, eða gerðu full-texta leit óvirka
@@ -1198,13 +1198,13 @@ is:
           error:
             title: Villa kom upp við að athuga með hugbúnaðaruppfærslur
           ok:
-            title: Mastodon-tilvikið þitt er af nýjustu gerð
+            title: Pirtch-tilvikið þitt er af nýjustu gerð
           pending:
             lead:
-              patch_html: Uppfærsla með lagfæringum á Mastodon er tiltæk
-              regular_html: Það er til nýrri útgáfa Mastodon
-              urgent_html: Áríðandi uppfærsla Mastodon er tiltæk, uppfærðu eins fljótt og auðið er
-            title: Uppfærðu Mastodon-tilvikið þitt
+              patch_html: Uppfærsla með lagfæringum á Pirtch er tiltæk
+              regular_html: Það er til nýrri útgáfa Pirtch
+              urgent_html: Áríðandi uppfærsla Pirtch er tiltæk, uppfærðu eins fljótt og auðið er
+            title: Uppfærðu Pirtch-tilvikið þitt
           running:
             title: Netþjónninn þinn er að athuga hvort einhverjar hugbúnaðaruppfærslur bíði
           unprocessed:
@@ -1226,13 +1226,13 @@ is:
         rules_hint: Það er sérstakt svæði með þeim reglum sem ætlast er til að notendur þínir fari eftir.
         title: Um hugbúnaðinn
       allow_referrer_origin:
-        desc: Þegar notendurnir þínir smella á tengla á utanaðkomandi vefsvæði, gæti vafrinn þeirra sent vistfang Mastodon-þjónsins þíns sem tilvísanda (referrer). Gerðu þetta óvirkt ef slíkt myndi berskjalda notendurna, t.d. ef þetta er einkanetþjónn í Mastodon-sambandi.
-        title: Leyfa utanaðkomandi vefsvæðum að líta á Mastodon-þjóninn þinn sem efnisveitu
+        desc: Þegar notendurnir þínir smella á tengla á utanaðkomandi vefsvæði, gæti vafrinn þeirra sent vistfang Pirtch-þjónsins þíns sem tilvísanda (referrer). Gerðu þetta óvirkt ef slíkt myndi berskjalda notendurna, t.d. ef þetta er einkanetþjónn í Pirtch-sambandi.
+        title: Leyfa utanaðkomandi vefsvæðum að líta á Pirtch-þjóninn þinn sem efnisveitu
       appearance:
-        preamble: Sérsníddu vefviðmót Mastodon.
+        preamble: Sérsníddu vefviðmót Pirtch.
         title: Útlit
       branding:
-        preamble: Útlitsleg einkenni aðgreina netþjóninn þinn frá öðrum netþjónum á netkerfinu. Þessar upplýsingar geta birst á margvíslegum stöðum, eins og til dæmis í vefviðmóti Mastodon, einstökum forritum, í forskoðun tengla á öðrum vefsvæðum og innan samskiptaforrita, svo eitthvað sé talið. Þess vegna er vest að þessar upplýsingar séu skýrar, stuttar og tæmandi.
+        preamble: Útlitsleg einkenni aðgreina netþjóninn þinn frá öðrum netþjónum á netkerfinu. Þessar upplýsingar geta birst á margvíslegum stöðum, eins og til dæmis í vefviðmóti Pirtch, einstökum forritum, í forskoðun tengla á öðrum vefsvæðum og innan samskiptaforrita, svo eitthvað sé talið. Þess vegna er vest að þessar upplýsingar séu skýrar, stuttar og tæmandi.
         title: Útlitsleg aðgreining
       captcha_enabled:
         desc_html: |-
@@ -1241,17 +1241,17 @@ is:
         title: Nýir notendur munu þurfa að standast Turing skynpróf til að staðfesta notendaaðganginn
       content_retention:
         danger_zone: Hættusvæði
-        preamble: Stýrðu hvernig efni frá notendum sé geymt í Mastodon.
+        preamble: Stýrðu hvernig efni frá notendum sé geymt í Pirtch.
         title: Geymsla efnis
       crawlers:
-        preamble: Stýrðu hvernig bottar (sem haga sér vel) eins og leitarvélaskröpur geta átt í samskiptum við Mastodon-netþjóninn þinn. Illvígir bottar geta hunsað þessar stillingar og þarf því að útiloka með aðgerðum á netkerfinu.
+        preamble: Stýrðu hvernig bottar (sem haga sér vel) eins og leitarvélaskröpur geta átt í samskiptum við Pirtch-netþjóninn þinn. Illvígir bottar geta hunsað þessar stillingar og þarf því að útiloka með aðgerðum á netkerfinu.
         title: Stýringar vefskrapara
       default_noindex:
         desc_html: Hefur áhrif á alla þá notendur sem ekki hafa breytt þessum stillingum sjálfir
         title: Sjálfgefið láta notendur afþakka atriðaskráningu í leitarvélum
       discovery:
         follow_recommendations: Meðmæli um að fylgjast með
-        preamble: Að láta áhugavert efni koma skýrt fram er sérstaklega mikilvægt til að nálgast nýja notendur sem ekki þekkja neinn sem er á Mastodon. Stýrðu því hvernig hinir ýmsu eiginleikar við uppgötvun efnis virka á netþjóninum þínum.
+        preamble: Að láta áhugavert efni koma skýrt fram er sérstaklega mikilvægt til að nálgast nýja notendur sem ekki þekkja neinn sem er á Pirtch. Stýrðu því hvernig hinir ýmsu eiginleikar við uppgötvun efnis virka á netþjóninum þínum.
         profile_directory: Notendamappa
         public_timelines: Opinberar tímalínur
         title: Uppgötvun
@@ -1267,7 +1267,7 @@ is:
           description: Láttu netþjóninn þinn vera á skrám yfir netþjóna í líkingu við þá sem birtist á https://joinmastodon.org/servers.
           title: Settu netþjóninn þinn á skrána yfir netþjóna
         opt_in_server_recommendation:
-          description: Láttu netþjóninn þinn vera einn af þeim sem mælt er með við nýskráningu í forritum eins og opinbera Mastodon-forritinu.
+          description: Láttu netþjóninn þinn vera einn af þeim sem mælt er með við nýskráningu í forritum eins og opinbera Pirtch-forritinu.
           title: Settu netþjóninn þinn á skrá yfir netþjóna sem mælt er með
         preamble: Stýrðu því hve miklum upplýsingum um netþjóninn þinn sé deilt með öðrum þjónustum og því hve auðvelt eigi að vera að finna hann.
         privacy: Persónuvernd
@@ -1319,7 +1319,7 @@ is:
     skip_to_content: Fara beint í efni
     software_updates:
       critical_update: Áríðandi - uppfærðu eins fljótt og auðið er
-      description: Mælt er með því að þú haldir Mastodon-uppsetningunni þinni uppfærðri til að vera með nýjustu lagfæringar og eiginleika. Aukinheldur er mikilvægt að halda Mastodon uppfærðu til að komast hjá öryggisveilum. Af þessum ástæðum athugar Mastodon með uppfærslur á 30 mínútna fresti og mun gera þér viðvart í samræmi við stillingar þínar á tilkynningum í tölvupósti.
+      description: Mælt er með því að þú haldir Pirtch-uppsetningunni þinni uppfærðri til að vera með nýjustu lagfæringar og eiginleika. Aukinheldur er mikilvægt að halda Pirtch uppfærðu til að komast hjá öryggisveilum. Af þessum ástæðum athugar Pirtch með uppfærslur á 30 mínútna fresti og mun gera þér viðvart í samræmi við stillingar þínar á tilkynningum í tölvupósti.
       documentation_link: Kanna nánar
       nearing_eol: Stuðningur við kerfisgreinina sem þú ert að keyra mun hætta %{date}, íhugaðu að uppfæra.
       release_notes: Útgáfuupplýsingar
@@ -1546,7 +1546,7 @@ is:
     webhooks:
       add_new: Bæta við endapunkti
       delete: Eyða
-      description_html: "<strong>webhook-vefkrækja</strong> gerir Mastodon kleift að ýta <strong>rauntíma-tilkynningum</strong> um valda atburði til þinna eigin forrita, þannig að þau forrit getir <strong>sett sjálfvirk viðbrögð í gang</strong>."
+      description_html: "<strong>webhook-vefkrækja</strong> gerir Pirtch kleift að ýta <strong>rauntíma-tilkynningum</strong> um valda atburði til þinna eigin forrita, þannig að þau forrit getir <strong>sett sjálfvirk viðbrögð í gang</strong>."
       disable: Gera óvirkt
       disabled: Óvirkt
       edit: Breyta endapunkti
@@ -1568,14 +1568,14 @@ is:
       body: Vegna skorts á virkni umsjónaraðila að undanförnu, hafa nýskráningar á %{instance} sjálfkrafa verið stilltar á að þarfnast samþykktar umsjónaraðila, til að koma í veg fyrir að %{instance} verði mögulega misnotað af óprúttnum aðilum. Þú getur skipt hvenær sem er aftur yfir í opnar nýskráningar.
       subject: Nýskráningar á %{instance} hafa sjálfkrafa verið stilltar á að krefjast samþykktar
     end_of_support_out_of_support_warning:
-      body: Sú útgáfa Mastodon sem þú ert að keyra er ekki með neinn stuðning lengur. Við mælum með að þú uppfærir kerfið við fyrsta tækifæri!
-      subject: Mastodon %{branch} sem notuð er á %{instance} er ekki lengur með stuðning!
+      body: Sú útgáfa Pirtch sem þú ert að keyra er ekki með neinn stuðning lengur. Við mælum með að þú uppfærir kerfið við fyrsta tækifæri!
+      subject: Pirtch %{branch} sem notuð er á %{instance} er ekki lengur með stuðning!
     end_of_support_three_months_warning:
-      body: Sú útgáfa Mastodon sem þú ert að keyra hættir að fá stuðning eftir 3 mánuði. Þú gætir viljað uppfæra í nýrri kerfisgrein áður en að því kemur.
-      subject: Stuðningi við Mastodon %{branch} sem notuð er á %{instance} lýkur eftir 3 mánuði.
+      body: Sú útgáfa Pirtch sem þú ert að keyra hættir að fá stuðning eftir 3 mánuði. Þú gætir viljað uppfæra í nýrri kerfisgrein áður en að því kemur.
+      subject: Stuðningi við Pirtch %{branch} sem notuð er á %{instance} lýkur eftir 3 mánuði.
     end_of_support_two_weeks_warning:
-      body: Sú útgáfa Mastodon sem þú ert að keyra hættir að fá stuðning eftir 2 vikur. Þú gætir viljað uppfæra í nýrri kerfisgrein áður en að því kemur.
-      subject: Stuðningi við Mastodon %{branch} sem notuð er á %{instance} lýkur eftir 2 vikur.
+      body: Sú útgáfa Pirtch sem þú ert að keyra hættir að fá stuðning eftir 2 vikur. Þú gætir viljað uppfæra í nýrri kerfisgrein áður en að því kemur.
+      subject: Stuðningi við Pirtch %{branch} sem notuð er á %{instance} lýkur eftir 2 vikur.
     new_appeal:
       actions:
         delete_statuses: að eyða færslum viðkomandi
@@ -1589,8 +1589,8 @@ is:
       next_steps: Þú getur samþykkt áfrýjunina til að afturkalla ákvörðun umsjónarmanns, eða hunsað hana.
       subject: "%{username} er að áfrýja ákvörðun umsjónarmanns tekinni á %{instance}"
     new_critical_software_updates:
-      body: Nýjar áríðandi uppfærslur fyrir Mastodon hafa verið gefnar út, þú gætir viljað uppfæra eins fljótt og mögulegt er!
-      subject: Áríðandi Mastodon-uppfærslur eru tiltækar fyrir %{instance}!
+      body: Nýjar áríðandi uppfærslur fyrir Pirtch hafa verið gefnar út, þú gætir viljað uppfæra eins fljótt og mögulegt er!
+      subject: Áríðandi Pirtch-uppfærslur eru tiltækar fyrir %{instance}!
     new_moderation_suggestions:
       body: Umsjónarlistarnir sem netþjónninn þinn er áskrifandi að hafa gefið út nýjar tillögur.
       subject: Nýjar umsjónartillögur eru tiltækar á %{instance}!
@@ -1605,8 +1605,8 @@ is:
       body_remote: Einhver frá %{domain} hefur kært %{target}
       subject: Ný kæra vegna %{instance} (#%{id})
     new_software_updates:
-      body: Nýjar uppfærslur fyrir Mastodon hafa verið gefnar út, þú gætir viljað uppfæra!
-      subject: Nýjar Mastodon-uppfærslur eru tiltækar fyrir %{instance}!
+      body: Nýjar uppfærslur fyrir Pirtch hafa verið gefnar út, þú gætir viljað uppfæra!
+      subject: Nýjar Pirtch-uppfærslur eru tiltækar fyrir %{instance}!
     new_trends:
       body: 'Eftirfarandi atriði þarfnast yfirferðar áður en hægt er að birta þau opinberlega:'
       new_trending_links:
@@ -1629,7 +1629,7 @@ is:
     boosting_preferences: Kjörstillingar fyrir endurbirtingar
     boosting_preferences_info_html: "<strong>Ábending:</strong> Hverjar svo sem stillingarnar eru, þá mun <kbd>Shift</kbd> + <kbd>smella</kbd> á %{icon} endurbirtingartáknið alltaf endurbirta strax."
     localization:
-      body: Mastodon er þýtt af sjálfboðaliðum.
+      body: Pirtch er þýtt af sjálfboðaliðum.
       guide_link: https://crowdin.com/project/mastodon/is
       guide_link_text: Allir geta tekið þátt.
     sensitive_content: Viðkvæmt efni
@@ -1669,9 +1669,9 @@ is:
     delete_account: Eyða notandaaðgangi
     delete_account_html: Ef þú vilt eyða notandaaðgangnum þínum, þá geturðu <a href="%{path}">farið í það hér</a>. Þú verður beðin/n um staðfestingu.
     description:
-      prefix_invited_by_user: "@%{name} býður þér að taka þátt á þessum Mastodon-vefþjóni!"
-      prefix_sign_up: Skráðu þig á Mastodon strax í dag!
-      suffix: Með notandaaðgangi geturðu fylgst með fólki, sent inn færslur og skipst á skilaboðum við notendur á hvaða Mastodon-vefþjóni sem er, auk margs fleira!
+      prefix_invited_by_user: "@%{name} býður þér að taka þátt á þessum Pirtch-vefþjóni!"
+      prefix_sign_up: Skráðu þig á Pirtch strax í dag!
+      suffix: Með notandaaðgangi geturðu fylgst með fólki, sent inn færslur og skipst á skilaboðum við notendur á hvaða Pirtch-vefþjóni sem er, auk margs fleira!
     didnt_get_confirmation: Fékkstu ekki staðfestingartengil?
     dont_have_your_security_key: Ertu ekki með öryggislykilinn þinn?
     forgot_password: Gleymdirðu lykilorðinu?
@@ -1711,8 +1711,8 @@ is:
     setup:
       correct_email: Rétt tölvupóstfang
       email_below_hint_html: Skoðaðu ruslpóstmöppuna þína, eða biddu um annan póst. Þú getur leiðrétt tölvupóstfangið þitt ef þörf er á.
-      email_settings_hint_html: Smelltu á tengilinn sem við sendum á %{email} til að byrja að nota Mastodon. Við bíðum hér á meðan.
-      email_settings_hint_wait_html: Verið er að yfirfara umsóknina þína. Þú ættir að fá fljótlega póst á %{email}. Um leið og það gerist ættirðu að smella á tengilinn til að byrja að nota Mastodon. Við bíðum hér á meðan.
+      email_settings_hint_html: Smelltu á tengilinn sem við sendum á %{email} til að byrja að nota Pirtch. Við bíðum hér á meðan.
+      email_settings_hint_wait_html: Verið er að yfirfara umsóknina þína. Þú ættir að fá fljótlega póst á %{email}. Um leið og það gerist ættirðu að smella á tengilinn til að byrja að nota Pirtch. Við bíðum hér á meðan.
       link_not_received: Fékkstu ekki neinn tengil?
       new_confirmation_instructions_sent: Þú munt fá nýjan tölvupóst með staðfestingartengli innan skamms!
       title: Athugaðu pósthólfið þitt
@@ -1724,7 +1724,7 @@ is:
       title: Skrá inn á %{domain}
     sign_up:
       manual_review: Nýskráningar á %{domain} fara í gegnum handvirka yfirferð hjá umsjónarfólkinu okkar. Til að flýta fyrir skráningarferlinu, ættirðu að skrifa smávegis um þig og ástæður þess að þú viljir skrá þig á %{domain}.
-      preamble: Með notandaaðgangi á þessum Mastodon-þjóni geturðu fylgst með hverjum sem er á sambandsnetinu, sama hvar notandaaðgangurinn þeirra er hýstur.
+      preamble: Með notandaaðgangi á þessum Pirtch-þjóni geturðu fylgst með hverjum sem er á sambandsnetinu, sama hvar notandaaðgangurinn þeirra er hýstur.
       title: Förum núna að setja þig upp á %{domain}.
     status:
       account_status: Staða notandaaðgangs
@@ -1740,7 +1740,7 @@ is:
     user_privacy_agreement_html: Ég hef lesið og samþykkt <a href="%{privacy_policy_path}" target="_blank">persónuverndarstefnuna</a>
   author_attribution:
     example_title: Sýnitexti
-    hint_html: Ertu að skrifa fréttir eða bloggfærslur utan Mastodon? Stýrðu því hvernig vitnað er í þig þegar þeim er deilt á Mastodon.
+    hint_html: Ertu að skrifa fréttir eða bloggfærslur utan Pirtch? Stýrðu því hvernig vitnað er í þig þegar þeim er deilt á Pirtch.
     instructions: 'Gakktu úr skugga um að þessi kóði sé í HTML greinarinnar þinnar:'
     more_from_html: Meira frá %{name}
     s_blog: Bloggsvæði hjá %{name}
@@ -1848,9 +1848,9 @@ is:
       subject: Staðfestu tölvupóstfangið þitt
       title: Fá tilkynningar í tölvupósti frá %{name}?
     notification:
-      create_account: Búa til nýjan Mastodon-aðgang
+      create_account: Búa til nýjan Pirtch-aðgang
       footer:
-        privacy_html: Tölvupóstar eru sendir frá %{domain}, netþjóni sem keyrir Mastodon. Til að sjá hvernig þessi netþjónn vinnur með persónuleg gögn þín, Þá ættirðu að skoða síðuna <a href="%{privacy_policy_path}">Persónuverndarstefna</a>.
+        privacy_html: Tölvupóstar eru sendir frá %{domain}, netþjóni sem keyrir Pirtch. Til að sjá hvernig þessi netþjónn vinnur með persónuleg gögn þín, Þá ættirðu að skoða síðuna <a href="%{privacy_policy_path}">Persónuverndarstefna</a>.
         reason_for_email_html: Þú færð þennan tölvupóst vegna þess að þú skráðir þig til að fá pósta með færslum frá %{name}. Viltu ekki fá þessar póstsendingar? <a href="%{unsubscribe_path}">Hættu í áskrift</a>
       interact_with_this_post:
         one: Eigðu í samskiptum við þessa færslu og finndu fleiri í sama dúr.
@@ -1893,7 +1893,7 @@ is:
       title: Þessi síða er ekki rétt
     '503': Ekki var hægt að afgreiða síðuna vegna tímabundinnar bilunar á vefþjóni.
     go_home: Fara heim
-    noscript_html: Til að nota vefútgáfu Mastodon þarftu að virkja JavaScript. Þú getur líka prófað eitt af Mastodon <a href="%{apps_path}">forritunum</a> fyrir stýrikerfið þitt.
+    noscript_html: Til að nota vefútgáfu Pirtch þarftu að virkja JavaScript. Þú getur líka prófað eitt af Pirtch <a href="%{apps_path}">forritunum</a> fyrir stýrikerfið þitt.
   existing_username_validator:
     not_found: Fann ekki staðværan notanda með þetta notandanafn
     not_found_multiple: tókst ekki að finna %{usernames}
@@ -2181,10 +2181,10 @@ is:
     collection_update:
       title_html: "%{name} uppfærði safn sem þú ert í"
     generic:
-      sign_in: Skráðu þig inn á Mastodon-vefforritið
-      summary_html: Þú ert að nota forrit sem styður ekki nýjustu útgáfuna af Mastodon. %{link} til að fá alla eiginleikana.
+      sign_in: Skráðu þig inn á Pirtch-vefforritið
+      summary_html: Þú ert að nota forrit sem styður ekki nýjustu útgáfuna af Pirtch. %{link} til að fá alla eiginleikana.
     moderation_warning:
-      summary_html: Þú ert að nota forrit sem styður ekki nýjustu útgáfuna af Mastodon. %{link}.
+      summary_html: Þú ert að nota forrit sem styður ekki nýjustu útgáfuna af Pirtch. %{link}.
       title: Þú hefur fengið aðvörun frá umsjónarmanni.
     severed_relationships:
       summary_html: Stjórnandi á %{from} hefur sett %{target} í frysti, sem þýðir að þú getur ekki lengur fengið upplýsingar frá eða átt í samskiptum við viðkomandi. %{link} til að ná í lista yfir þau tengsl sem hafa rofnað.
@@ -2285,15 +2285,15 @@ is:
     public_timelines: Opinberar tímalínur
   privacy:
     email_subscriptions: Senda færslur með tölvupósti
-    email_subscriptions_hint_html: Bættu áskriftarformi fyrir tölvupóst á notandasíðuna þína sem birtist fyrir notendur sem ekki eru skráðir inn. Þegar gestir setja inn tölvupóstfangið sitt og skrá sig í áskrift, mun Mastodon senda út tilkynningar um opinberar færslur þínar.
-    hint_html: "<strong>Sérsníddu hvernig þú vilt að finna megi notandasnið þitt og færslur.</strong> Ýmsir eiginleikar í Mastodon geta hjálpað þér að ná til breiðari áheyrendahóps, séu þeir virkjaðir. Taktu þér tíma til að yfirfara þessar stillingar svo að þær henti þér."
+    email_subscriptions_hint_html: Bættu áskriftarformi fyrir tölvupóst á notandasíðuna þína sem birtist fyrir notendur sem ekki eru skráðir inn. Þegar gestir setja inn tölvupóstfangið sitt og skrá sig í áskrift, mun Pirtch senda út tilkynningar um opinberar færslur þínar.
+    hint_html: "<strong>Sérsníddu hvernig þú vilt að finna megi notandasnið þitt og færslur.</strong> Ýmsir eiginleikar í Pirtch geta hjálpað þér að ná til breiðari áheyrendahóps, séu þeir virkjaðir. Taktu þér tíma til að yfirfara þessar stillingar svo að þær henti þér."
     privacy: Gagnaleynd
     privacy_hint_html: Stýrðu því hve miklar upplýsingar þú birtir sem gætu gagnast öðrum. Fólk uppgötvar áhugaverða notendur og sniðug forrit með því að skoða hvað annað fólk fylgist með og hvaða forrit það notar til að birta færslur, en hinsvegar er þér frjálst að halda þessu leyndu.
     reach: Útbreiðsla
     reach_hint_html: Stýrðu hvort annað fólk geti fundið þig og fylgst með þér. Viltu að færslur frá þér birtist á Kanna-skjánum? Viltu að annað fólk sjái þigþar sem mælt er með hverjum hægt sé að fylgjast með? Viltu samþykkja alla nýja fylgjendur sjálfkrafa, eða viltu stýra því fyrir hvern og einn?
     relays_hint_html: Að auki geturðu skráð þig á forstillta endurvarpa sem dreifa opinberum færslum þínum til enn fleiri lesenda út um víða velli skýjasambandsins.
     search: Leit
-    search_hint_html: Stýrðu hvernig hægt sé að finna þig. Viltu að fólk finni þig út frá því sem þú hefur birt opinberlega? Viltu að fólk utan Mastodon geti fundið notandasniðið þitt þegar það leitar á vefnum? Athugaðu að ekki er hægt að tryggja algjöra útilokun frá öllum leitarvélum þegar um opinberlega birtar upplýsingar er að ræða.
+    search_hint_html: Stýrðu hvernig hægt sé að finna þig. Viltu að fólk finni þig út frá því sem þú hefur birt opinberlega? Viltu að fólk utan Pirtch geti fundið notandasniðið þitt þegar það leitar á vefnum? Athugaðu að ekki er hægt að tryggja algjöra útilokun frá öllum leitarvélum þegar um opinberlega birtar upplýsingar er að ræða.
     title: Gagnaleynd og útbreiðsla
     view_relays: Sýslaðu með endurvarpana þína
   privacy_policy:
@@ -2378,7 +2378,7 @@ is:
     current_session: Núverandi seta
     date: Dagsetning
     description: "%{browser} á %{platform}"
-    explanation: Þetta eru vafrarnir sem núna eru skráðir inn á Mastodon-aðganginn þinn.
+    explanation: Þetta eru vafrarnir sem núna eru skráðir inn á Pirtch-aðganginn þinn.
     ip: IP-vistfang
     platforms:
       adobe_air: Adobe Air
@@ -2404,7 +2404,7 @@ is:
     aliases: Samnefni notandaaðgangs
     appearance: Útlit
     authorized_apps: Leyfð forrit
-    back: Til baka í Mastodon
+    back: Til baka í Pirtch
     development: Þróun
     edit_profile: Breyta notandasniði
     export: Flytja út
@@ -2478,9 +2478,9 @@ is:
       direct: Einkaspjall
       private: Einungis fylgjendur
       public: Opinber
-      public_long: Hver sem er, á og utan Mastodon
+      public_long: Hver sem er, á og utan Pirtch
       unlisted: Hljóðlátt opinbert
-      unlisted_long: Falið frá leitarniðurstöðum Mastodon, vinsældalistum og opinberum tímalínum
+      unlisted_long: Falið frá leitarniðurstöðum Pirtch, vinsældalistum og opinberum tímalínum
   statuses_cleanup:
     enabled: Sjálfkrafa eyða eldri færslum
     enabled_hint: Eyðir sjálfkrafa færslum þínum um leið og þær ná tilteknum aldursmörkum, nema ef þær samsvara einni af undantekningunum hér fyrir neðan
@@ -2531,7 +2531,7 @@ is:
     review_link: Yfirfara þjónustuskilmála
     title: Þjónustuskilmálar eru að breytast á %{domain}
   themes:
-    default: Mastodon
+    default: Pirtch
   time:
     formats:
       default: "%d. %b, %Y, %H:%M"
@@ -2557,7 +2557,7 @@ is:
     recovery_codes_regenerated: Það tókst að endurgera endurheimtukóða
     recovery_instructions_html: Ef þú tapar símanum þínum geturðu notað einn af endurheimtukóðunum hér fyrir neðan til að fá aftur samband við notandaaðganginn þinn. <strong>Geymdu endurheimtukóðana á öruggum stað</strong>. Sem dæmi gætirðu prentað þá út og geymt með öðrum mikilvægum skjölum.
     resume_app_authorization: Halda áfram með auðkenningu forrits
-    role_requirement: "%{domain} krefst þess að þú setjir upp tveggja-þátta auðkenningu áður en þú getur notað Mastodon."
+    role_requirement: "%{domain} krefst þess að þú setjir upp tveggja-þátta auðkenningu áður en þú getur notað Pirtch."
     webauthn: Öryggislyklar
   unsubscriptions:
     create:
@@ -2566,7 +2566,7 @@ is:
         confirmation_html: Þú munt ekki lengur fá tölvupósta frá %{name}.
       title: Þú hefur sagt upp áskrift
       user:
-        confirmation_html: Þú munt ekki lengur fá %{type} frá Mastodon á %{domain}.
+        confirmation_html: Þú munt ekki lengur fá %{type} frá Pirtch á %{domain}.
     notification_emails:
       favourite: tölvupóst um eftirlæti
       follow: tölvupóst um fylgjendur
@@ -2579,7 +2579,7 @@ is:
         confirmation_html: Þú munt ekki lengur fá tölvupóst þegar þessi aðili birtir nýjar færslur.
         title: Afpanta áskrift að %{name}?
       user:
-        confirmation_html: Þú munt ekki lengur fá %{type} frá Mastodon á %{domain}.
+        confirmation_html: Þú munt ekki lengur fá %{type} frá Pirtch á %{domain}.
         title: Afpanta áskrift að %{type}?
   user_mailer:
     announcement_published:
@@ -2598,7 +2598,7 @@ is:
       subtitle: Áfrýjun þinni hefur verið hafnað.
       title: Áfrýjun hafnað
     backup_ready:
-      explanation: Þú baðst um fullt öryggisafrit af Mastodon notandaaðgangnum þínum.
+      explanation: Þú baðst um fullt öryggisafrit af Pirtch notandaaðgangnum þínum.
       extra: Það er núna tilbúið til niðurhals!
       subject: Safnskráin þín er tilbúin til niðurhals
       title: Taka út í safnskrá
@@ -2667,7 +2667,7 @@ is:
       apps_android_action: Fáðu það á Google Play
       apps_ios_action: Sækja í App Store
       apps_step: Sæktu opinberu forritin okkar.
-      apps_title: Mastodon-forrit
+      apps_title: Pirtch-forrit
       checklist_subtitle: 'Komum þér í gang á þessum nýja samfélagsmiðli:'
       checklist_title: Til minnis í upphafi
       edit_profile_action: Sérsníða
@@ -2675,16 +2675,16 @@ is:
       edit_profile_title: Sérsníddu notandasniðið þitt
       explanation: Hér eru nokkrar ábendingar til að koma þér í gang
       feature_action: Kanna nánar
-      feature_audience: Mastodon gefur þér einstakt tækifæri til að eiga í samskiptum við áhorfendur þína milliliðalaust. Mastodon-netþjónn sem settur er upp á þínu eigin kerfi er ekki undir neins stjórn nema þinnar og gerir þér kleift að fylgjast með og eiga fylgjendur á hverjum þeim Mastodon-netþjóni sem er tengdur við internetið.
+      feature_audience: Pirtch gefur þér einstakt tækifæri til að eiga í samskiptum við áhorfendur þína milliliðalaust. Pirtch-netþjónn sem settur er upp á þínu eigin kerfi er ekki undir neins stjórn nema þinnar og gerir þér kleift að fylgjast með og eiga fylgjendur á hverjum þeim Pirtch-netþjóni sem er tengdur við internetið.
       feature_audience_title: Byggðu upp orðspor þitt og áheyrendafjölda
-      feature_control: Þú veist best hvað þú vilt sjá í heimastreyminu þínu. Engin reiknirit eða auglýsingar að þvælast fyrir. Fylgstu af einum aðgangi með hverjum sem er á milli Mastodon-netþjóna og fáðu færslurnar þeirra í tímaröð, þannig geturðu útbúið þitt eigið lítið horn á internetinu þar sem hlutirnir eru að þínu skapi.
+      feature_control: Þú veist best hvað þú vilt sjá í heimastreyminu þínu. Engin reiknirit eða auglýsingar að þvælast fyrir. Fylgstu af einum aðgangi með hverjum sem er á milli Pirtch-netþjóna og fáðu færslurnar þeirra í tímaröð, þannig geturðu útbúið þitt eigið lítið horn á internetinu þar sem hlutirnir eru að þínu skapi.
       feature_control_title: Hafðu stjórn á þinni eigin tímalínu
-      feature_creativity: Mastodon styður færslur með hljóði, myndum og myndskeiðum, lýsingum fyrir aukið aðgengi, kannanir, aðvörunum vegna efnis, hreyanlegum auðkennismyndum, sérsniðnum lyndistáknum, utanskurði smámynda ásamt fleiru; til að hjálpa þér við að tjá þig á netinu. Hvort sem þú sért að gefa út listina þína, tónlist eða hlaðvarp, þá er Mastodon til staðar fyrir þig.
+      feature_creativity: Pirtch styður færslur með hljóði, myndum og myndskeiðum, lýsingum fyrir aukið aðgengi, kannanir, aðvörunum vegna efnis, hreyanlegum auðkennismyndum, sérsniðnum lyndistáknum, utanskurði smámynda ásamt fleiru; til að hjálpa þér við að tjá þig á netinu. Hvort sem þú sért að gefa út listina þína, tónlist eða hlaðvarp, þá er Pirtch til staðar fyrir þig.
       feature_creativity_title: Óviðjafnanleg sköpunargleði
-      feature_moderation: Mastodon setur ákvarðanatökur aftur í þínar hendur. Hver netþjónn býr til sínar eigin reglur og venjur, sem gilda fyrir þann netþjón en eru ekki boðaðar með valdi að ofan og niður líkt og á samfélagsnetum stórfyrirtækja. Á þennan hátt svarar samfélagsmiðillinn þörfum mismunandi hópa. Taktu þátt á netþjóni með reglum sem þú samþykkir, eða hýstu þinn eigin.
+      feature_moderation: Pirtch setur ákvarðanatökur aftur í þínar hendur. Hver netþjónn býr til sínar eigin reglur og venjur, sem gilda fyrir þann netþjón en eru ekki boðaðar með valdi að ofan og niður líkt og á samfélagsnetum stórfyrirtækja. Á þennan hátt svarar samfélagsmiðillinn þörfum mismunandi hópa. Taktu þátt á netþjóni með reglum sem þú samþykkir, eða hýstu þinn eigin.
       feature_moderation_title: Umsjón með efni eins og slík á að vera
       follow_action: Fylgjast með
-      follow_step: Að fylgjast með áhugaverðu fólki er það sem Mastodon snýst um.
+      follow_step: Að fylgjast með áhugaverðu fólki er það sem Pirtch snýst um.
       follow_title: Aðlagaðu heimastreymið þitt eftir þínu höfði
       follows_subtitle: Fylgstu með vel þekktum notendum
       follows_title: Hverjum ætti að fylgjast með
@@ -2698,10 +2698,10 @@ is:
       post_action: Skrifa
       post_step: Heilsaðu heiminum með texta, ljósmyndum, myndskeiðum eða könnunum.
       post_title: Gerðu fyrstu færsluna þína
-      share_step: Láttu vini þína vita hvernig þeir geta fundið þig á Mastodon.
+      share_step: Láttu vini þína vita hvernig þeir geta fundið þig á Pirtch.
       share_title: Deildu notandasniðinu þínu
       sign_in_action: Skrá inn
-      subject: Velkomin í Mastodon
+      subject: Velkomin í Pirtch
       title: Velkomin/n um borð, %{name}!
   users:
     follow_limit_reached: Þú getur ekki fylgst með fleiri en %{limit} aðilum
@@ -2718,7 +2718,7 @@ is:
   verification:
     extra_instructions_html: <strong>Ábending:</strong> Tengillinn á vefsvæðinu þínu má vera ósýnilegur. Mikilvægi hlutinn er <code>rel="me"</code> sem kemur í veg fyrir auðkennastuld á vefsvæðum með notenda-framleiddu efni. Þú getur meira að segja notað <code>link</code> einindi í haus síðunnar í stað <code>a</code>, en HTML-kóðinn verður að vera aðgengilegur án keyrslu JavaScript.
     here_is_how: Svona gerum við það
-    hint_html: "<strong>Að sannreyna auðkenni þitt á Mastodon er fyrir alla.</strong> Byggt á opnum vefstöðlum, ókeypis núna og um ókomna tíð. Allt sem þú þarft er þitt eigið persónulegt vefsvæði sem aðrir geta notað til að þekkja þig. Þegar þú tengir á þetta vefsvæði úr notandasniðinu þínu, munum við athuga hvort vefsvæðið tengi til baka í notandasniðiið þitt og birtum þá sýnilegt merki um að svo sé."
+    hint_html: "<strong>Að sannreyna auðkenni þitt á Pirtch er fyrir alla.</strong> Byggt á opnum vefstöðlum, ókeypis núna og um ókomna tíð. Allt sem þú þarft er þitt eigið persónulegt vefsvæði sem aðrir geta notað til að þekkja þig. Þegar þú tengir á þetta vefsvæði úr notandasniðinu þínu, munum við athuga hvort vefsvæðið tengi til baka í notandasniðiið þitt og birtum þá sýnilegt merki um að svo sé."
     instructions_html: Afritaðu og límdu kóðann hér fyrir neðan inn í HTML-kóða vefsvæðisins þíns. Bættu síðan slóð vefsvæðisins þíns inn í einn af auka-reitunum í flipanum "Breyta notandasniði" og vistaðu síðan breytingarnar.
     verification: Sannprófun
     verified_links: Staðfestu tenglarnir þínir
@@ -2741,5 +2741,5 @@ is:
     not_supported: Þessi vafri styður ekki öryggislykla
     registered_on: Skráði sig %{date}
   wrapstodon:
-    description: Sjáðu hvernig %{name} notaði Mastodon á árinu!
+    description: Sjáðu hvernig %{name} notaði Pirtch á árinu!
     title: Ársuppgjörið %{year} fyrir %{name}

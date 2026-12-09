@@ -5,7 +5,7 @@ class REST::NotificationSerializer < ActiveModel::Serializer
   include ActionView::Helpers::UrlHelper
   include NotificationFallbackConcern
 
-  # Please update app/javascript/mastodon/api_types/notifications.ts when making changes to the attributes
+  # Please update app/javascript/pirtch/api_types/notifications.ts when making changes to the attributes
   attributes :id, :type, :created_at, :group_key
 
   attribute :filtered, if: :filtered?

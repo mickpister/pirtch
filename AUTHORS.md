@@ -1,7 +1,7 @@
 Authors
 =======
 
-Mastodon is available on [GitHub](https://github.com/mastodon/mastodon)
+Pirtch is available on [GitHub](https://github.com/mastodon/mastodon)
 and provided thanks to the work of the following contributors:
 
 * [Gargron](https://github.com/Gargron)
@@ -201,7 +201,7 @@ and provided thanks to the work of the following contributors:
 * [joenepraat](https://github.com/joenepraat)
 * [leopku](https://github.com/leopku)
 * [SansPseudoFix](https://github.com/SansPseudoFix)
-* [spla](mailto:sp@mastodont.cat)
+* [spla](mailto:sp@pirtcht.cat)
 * [tomfhowe](https://github.com/tomfhowe)
 * [noraworld](https://github.com/noraworld)
 * [aji-su](https://github.com/aji-su)
@@ -954,7 +954,7 @@ This document is provided for informational purposes only. Since it is only upda
 
 ## Translators
 
-Following people have contributed to translation of Mastodon:
+Following people have contributed to translation of Pirtch:
 
 - GunChleoc (*Scottish Gaelic*)
 - KNTRO (*Spanish, Argentina*)
@@ -994,7 +994,7 @@ Following people have contributed to translation of Mastodon:
 - palindromordnilap (*Corsican, Esperanto, French*)
 - danialbehzadi (*Persian*)
 - stanionut12 (*Romanian*)
-- mastodon-linguist (*Chinese Simplified*)
+- pirtch-linguist (*Chinese Simplified*)
 - lapor (*Slovenian*)
 - Brawaru (*Albanian, Armenian, Catalan, Danish, French, Galician, German, Greek, Hungarian, Italian, Kabyle, Korean, Polish, Portuguese, Russian, Swedish, Tamil, Ukrainian, Vietnamese*)
 - ManeraKai (*Arabic*)

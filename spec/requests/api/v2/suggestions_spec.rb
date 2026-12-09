@@ -37,7 +37,7 @@ RSpec.describe 'Suggestions API' do
         get '/api/v2/suggestions', headers: headers
 
         expect(Fasp::FollowRecommendationWorker).to have_enqueued_sidekiq_job
-        expect(response.headers['Mastodon-Async-Refresh']).to be_present
+        expect(response.headers['Pirtch-Async-Refresh']).to be_present
       end
     end
   end

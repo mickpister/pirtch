@@ -26,19 +26,19 @@ class SoftwareUpdateCheckService < BaseService
   end
 
   def fetch_update_notices
-    Request.new(:get, "#{api_url}?version=#{version}").add_headers('Accept' => 'application/json', 'User-Agent' => 'Mastodon update checker').perform do |res|
+    Request.new(:get, "#{api_url}?version=#{version}").add_headers('Accept' => 'application/json', 'User-Agent' => 'Pirtch update checker').perform do |res|
       return JSON.parse(res.body_with_limit) if res.code == 200
     end
-  rescue *Mastodon::HTTP_CONNECTION_ERRORS, JSON::ParserError
+  rescue *Pirtch::HTTP_CONNECTION_ERRORS, JSON::ParserError
     nil
   end
 
   def api_url
-    Rails.configuration.x.mastodon.software_update_url
+    Rails.configuration.x.pirtch.software_update_url
   end
 
   def version
-    @version ||= Mastodon::Version.to_s.split('+')[0]
+    @version ||= Pirtch::Version.to_s.split('+')[0]
   end
 
   def process_update_notices!(update_notices)

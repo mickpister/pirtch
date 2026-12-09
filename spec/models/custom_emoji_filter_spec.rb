@@ -50,10 +50,10 @@ RSpec.describe CustomEmojiFilter do
       context 'when some other case' do
         let(:params) { { else: 'else' } }
 
-        it 'raises Mastodon::InvalidParameterError' do
+        it 'raises Pirtch::InvalidParameterError' do
           expect do
             subject
-          end.to raise_error(Mastodon::InvalidParameterError, /Unknown filter: else/)
+          end.to raise_error(Pirtch::InvalidParameterError, /Unknown filter: else/)
         end
       end
     end

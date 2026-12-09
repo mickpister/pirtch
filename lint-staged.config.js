@@ -7,7 +7,7 @@ const config = {
   '**/*.ts?(x)': () => 'yarn tsc -p tsconfig.json --noEmit',
   'app/javascript/**/*.{js,jsx,ts,tsx}': () => [
     `yarn i18n:extract`,
-    'git diff --exit-code app/javascript/mastodon/locales/en.json',
+    'git diff --exit-code app/javascript/pirtch/locales/en.json',
   ],
 };
 

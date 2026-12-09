@@ -24,7 +24,7 @@ module SignatureVerification
 
   def signature_key_id
     signed_request.key_id
-  rescue Mastodon::SignatureVerificationError
+  rescue Pirtch::SignatureVerificationError
     nil
   end
 
@@ -49,32 +49,32 @@ module SignatureVerification
   def signed_request_actor
     return @signed_request_actor if defined?(@signed_request_actor)
 
-    raise Mastodon::SignatureVerificationError, 'Request not signed' unless signed_request?
+    raise Pirtch::SignatureVerificationError, 'Request not signed' unless signed_request?
 
     keypair = keypair_from_key_id
 
-    raise Mastodon::SignatureVerificationError, "Public key not found for key #{signature_key_id}" if keypair.nil?
+    raise Pirtch::SignatureVerificationError, "Public key not found for key #{signature_key_id}" if keypair.nil?
 
     check_keypair_validity!(keypair)
     return (@signed_request_actor = keypair.actor) if signed_request.verified?(keypair)
 
     keypair = stoplight_wrapper.run { keypair_refresh_key!(keypair) }
 
-    raise Mastodon::SignatureVerificationError, "Could not refresh public key #{signature_key_id}" if keypair.nil?
+    raise Pirtch::SignatureVerificationError, "Could not refresh public key #{signature_key_id}" if keypair.nil?
 
     check_keypair_validity!(keypair)
     return (@signed_request_actor = keypair.actor) if signed_request.verified?(keypair)
 
     fail_with! "Verification failed for #{keypair.actor.to_log_human_identifier} #{keypair.actor.uri} #{keypair.uri}"
-  rescue Mastodon::MalformedHeaderError => e
+  rescue Pirtch::MalformedHeaderError => e
     @signature_verification_failure_code = 400
     fail_with! e.message
-  rescue Mastodon::SignatureVerificationError => e
+  rescue Pirtch::SignatureVerificationError => e
     fail_with! e.message
-  rescue *Mastodon::HTTP_CONNECTION_ERRORS => e
+  rescue *Pirtch::HTTP_CONNECTION_ERRORS => e
     @signature_verification_failure_code ||= 503
     fail_with! "Failed to fetch remote data: #{e.message}"
-  rescue Mastodon::UnexpectedResponseError
+  rescue Pirtch::UnexpectedResponseError
     @signature_verification_failure_code ||= 503
     fail_with! 'Failed to fetch remote data (got unexpected reply from server)'
   rescue Stoplight::Error::RedLight
@@ -106,10 +106,10 @@ module SignatureVerification
 
       stoplight_wrapper.run { ActivityPub::FetchRemoteKeyService.new.call(key_id, suppress_errors: false) }
     end
-  rescue Mastodon::PrivateNetworkAddressError => e
-    raise Mastodon::SignatureVerificationError, "Requests to private network addresses are disallowed (tried to query #{e.host})"
-  rescue Mastodon::HostValidationError, ActivityPub::ProcessAccountService::Error, ActivityPub::FetchRemoteActorService::Error, ActivityPub::FetchRemoteKeyService::Error, Webfinger::Error => e
-    raise Mastodon::SignatureVerificationError, e.message
+  rescue Pirtch::PrivateNetworkAddressError => e
+    raise Pirtch::SignatureVerificationError, "Requests to private network addresses are disallowed (tried to query #{e.host})"
+  rescue Pirtch::HostValidationError, ActivityPub::ProcessAccountService::Error, ActivityPub::FetchRemoteActorService::Error, ActivityPub::FetchRemoteKeyService::Error, Webfinger::Error => e
+    raise Pirtch::SignatureVerificationError, e.message
   end
 
   def fetch_key_from_acct(acct)
@@ -148,14 +148,14 @@ module SignatureVerification
     return keypair if keypair.present?
 
     Keypair.from_legacy_account(actor, uri: keypair_uri) if actor.public_key.present?
-  rescue Mastodon::PrivateNetworkAddressError => e
-    raise Mastodon::SignatureVerificationError, "Requests to private network addresses are disallowed (tried to query #{e.host})"
-  rescue Mastodon::HostValidationError, ActivityPub::FetchRemoteActorService::Error, Webfinger::Error => e
-    raise Mastodon::SignatureVerificationError, e.message
+  rescue Pirtch::PrivateNetworkAddressError => e
+    raise Pirtch::SignatureVerificationError, "Requests to private network addresses are disallowed (tried to query #{e.host})"
+  rescue Pirtch::HostValidationError, ActivityPub::FetchRemoteActorService::Error, Webfinger::Error => e
+    raise Pirtch::SignatureVerificationError, e.message
   end
 
   def check_keypair_validity!(keypair)
-    raise Mastodon::SignatureVerificationError, "Key #{signature_key_id} is revoked" if keypair.revoked?
-    raise Mastodon::SignatureVerificationError, "Key #{signature_key_id} has expired" if keypair.expired?
+    raise Pirtch::SignatureVerificationError, "Key #{signature_key_id} is revoked" if keypair.revoked?
+    raise Pirtch::SignatureVerificationError, "Key #{signature_key_id} has expired" if keypair.expired?
   end
 end

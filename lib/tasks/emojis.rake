@@ -62,7 +62,7 @@ namespace :emojis do
   task :generate do
     source = 'https://www.unicode.org/Public/emoji/16.0/emoji-test.txt'
     codes  = []
-    dest   = Rails.root.join('app', 'javascript', 'mastodon', 'features', 'emoji', 'emoji_map.json')
+    dest   = Rails.root.join('app', 'javascript', 'pirtch', 'features', 'emoji', 'emoji_map.json')
 
     puts "Downloading emojis from source... (#{source})"
 
@@ -107,7 +107,7 @@ namespace :emojis do
 
   desc 'Generate emoji variants with white borders'
   task :generate_borders do
-    src = Rails.root.join('app', 'javascript', 'mastodon', 'features', 'emoji', 'emoji_map.json')
+    src = Rails.root.join('app', 'javascript', 'pirtch', 'features', 'emoji', 'emoji_map.json')
     emojis_light = '👽⚾🐔☁️💨🕊️👀🍥👻🐐❕❔⛸️🌩️🔊🔇📃🌧️🐏🍚🍙🐓🐑💀☠️🌨️🔉🔈💬💭🏐🏳️⚪⬜◽◻️▫️🪽🪿'
     emojis_dark = '🎱🐜⚫🖤⬛◼️◾◼️✒️▪️💣🎳📷📸♣️🕶️✴️🔌💂‍♀️📽️🍳🦍💂🔪🕳️🕹️🕋🖊️🖋️💂‍♂️🎤🎓🎥🎼♠️🎩🦃📼📹🎮🐃🏴🐞🕺📱📲🚲🪮🐦‍⬛'
 
@@ -125,7 +125,7 @@ namespace :emojis do
   task :generate_json do
     data_source = 'https://raw.githubusercontent.com/iamcal/emoji-data/refs/tags/v16.0.0/emoji.json'
     keyword_source = 'https://raw.githubusercontent.com/muan/emojilib/refs/tags/v3.0.12/dist/emoji-en-US.json'
-    data_dest = Rails.root.join('app', 'javascript', 'mastodon', 'features', 'emoji', 'emoji_data.json')
+    data_dest = Rails.root.join('app', 'javascript', 'pirtch', 'features', 'emoji', 'emoji_data.json')
 
     puts "Downloading emoji data from source... (#{data_source})"
     res = HTTP.get(data_source).to_s
@@ -194,7 +194,7 @@ namespace :emojis do
   task :generate_emoji_sheet do
     require 'vips'
 
-    src = Rails.root.join('app', 'javascript', 'mastodon', 'features', 'emoji', 'emoji_data.json')
+    src = Rails.root.join('app', 'javascript', 'pirtch', 'features', 'emoji', 'emoji_data.json')
     sheet = JSON.load_file(src)
 
     max = 0

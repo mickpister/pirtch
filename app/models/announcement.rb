@@ -82,7 +82,7 @@ class Announcement < ApplicationRecord
   end
 
   def reactions_allowed
-    !Rails.configuration.x.mastodon.disable_announcement_reactions
+    !Rails.configuration.x.pirtch.disable_announcement_reactions
   end
 
   def reactions(account = nil)

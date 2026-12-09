@@ -12,7 +12,7 @@ class RemoteAccountRefreshWorker
     return if account.nil?
 
     ActivityPub::FetchRemoteAccountService.new.call(account.uri)
-  rescue Mastodon::UnexpectedResponseError => e
+  rescue Pirtch::UnexpectedResponseError => e
     response = e.response
 
     raise(e) unless response_error_unsalvageable?(response)

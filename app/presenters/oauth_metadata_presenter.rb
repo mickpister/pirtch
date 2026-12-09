@@ -33,7 +33,7 @@ class OAuthMetadataPresenter < ActiveModelSerializers::Model
 
   # As the api_v1_apps route doesn't technically conform to the specification
   # for OAuth 2.0 Dynamic Client Registration defined in RFC 7591 we use a
-  # non-standard property for now to indicate the mastodon specific registration
+  # non-standard property for now to indicate the pirtch specific registration
   # endpoint. See: https://datatracker.ietf.org/doc/html/rfc7591
   def app_registration_endpoint
     api_v1_apps_url

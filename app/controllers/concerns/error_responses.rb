@@ -8,10 +8,10 @@ module ErrorResponses
     rescue_from ActionController::ParameterMissing, Paperclip::AdapterRegistry::NoHandlerError, with: :bad_request
     rescue_from ActionController::RoutingError, ActiveRecord::RecordNotFound, with: :not_found
     rescue_from ActionController::UnknownFormat, with: :not_acceptable
-    rescue_from Mastodon::NotPermittedError, with: :forbidden
-    rescue_from Mastodon::RaceConditionError, Stoplight::Error::RedLight, ActiveRecord::SerializationFailure, with: :service_unavailable
-    rescue_from Mastodon::RateLimitExceededError, with: :too_many_requests
-    rescue_from(*Mastodon::HTTP_CONNECTION_ERRORS, with: :internal_server_error)
+    rescue_from Pirtch::NotPermittedError, with: :forbidden
+    rescue_from Pirtch::RaceConditionError, Stoplight::Error::RedLight, ActiveRecord::SerializationFailure, with: :service_unavailable
+    rescue_from Pirtch::RateLimitExceededError, with: :too_many_requests
+    rescue_from(*Pirtch::HTTP_CONNECTION_ERRORS, with: :internal_server_error)
 
     rescue_from Seahorse::Client::NetworkingError do |e|
       Rails.logger.warn "Storage server error: #{e}"

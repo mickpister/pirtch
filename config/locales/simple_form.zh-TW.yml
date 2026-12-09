@@ -4,10 +4,10 @@ zh-TW:
     hints:
       account:
         attribution_domains: 每行一個。以保護偽造署名。
-        discoverable: 您可能會被收錄於其他使用者建立之收藏名單中。您與您的公開貼文也可能於 Mastodon 平台上的其他探索功能中，被推薦至其他使用者。
+        discoverable: 您可能會被收錄於其他使用者建立之收藏名單中。您與您的公開貼文也可能於 Pirtch 平台上的其他探索功能中，被推薦至其他使用者。
         display_name: 完整名稱或暱稱。
         fields: 烘培雞、自我認同代稱、年齡，及任何您想分享的。
-        indexable: 您的公開嘟文可能會顯示於 Mastodon 之搜尋結果中。曾與您嘟文互動過的人可能無論如何都能搜尋它們。
+        indexable: 您的公開嘟文可能會顯示於 Pirtch 之搜尋結果中。曾與您嘟文互動過的人可能無論如何都能搜尋它們。
         note: '您可以 @mention 其他人或者使用 #主題標籤。'
         show_collections: 人們將能瀏覽您跟隨中及跟隨者帳號。您所跟隨之使用者能得知您正在跟隨其帳號。
         unlocked: 人們將無需額外請求您的同意便能跟隨您的帳號。取消勾選以審查跟隨請求並選擇是否同意或拒絕新跟隨者。
@@ -57,11 +57,11 @@ zh-TW:
         password: 使用至少 8 個字元
         phrase: 無論是嘟文的本文或是內容警告都會被過濾
         scopes: 允許使應用程式存取的 API。 若您選擇最高階範圍，則無須選擇個別項目。
-        setting_advanced_layout: 將 Mastodon 顯示為多欄位介面，使您能檢視時間軸、通知，以及您所選擇之第三欄位。不建議於較小的螢幕使用。
+        setting_advanced_layout: 將 Pirtch 顯示為多欄位介面，使您能檢視時間軸、通知，以及您所選擇之第三欄位。不建議於較小的螢幕使用。
         setting_aggregate_reblogs: 不顯示最近已被轉嘟之嘟文的最新轉嘟（只影響最新收到的嘟文）
-        setting_always_send_emails: 一般情況下若您活躍使用 Mastodon ，我們不會寄送電子郵件通知
+        setting_always_send_emails: 一般情況下若您活躍使用 Pirtch ，我們不會寄送電子郵件通知
         setting_boost_modal: 當啟用時，轉嘟前將先開啟確認對話框，您能於其變更轉嘟之可見性。
-        setting_default_quote_policy_private: Mastodon 上發佈之僅限跟隨者嘟文無法被其他使用者引用。
+        setting_default_quote_policy_private: Pirtch 上發佈之僅限跟隨者嘟文無法被其他使用者引用。
         setting_default_quote_policy_unlisted: 當其他人引用您時，他們的嘟文也會自熱門時間軸隱藏。
         setting_default_sensitive: 將敏感內容媒體預設為隱藏，按一下即可重新顯示
         setting_display_media_default: 將標記為敏感內容之多媒體隱藏於警告之後
@@ -77,7 +77,7 @@ zh-TW:
         domain: 此網域將能夠攫取本站資料，而自該網域發出的資料也會於本站處理及留存。
       email_domain_block:
         domain: 這可以是顯示於電子郵件中的網域名稱，或是其使用的 MX 紀錄。其將於註冊時檢查。
-        with_dns_records: Mastodon 會嘗試解析所提供之網域的 DNS 記錄，解析結果一致者將一併封鎖
+        with_dns_records: Pirtch 會嘗試解析所提供之網域的 DNS 記錄，解析結果一致者將一併封鎖
       featured_tag:
         name: 這些是您最近使用的一些主題標籤：
       filters:
@@ -93,21 +93,21 @@ zh-TW:
         bootstrap_timeline_accounts: 這些帳號將被釘選於新帳號跟隨建議之上。請提供以逗號分隔之帳號列表。
         closed_registrations_message: 於註冊關閉時顯示
         content_cache_retention_period: 所有來自其他伺服器之嘟文（包括轉嘟與回嘟）將於指定之天數後自動刪除，不論這些嘟文與本地使用者間的任何互動。這將包含本地使用者已標記為書籤或最愛之嘟文。不同站點使用者間之私訊亦將遺失且不可回復。此設定應適用於特殊情況，若常規使用將超乎多數使用者預期。
-        custom_css: 您於 Mastodon 網頁版本中能套用客製化風格。
+        custom_css: 您於 Pirtch 網頁版本中能套用客製化風格。
         custom_robots_html: <a href="%{path}">語法</a>
         email_footer_text: 僅顯示於電子報郵件中之可選填備註文字。
-        favicon: WEBP、PNG、GIF、或 JPG。使用自訂圖示替代預設 Mastodon favicon 圖示。
+        favicon: WEBP、PNG、GIF、或 JPG。使用自訂圖示替代預設 Pirtch favicon 圖示。
         landing_page: 選擇當新訪客第一次造訪您伺服器時所見之頁面。若您選擇「熱門趨勢」，則該功能必須於探索設定中啟用。若您選擇「本站時間軸」，則探索設定中「允許瀏覽本站嘟文之即時內容」功能必須設定為「任何人」。
         mascot: 覆寫進階網頁介面中的圖例。
         media_cache_retention_period: 來自遠端伺服器嘟文中之多媒體附加檔案將快取於您的伺服器。當設定為正值時，這些多媒體內容將於指定之天數後自您的儲存空間中自動刪除。若多媒體資料於刪除後被請求，且原始內容仍可存取，它們將被重新下載。由於連結預覽中第三方網站查詢頻率限制，建議將其設定為至少 14 日，否則於此之前連結預覽將不被即時更新。
         min_age: 使用者將於註冊時被要求確認他們的生日
         override_robots: 允許您自訂表現良好的機器人之存取規則
         peers_api_enabled: 浩瀚聯邦宇宙中與此伺服器曾經擦肩而過的網域列表。不包含關於您是否與此伺服器是否有與之串連，僅僅表示您的伺服器已知此網域。這是供收集聯邦宇宙中一般性統計資料服務使用。
-        postpone_confirmation_emails: 當此項設定啟用時，待審核帳號之驗證信將於帳號被核准後發送。這可能使使用者的註冊體驗變差，因為他們收到信後仍需及時確認電子郵件地址，但已無法控制該信件何時被發送。此外，這也可能增加管理員之工作量，因為 Mastodon 於帳號核准前無法過濾掉電子郵件無效之待審核帳號。
+        postpone_confirmation_emails: 當此項設定啟用時，待審核帳號之驗證信將於帳號被核准後發送。這可能使使用者的註冊體驗變差，因為他們收到信後仍需及時確認電子郵件地址，但已無法控制該信件何時被發送。此外，這也可能增加管理員之工作量，因為 Pirtch 於帳號核准前無法過濾掉電子郵件無效之待審核帳號。
         profile_directory: 個人檔案目錄將會列出那些有選擇被發現的使用者。
         require_invite_text: 如果已設定為手動審核註冊，請將「為什麼想要加入呢？」設定為必填項目。
         site_contact_email: 其他人如何聯繫您關於法律或支援之諮詢。
-        site_contact_username: 其他人如何於 Mastodon 上聯繫您。
+        site_contact_username: 其他人如何於 Pirtch 上聯繫您。
         site_extended_description: 任何其他可能對訪客或使用者有用的額外資訊。可由 Markdown 語法撰寫。
         site_short_description: 一段有助於辨別您伺服器的簡短說明。例如：誰運行該伺服器、該伺服器是提供至哪些人群？
         site_terms: 使用您自己的隱私權政策，或者保留空白以使用預設值。可由 Markdown 語法撰寫。
@@ -118,11 +118,11 @@ zh-TW:
         thumbnail_description: 用以幫助視覺障礙者理解圖片內容之描述。
         trendable_by_default: 跳過手動審核熱門內容。您仍能於登上熱門趨勢後移除個別內容。
         trends: 熱門趨勢將顯示於您伺服器上正在吸引大量注意力之嘟文、主題標籤、或新聞。
-        wrapstodon: 提供替本站使用者產生他們過去一年使用 Mastodon 的趣味總結。此功能於每年十二月十號至三十一號提供至於年中發過至少一則公開嘟文（無論顯示於時間軸與否）及至少使用一則主題標籤之使用者。
+        wrapstodon: 提供替本站使用者產生他們過去一年使用 Pirtch 的趣味總結。此功能於每年十二月十號至三十一號提供至於年中發過至少一則公開嘟文（無論顯示於時間軸與否）及至少使用一則主題標籤之使用者。
       form_challenge:
         current_password: 您正要進入安全區域
       imports:
-        data: 自其他 Mastodon 伺服器匯出的 CSV 檔案
+        data: 自其他 Pirtch 伺服器匯出的 CSV 檔案
       invite_request:
         text: 這會協助我們審核您的申請
       ip_block:
@@ -179,7 +179,7 @@ zh-TW:
         name: 角色的公開名稱，如果角色設定為顯示為徽章
         permissions_as_keys: 有此角色的使用者將有權存取...
         position: 某些情況下，衝突的解決方式由更高階的角色決定。某些動作只能由優先程度較低的角色執行
-        require_2fa: 此角色之使用者將被要求設定兩階段驗證以使用 Mastodon
+        require_2fa: 此角色之使用者將被要求設定兩階段驗證以使用 Pirtch
       username_block:
         allow_with_approval: 不直接禁止註冊，符合規則之註冊將需要您的審核
         comparison: 當您封鎖部分匹配時，請留心 Scunthorpe 問題
@@ -346,7 +346,7 @@ zh-TW:
         thumbnail_description: 圖片預覽 ALT 說明文字
         trendable_by_default: 允許熱門趨勢直接顯示，不需經過審核
         trends: 啟用熱門趨勢
-        wrapstodon: 啟用 Mastodon 年度回顧
+        wrapstodon: 啟用 Pirtch 年度回顧
       form_email_subscriptions_confirmation:
         agreement_email_volume: 我已充分理解啟用此功能可能顯著增加此伺服器寄送之電子郵件數量，並對所有產生之任何費用全權負責。
         agreement_privacy_and_terms: 我已更新隱私權政策與服務條款。
@@ -369,7 +369,7 @@ zh-TW:
       notification_emails:
         appeal: 有人對管理員的決定提出申訴
         digest: 傳送摘要電子郵件
-        end_of_support: 目前正在運行之 Mastodon 版本即將停止支援
+        end_of_support: 目前正在運行之 Pirtch 版本即將停止支援
         favourite: 當有使用者將您的嘟文加入最愛時，傳送電子郵件通知
         follow: 當有使用者跟隨您時，傳送電子郵件通知
         follow_request: 當有使用者請求跟隨您時，傳送電子郵件通知
@@ -382,7 +382,7 @@ zh-TW:
         software_updates:
           all: 通知所有更新
           critical: 僅通知重要更新
-          label: 有可取得的 Mastodon 新版本
+          label: 有可取得的 Pirtch 新版本
           none: 永不通知更新（不建議）
           patch: 通知錯誤修正更新
         trending_tag: 新熱門趨勢需要審核

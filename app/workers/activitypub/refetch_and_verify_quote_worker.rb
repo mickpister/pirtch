@@ -14,7 +14,7 @@ class ActivityPub::RefetchAndVerifyQuoteWorker
   rescue ActiveRecord::RecordNotFound
     # Do nothing
     true
-  rescue Mastodon::UnexpectedResponseError => e
+  rescue Pirtch::UnexpectedResponseError => e
     raise e unless response_error_unsalvageable?(e.response)
   end
 end

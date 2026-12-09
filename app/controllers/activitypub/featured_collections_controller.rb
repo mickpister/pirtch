@@ -35,7 +35,7 @@ class ActivityPub::FeaturedCollectionsController < ApplicationController
     @collections = @account.collections
       .includes(:accepted_collection_items)
       .page(params[:page]).per(PER_PAGE)
-  rescue Mastodon::NotPermittedError
+  rescue Pirtch::NotPermittedError
     not_found
   end
 

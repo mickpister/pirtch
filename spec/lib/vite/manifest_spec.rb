@@ -29,7 +29,7 @@ RSpec.describe Vite::Manifest do
     end
 
     it 'gets locales' do
-      entry = subject.fetch('mastodon/locales/en-GB.json')
+      entry = subject.fetch('pirtch/locales/en-GB.json')
       expect(entry[:file]).to eq('intl/en-GB.js')
       expect(entry[:integrity]).to eq('abc-1')
     end

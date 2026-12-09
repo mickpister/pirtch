@@ -20,7 +20,7 @@ kab:
         irreversible: Tisuffaɣ i tessazedgeḍ ad ttwakksent i lebda, ula ma tekkseḍ imsizdeg-nni ar zdat
         locale: Tutlayt n ugrudem, imaylen d yilɣa yettudemren
         password: Seqdec ma drus 8 n yisekkilen
-        setting_always_send_emails: S umata, ilɣa s yimayl ur d-ttwaceyyεen ara mi ara tesseqdaceḍ Mastodon s wudem urmid
+        setting_always_send_emails: S umata, ilɣa s yimayl ur d-ttwaceyyεen ara mi ara tesseqdaceḍ Pirtch s wudem urmid
         setting_default_quote_policy_unlisted: |-
           Mi ara k-id-bdren wiyyaḍ, ula d izen-nsen ad yettwaffer seg yizirigen n wakud
           yufraren.
@@ -32,7 +32,7 @@ kab:
         name: 'Ha-t-an kra seg ihacṭagen i tesseqdaceḍ ussan-a ineggura maḍi :'
       form_admin_settings:
         min_age: Ad ttwasutren yiseqdacen ad sentemen azemz-nsen n tlalit deg ujerred
-        site_contact_username: Amek i zemren ad ak·em-id-afen medden ɣef Mastodon.
+        site_contact_username: Amek i zemren ad ak·em-id-afen medden ɣef Pirtch.
       form_challenge:
         current_password: Tkecmeḍ ɣer temnaḍt taɣellsant
       imports:
@@ -161,7 +161,7 @@ kab:
         reblog: Yella win yesselhan adda-dik·im
         report: Aneqis amaynut yettwazen
         software_updates:
-          label: Yella lqem amaynut n Mastodon
+          label: Yella lqem amaynut n Pirtch
       rule:
         hint: Isallen-nniḍen
         text: Alugen

@@ -78,7 +78,7 @@
     });
 
     // Legacy embeds
-    document.querySelectorAll('iframe.mastodon-embed').forEach((iframe) => {
+    document.querySelectorAll('iframe.pirtch-embed').forEach((iframe) => {
       var id = generateId(embeds);
 
       embeds.set(id, iframe);
@@ -104,7 +104,7 @@
 
     // New generation of embeds
     document
-      .querySelectorAll('blockquote.mastodon-embed')
+      .querySelectorAll('blockquote.pirtch-embed')
       .forEach((container) => {
         var id = generateId(embeds);
 

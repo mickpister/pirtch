@@ -2,7 +2,7 @@
 
 class AccountSuggestions::FaspSource < AccountSuggestions::Source
   def get(account, limit: DEFAULT_LIMIT)
-    return [] unless Mastodon::Feature.fasp_enabled?
+    return [] unless Pirtch::Feature.fasp_enabled?
 
     base_account_scope(account).where(id: fasp_follow_recommendations_for(account)).limit(limit).pluck(:id).map do |account_id|
       [account_id, :fasp]

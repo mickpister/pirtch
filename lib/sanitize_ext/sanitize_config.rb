@@ -106,7 +106,7 @@ class Sanitize
       math.replace(math.document.create_text_node(annotation.text)) unless annotation.nil?
     end
 
-    MASTODON_STRICT = freeze_config(
+    PIRTCH_STRICT = freeze_config(
       elements: %w(p br span a del s pre blockquote code b strong u i em ul ol li ruby rt rp),
 
       attributes: {
@@ -136,7 +136,7 @@ class Sanitize
       ]
     )
 
-    MASTODON_OEMBED = freeze_config(
+    PIRTCH_OEMBED = freeze_config(
       elements: %w(audio iframe source video),
 
       attributes: {

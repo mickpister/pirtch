@@ -24,13 +24,13 @@ FROM ${BASE_REGISTRY}/node:${NODE_MAJOR_VERSION}-${DEBIAN_VERSION}-slim AS node
 # Ruby image to use for base image based on combined variables (ex: 3.4.x-slim-trixie)
 FROM ${BASE_REGISTRY}/ruby:${RUBY_VERSION}-slim-${DEBIAN_VERSION} AS ruby
 
-# Resulting version string is vX.X.X-MASTODON_VERSION_PRERELEASE+MASTODON_VERSION_METADATA
+# Resulting version string is vX.X.X-PIRTCH_VERSION_PRERELEASE+PIRTCH_VERSION_METADATA
 # Example: v4.3.0-nightly.2023-11-09+pr-123456
-# Overwrite existence of 'alpha.X' in version.rb [--build-arg MASTODON_VERSION_PRERELEASE="nightly.2023-11-09"]
-ARG MASTODON_VERSION_PRERELEASE=""
-# Append build metadata or fork information to version.rb [--build-arg MASTODON_VERSION_METADATA="pr-123456"]
-ARG MASTODON_VERSION_METADATA=""
-# Will be available as Mastodon::Version.source_commit
+# Overwrite existence of 'alpha.X' in version.rb [--build-arg PIRTCH_VERSION_PRERELEASE="nightly.2023-11-09"]
+ARG PIRTCH_VERSION_PRERELEASE=""
+# Append build metadata or fork information to version.rb [--build-arg PIRTCH_VERSION_METADATA="pr-123456"]
+ARG PIRTCH_VERSION_METADATA=""
+# Will be available as Pirtch::Version.source_commit
 ARG SOURCE_COMMIT=""
 
 # Allow Ruby on Rails to serve static files
@@ -41,35 +41,35 @@ ARG RAILS_SERVE_STATIC_FILES="true"
 ARG RUBY_YJIT_ENABLE="1"
 # Timezone used by the Docker container and runtime, change with [--build-arg TZ=Europe/Berlin]
 ARG TZ="Etc/UTC"
-# Linux UID (user id) for the mastodon user, change with [--build-arg UID=1234]
+# Linux UID (user id) for the pirtch user, change with [--build-arg UID=1234]
 ARG UID="991"
-# Linux GID (group id) for the mastodon user, change with [--build-arg GID=1234]
+# Linux GID (group id) for the pirtch user, change with [--build-arg GID=1234]
 ARG GID="991"
 
-# Apply Mastodon build options based on options above
+# Apply Pirtch build options based on options above
 ENV \
-  MASTODON_VERSION_PRERELEASE="${MASTODON_VERSION_PRERELEASE}" \
-  MASTODON_VERSION_METADATA="${MASTODON_VERSION_METADATA}" \
+  PIRTCH_VERSION_PRERELEASE="${PIRTCH_VERSION_PRERELEASE}" \
+  PIRTCH_VERSION_METADATA="${PIRTCH_VERSION_METADATA}" \
   SOURCE_COMMIT="${SOURCE_COMMIT}" \
   RAILS_SERVE_STATIC_FILES="${RAILS_SERVE_STATIC_FILES}" \
   RUBY_YJIT_ENABLE="${RUBY_YJIT_ENABLE}" \
   TZ="${TZ}"
 
 # Configure runtime environment
-# BIND: IP to bind Mastodon to when serving traffic
+# BIND: IP to bind Pirtch to when serving traffic
 # NODE_ENV/RAILS_ENV: production settings for Node.js and Ruby on Rails
 # DEBIAN_FRONTEND: suppress interactive prompts
-# PATH: add Ruby and Mastodon installation directories
+# PATH: add Ruby and Pirtch installation directories
 # MALLOC_CONF: optimize jemalloc 5.x performance
-# MASTODON_SIDEKIQ_READY_FILENAME: Sidekiq readiness check filename for Kubernetes
+# PIRTCH_SIDEKIQ_READY_FILENAME: Sidekiq readiness check filename for Kubernetes
 ENV \
   BIND="0.0.0.0" \
   NODE_ENV="production" \
   RAILS_ENV="production" \
   DEBIAN_FRONTEND="noninteractive" \
-  PATH="${PATH}:/opt/ruby/bin:/opt/mastodon/bin" \
+  PATH="${PATH}:/opt/ruby/bin:/opt/pirtch/bin" \
   MALLOC_CONF="narenas:2,background_thread:true,thp:never,dirty_decay_ms:1000,muzzy_decay_ms:0" \
-  MASTODON_SIDEKIQ_READY_FILENAME=sidekiq_process_has_started_and_will_begin_processing_jobs
+  PIRTCH_SIDEKIQ_READY_FILENAME=sidekiq_process_has_started_and_will_begin_processing_jobs
 
 # Set default shell used for running commands
 SHELL ["/bin/bash", "-o", "pipefail", "-o", "errexit", "-c"]
@@ -83,14 +83,14 @@ RUN \
   rm -f /etc/apt/apt.conf.d/docker-clean; \
   # Sets timezone
   echo "${TZ}" > /etc/localtime; \
-  # Creates mastodon user/group and sets home directory
-  groupadd -g "${GID}" mastodon; \
-  useradd -l -u "${UID}" -g "${GID}" -m -d /opt/mastodon mastodon; \
-  # Creates /mastodon symlink to /opt/mastodon
-  ln -s /opt/mastodon /mastodon;
+  # Creates pirtch user/group and sets home directory
+  groupadd -g "${GID}" pirtch; \
+  useradd -l -u "${UID}" -g "${GID}" -m -d /opt/pirtch pirtch; \
+  # Creates /pirtch symlink to /opt/pirtch
+  ln -s /opt/pirtch /pirtch;
 
-# Set /opt/mastodon as working directory
-WORKDIR /opt/mastodon
+# Set /opt/pirtch as working directory
+WORKDIR /opt/pirtch
 
 # hadolint ignore=DL3008,DL3005
 RUN \
@@ -110,7 +110,7 @@ RUN \
   tini \
   tzdata \
   wget \
-  # Mastodon components
+  # Pirtch components
   libexpat1 \
   libglib2.0-0t64 \
   libicu76 \
@@ -305,7 +305,7 @@ FROM ruby-build AS bundler
 ARG TARGETPLATFORM
 
 # Copy Gemfile config into working directory
-COPY .ruby-version Gemfile* /opt/mastodon/
+COPY .ruby-version Gemfile* /opt/pirtch/
 
 # Copy libvips for gems that need it during install
 COPY --from=libvips /usr/local/libvips/lib /usr/local/lib
@@ -332,8 +332,8 @@ FROM ruby-build AS precompiler
 
 ARG TARGETPLATFORM
 
-# Copy Mastodon sources into layer
-COPY . /opt/mastodon/
+# Copy Pirtch sources into layer
+COPY . /opt/pirtch/
 
 # Copy Node.js binaries/libraries into layer
 COPY --from=node /usr/local/bin /usr/local/bin
@@ -353,34 +353,34 @@ RUN \
   --mount=type=cache,id=corepack-cache-${TARGETPLATFORM},target=/usr/local/share/.cache/corepack,sharing=locked \
   --mount=type=cache,id=yarn-cache-${TARGETPLATFORM},target=/usr/local/share/.cache/yarn,sharing=locked \
   # Install Node.js packages
-  yarn workspaces focus --production @mastodon/mastodon;
+  yarn workspaces focus --production @pirtch/pirtch;
 
 # Copy libvips components into layer for precompiler
 COPY --from=libvips /usr/local/libvips/bin /usr/local/bin
 COPY --from=libvips /usr/local/libvips/lib /usr/local/lib
 # Copy bundler packages into layer for precompiler
-COPY --from=bundler /opt/mastodon /opt/mastodon/
+COPY --from=bundler /opt/pirtch /opt/pirtch/
 COPY --from=bundler /usr/local/bundle/ /usr/local/bundle/
 
 RUN \
   ldconfig; \
-  # Use Ruby on Rails to create Mastodon assets
+  # Use Ruby on Rails to create Pirtch assets
   SECRET_KEY_BASE_DUMMY=1 \
   bundle exec rails assets:precompile; \
   # Cleanup temporary files
-  rm -fr /opt/mastodon/tmp;
+  rm -fr /opt/pirtch/tmp;
 
-# Prep final Mastodon Ruby layer
-FROM ruby AS mastodon
+# Prep final Pirtch Ruby layer
+FROM ruby AS pirtch
 
 ARG TARGETPLATFORM
 
-# Copy Mastodon sources into final layer
-COPY . /opt/mastodon/
+# Copy Pirtch sources into final layer
+COPY . /opt/pirtch/
 
 # Copy compiled assets to layer
-COPY --from=precompiler /opt/mastodon/public/packs /opt/mastodon/public/packs
-COPY --from=precompiler /opt/mastodon/public/assets /opt/mastodon/public/assets
+COPY --from=precompiler /opt/pirtch/public/packs /opt/pirtch/public/packs
+COPY --from=precompiler /opt/pirtch/public/assets /opt/pirtch/public/assets
 # Copy bundler components to layer
 COPY --from=bundler /usr/local/bundle/ /usr/local/bundle/
 # Copy libvips components to layer
@@ -402,14 +402,14 @@ RUN \
   bundle exec bootsnap precompile --gemfile app/ lib/ config/;
 
 RUN \
-  # Pre-create and chown system volume to Mastodon user
-  mkdir -p /opt/mastodon/public/system; \
-  chown mastodon:mastodon /opt/mastodon/public/system; \
-  # Set Mastodon user as owner of tmp folder
-  chown -R mastodon:mastodon /opt/mastodon/tmp;
+  # Pre-create and chown system volume to Pirtch user
+  mkdir -p /opt/pirtch/public/system; \
+  chown pirtch:pirtch /opt/pirtch/public/system; \
+  # Set Pirtch user as owner of tmp folder
+  chown -R pirtch:pirtch /opt/pirtch/tmp;
 
 # Set the running user for resulting container
-USER mastodon
+USER pirtch
 # Expose default Puma ports
 EXPOSE 3000
 # Set container tini as default entry point

@@ -17,11 +17,11 @@ import type { Plugin, ResolvedConfig } from 'vite';
 
 const SERVICE_WORKER_FILENAME = 'sw.js';
 
-export function MastodonServiceWorkerChunkPaths(): Plugin {
+export function PirtchServiceWorkerChunkPaths(): Plugin {
   let config: ResolvedConfig;
 
   return {
-    name: 'mastodon-sw-chunk-paths',
+    name: 'pirtch-sw-chunk-paths',
     configResolved(resolvedConfig) {
       config = resolvedConfig;
     },

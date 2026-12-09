@@ -130,7 +130,7 @@ is:
         admin/accounts: Stjórnun aðganga
         admin/all: Allar stjórnunaraðgerðir
         admin/reports: Stjórnun kæra
-        all: Fullur aðgangur að Mastodon-aðgangnum þínum
+        all: Fullur aðgangur að Pirtch-aðgangnum þínum
         blocks: Útilokanir
         bookmarks: Bókamerki
         conversations: Samtöl
@@ -143,7 +143,7 @@ is:
         media: Myndefnisviðhengi
         mutes: Þagganir
         notifications: Tilkynningar
-        profile: Mastodon notandasniðið þitt
+        profile: Pirtch notandasniðið þitt
         push: Ýti-tilkynningar
         reports: Kærur
         search: Leita

@@ -29,7 +29,7 @@ class HtmlAwareFormatter
   def reformat
     return ''.html_safe if text.blank?
 
-    Sanitize.fragment(text, Sanitize::Config::MASTODON_STRICT)
+    Sanitize.fragment(text, Sanitize::Config::PIRTCH_STRICT)
   end
 
   def linkify

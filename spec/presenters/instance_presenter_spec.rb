@@ -86,13 +86,13 @@ RSpec.describe InstancePresenter do
         end
       end
 
-      it 'defaults to the core mastodon repo URL' do
+      it 'defaults to the core pirtch repo URL' do
         expect(instance_presenter.source_url).to eq('https://github.com/mastodon/mastodon')
       end
     end
 
     def reload_configuration
-      Rails.configuration.x.mastodon = Rails.application.config_for(:mastodon)
+      Rails.configuration.x.pirtch = Rails.application.config_for(:pirtch)
     end
   end
 

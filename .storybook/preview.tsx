@@ -16,11 +16,11 @@ import {
   importCustomEmojiData,
   importLegacyShortcodes,
   importEmojiData,
-} from '@/mastodon/features/emoji/loader';
-import { IdentityContext } from '@/mastodon/identity_context';
-import type { LocaleData } from '@/mastodon/locales';
-import { reducerWithInitialState } from '@/mastodon/reducers';
-import { defaultMiddleware } from '@/mastodon/store/store';
+} from '@/pirtch/features/emoji/loader';
+import { IdentityContext } from '@/pirtch/identity_context';
+import type { LocaleData } from '@/pirtch/locales';
+import { reducerWithInitialState } from '@/pirtch/reducers';
+import { defaultMiddleware } from '@/pirtch/store/store';
 import { mockHandlers, unhandledFrameHandler } from '@/testing/api';
 
 import { modes } from './modes';
@@ -49,7 +49,7 @@ const preview: Preview = {
     //     title: 'Locale',
     //     icon: 'globe',
     //     items: Object.keys(localeFiles).map((path) =>
-    //       path.replace('/mastodon/locales/', '').replace('.json', ''),
+    //       path.replace('/pirtch/locales/', '').replace('.json', ''),
     //     ),
     //     dynamicTitle: true,
     //   },
@@ -162,7 +162,7 @@ const preview: Preview = {
       useEffect(() => {
         async function loadLocaleData() {
           const { default: localeFile } = (await import(
-            `@/mastodon/locales/${currentLocale}.json`
+            `@/pirtch/locales/${currentLocale}.json`
           )) as { default: LocaleData['messages'] };
           setMessages((prevLocales) => ({
             ...prevLocales,

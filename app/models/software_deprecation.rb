@@ -32,6 +32,6 @@ class SoftwareDeprecation < ApplicationRecord
   end
 
   def self.current_branch
-    Mastodon::Version.gem_version.segments[...2].join('.')
+    Pirtch::Version.gem_version.segments[...2].join('.')
   end
 end

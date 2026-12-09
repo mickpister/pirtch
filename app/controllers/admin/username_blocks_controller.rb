@@ -16,7 +16,7 @@ class Admin::UsernameBlocksController < Admin::BaseController
     @form.save
   rescue ActionController::ParameterMissing
     flash[:alert] = I18n.t('admin.username_blocks.no_username_block_selected')
-  rescue Mastodon::NotPermittedError
+  rescue Pirtch::NotPermittedError
     flash[:alert] = I18n.t('admin.username_blocks.not_permitted')
   ensure
     redirect_to admin_username_blocks_path

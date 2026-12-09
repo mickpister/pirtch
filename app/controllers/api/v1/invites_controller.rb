@@ -28,6 +28,6 @@ class Api::V1::InvitesController < Api::BaseController
   end
 
   def check_enabled_registrations!
-    raise Mastodon::NotPermittedError unless allowed_registration?(request.remote_ip, @invite)
+    raise Pirtch::NotPermittedError unless allowed_registration?(request.remote_ip, @invite)
   end
 end

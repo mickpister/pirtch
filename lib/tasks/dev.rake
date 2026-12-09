@@ -3,7 +3,7 @@
 namespace :dev do
   desc 'Populate database with test data. Can be run multiple times. Should not be run in production environments'
   task populate_sample_data: :environment do
-    Chewy.strategy(:mastodon) do
+    Chewy.strategy(:pirtch) do
       # Create a valid account to showcase multiple post types
       showcase_account = Account.create_with(username: 'showcase_account').find_or_create_by!(id: 10_000_000)
       showcase_user = User.create_with(
@@ -71,10 +71,10 @@ namespace :dev do
       media_attachment = MediaAttachment.create_with(
         account: showcase_account,
         file: File.open('spec/fixtures/files/600x400.png'),
-        description: 'Mastodon logo'
+        description: 'Pirtch logo'
       ).find_or_create_by!(id: 10_000_000)
       status_with_media = Status.create_with(
-        text: "This is a public status with a picture and tags. The attached picture has an alt text\n\n#Mastodon #Logo #English #Test",
+        text: "This is a public status with a picture and tags. The attached picture has an alt text\n\n#Pirtch #Logo #English #Test",
         ordered_media_attachment_ids: [media_attachment.id],
         account: showcase_account,
         visibility: :public
@@ -85,10 +85,10 @@ namespace :dev do
       media_attachment = MediaAttachment.create_with(
         account: showcase_account,
         file: File.open('spec/fixtures/files/600x400.png'),
-        description: 'Mastodon logo'
+        description: 'Pirtch logo'
       ).find_or_create_by!(id: 10_000_001)
       status_with_sensitive_media = Status.create_with(
-        text: "This is the same public status with a picture and tags, but it is marked as sensitive. The attached picture has an alt text\n\n#Mastodon #Logo #English #Test",
+        text: "This is the same public status with a picture and tags, but it is marked as sensitive. The attached picture has an alt text\n\n#Pirtch #Logo #English #Test",
         ordered_media_attachment_ids: [media_attachment.id],
         account: showcase_account,
         visibility: :public,
@@ -101,11 +101,11 @@ namespace :dev do
       media_attachment = MediaAttachment.create_with(
         account: showcase_account,
         file: File.open('spec/fixtures/files/600x400.png'),
-        description: 'Mastodon logo'
+        description: 'Pirtch logo'
       ).find_or_create_by!(id: 10_000_002)
       status_with_cw_media = Status.create_with(
-        text: "This is the same public status with a picture and tags, but it is behind a CW. The attached picture has an alt text\n\n#Mastodon #Logo #English #Test",
-        spoiler_text: 'Mastodon logo',
+        text: "This is the same public status with a picture and tags, but it is behind a CW. The attached picture has an alt text\n\n#Pirtch #Logo #English #Test",
+        spoiler_text: 'Pirtch logo',
         ordered_media_attachment_ids: [media_attachment.id],
         account: showcase_account,
         visibility: :public,
@@ -118,10 +118,10 @@ namespace :dev do
       media_attachment = MediaAttachment.create_with(
         account: showcase_account,
         file: File.open('spec/fixtures/files/boop.ogg'),
-        description: 'Mastodon boop'
+        description: 'Pirtch boop'
       ).find_or_create_by!(id: 10_000_003)
       status_with_audio = Status.create_with(
-        text: "This is the same public status with an audio file and tags. The attached picture has an alt text\n\n#Mastodon #English #Test",
+        text: "This is the same public status with an audio file and tags. The attached picture has an alt text\n\n#Pirtch #English #Test",
         ordered_media_attachment_ids: [media_attachment.id],
         account: showcase_account,
         visibility: :public,
@@ -133,10 +133,10 @@ namespace :dev do
       media_attachment = MediaAttachment.create_with(
         account: showcase_account,
         file: File.open('spec/fixtures/files/boop.ogg'),
-        description: 'Mastodon boop'
+        description: 'Pirtch boop'
       ).find_or_create_by!(id: 10_000_004)
       status_with_sensitive_audio = Status.create_with(
-        text: "This is the same public status with an audio file and tags, but it is marked as sensitive. The attached picture has an alt text\n\n#Mastodon #English #Test",
+        text: "This is the same public status with an audio file and tags, but it is marked as sensitive. The attached picture has an alt text\n\n#Pirtch #English #Test",
         ordered_media_attachment_ids: [media_attachment.id],
         account: showcase_account,
         visibility: :public,
@@ -149,11 +149,11 @@ namespace :dev do
       media_attachment = MediaAttachment.create_with(
         account: showcase_account,
         file: File.open('spec/fixtures/files/boop.ogg'),
-        description: 'Mastodon boop'
+        description: 'Pirtch boop'
       ).find_or_create_by!(id: 10_000_005)
       status_with_cw_audio = Status.create_with(
-        text: "This is the same public status with an audio file and tags, but it is behind a CW. The attached picture has an alt text\n\n#Mastodon #English #Test",
-        spoiler_text: 'Mastodon boop',
+        text: "This is the same public status with an audio file and tags, but it is behind a CW. The attached picture has an alt text\n\n#Pirtch #English #Test",
+        spoiler_text: 'Pirtch boop',
         ordered_media_attachment_ids: [media_attachment.id],
         account: showcase_account,
         visibility: :public,
@@ -167,7 +167,7 @@ namespace :dev do
         MediaAttachment.create_with(
           account: showcase_account,
           file: File.open('spec/fixtures/files/600x400.png'),
-          description: 'Mastodon logo'
+          description: 'Pirtch logo'
         ).find_or_create_by!(id: 10_000_006),
         MediaAttachment.create_with(
           account: showcase_account,
@@ -181,11 +181,11 @@ namespace :dev do
         MediaAttachment.create_with(
           account: showcase_account,
           file: File.open('spec/fixtures/files/text.png'),
-          description: 'Text saying “Hello Mastodon”'
+          description: 'Text saying “Hello Pirtch”'
         ).find_or_create_by!(id: 10_000_009),
       ]
       status_with_multiple_attachments = Status.create_with(
-        text: "This is a post with multiple attachments, not all of which have a description\n\n#Mastodon #English #Test",
+        text: "This is a post with multiple attachments, not all of which have a description\n\n#Pirtch #English #Test",
         spoiler_text: 'multiple attachments',
         ordered_media_attachment_ids: media_attachments.pluck(:id),
         account: showcase_account,
@@ -351,8 +351,8 @@ namespace :dev do
       StatusPin.create_with(account: showcase_account, status: private_mentionless).find_or_create_by!(id: 10_000_001)
 
       showcase_account.update!(
-        display_name: 'Mastodon test/showcase account',
-        note: 'Test account to showcase many Mastodon features. Most of its posts are public, but some are private!'
+        display_name: 'Pirtch test/showcase account',
+        note: 'Test account to showcase many Pirtch features. Most of its posts are public, but some are private!'
       )
 
       remote_quote = Status.create_with(
@@ -379,7 +379,7 @@ namespace :dev do
         file: File.open('spec/fixtures/files/attachment.jpg')
       ).find_or_create_by!(id: 10_000_010)
       quote_post_with_media = Status.create_with(
-        text: "This is a status with a picture and tags which also quotes a status with a picture.\n\n#Mastodon #Test",
+        text: "This is a status with a picture and tags which also quotes a status with a picture.\n\n#Pirtch #Test",
         ordered_media_attachment_ids: [media_attachment.id],
         account: showcase_account,
         visibility: :public

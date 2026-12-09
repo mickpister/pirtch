@@ -33,7 +33,7 @@ class Form::Redirect
 
   def set_target_account
     @target_account = ResolveAccountService.new.call(acct, skip_cache: true)
-  rescue Webfinger::Error, *Mastodon::HTTP_CONNECTION_ERRORS, Mastodon::Error, Addressable::URI::InvalidURIError
+  rescue Webfinger::Error, *Pirtch::HTTP_CONNECTION_ERRORS, Pirtch::Error, Addressable::URI::InvalidURIError
     # Validation will take care of it
   end
 

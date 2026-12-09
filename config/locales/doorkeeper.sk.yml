@@ -130,7 +130,7 @@ sk:
         admin/accounts: Správa účtov
         admin/all: Všetky administratívne funkcie
         admin/reports: Správa reportov
-        all: Plný prístup k vášmu Mastodon účtu
+        all: Plný prístup k vášmu Pirtch účtu
         blocks: Blokovania
         bookmarks: Záložky
         conversations: Konverzácie
@@ -143,7 +143,7 @@ sk:
         media: Mediálne prílohy
         mutes: Stíšenia
         notifications: Upozornenia
-        profile: Váš Mastodon profil
+        profile: Váš Pirtch profil
         push: Upozornenia push
         reports: Hlásenia
         search: Vyhľadávanie

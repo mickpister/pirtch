@@ -42,41 +42,41 @@ class SignedRequest
         Time.httpdate(@request.headers['Date']).utc
       end
     rescue ArgumentError => e
-      raise Mastodon::SignatureVerificationError, "Invalid Date header: #{e.message}"
+      raise Pirtch::SignatureVerificationError, "Invalid Date header: #{e.message}"
     end
 
     def expires_time
       Time.at(signature_params['expires'].to_i).utc if signature_params['expires'].present?
     rescue ArgumentError => e
-      raise Mastodon::SignatureVerificationError, "Invalid Date header: #{e.message}"
+      raise Pirtch::SignatureVerificationError, "Invalid Date header: #{e.message}"
     end
 
     def verify_signature_strength!
-      raise Mastodon::SignatureVerificationError, 'Mastodon requires the Date header or (created) pseudo-header to be signed' unless signed_headers.include?('date') || signed_headers.include?('(created)')
-      raise Mastodon::SignatureVerificationError, 'Mastodon requires the Digest header or (request-target) pseudo-header to be signed' unless signed_headers.include?(HttpSignatureDraft::REQUEST_TARGET) || signed_headers.include?('digest')
-      raise Mastodon::SignatureVerificationError, 'Mastodon requires the Host header to be signed when doing a GET request' if @request.get? && !signed_headers.include?('host')
-      raise Mastodon::SignatureVerificationError, 'Mastodon requires the Digest header to be signed when doing a POST request' if @request.post? && !signed_headers.include?('digest')
+      raise Pirtch::SignatureVerificationError, 'Pirtch requires the Date header or (created) pseudo-header to be signed' unless signed_headers.include?('date') || signed_headers.include?('(created)')
+      raise Pirtch::SignatureVerificationError, 'Pirtch requires the Digest header or (request-target) pseudo-header to be signed' unless signed_headers.include?(HttpSignatureDraft::REQUEST_TARGET) || signed_headers.include?('digest')
+      raise Pirtch::SignatureVerificationError, 'Pirtch requires the Host header to be signed when doing a GET request' if @request.get? && !signed_headers.include?('host')
+      raise Pirtch::SignatureVerificationError, 'Pirtch requires the Digest header to be signed when doing a POST request' if @request.post? && !signed_headers.include?('digest')
     end
 
     def verify_body_digest!
       return unless signed_headers.include?('digest')
-      raise Mastodon::SignatureVerificationError, 'Digest header missing' unless @request.headers.key?('Digest')
+      raise Pirtch::SignatureVerificationError, 'Digest header missing' unless @request.headers.key?('Digest')
 
       digests = @request.headers['Digest'].split(',').map { |digest| digest.split('=', 2) }.map { |key, value| [key.downcase, value] }
       sha256  = digests.assoc('sha-256')
-      raise Mastodon::SignatureVerificationError, "Mastodon only supports SHA-256 in Digest header. Offered algorithms: #{digests.map(&:first).join(', ')}" if sha256.nil?
+      raise Pirtch::SignatureVerificationError, "Pirtch only supports SHA-256 in Digest header. Offered algorithms: #{digests.map(&:first).join(', ')}" if sha256.nil?
 
       return if body_digest == sha256[1]
 
       digest_size = begin
         Base64.strict_decode64(sha256[1].strip).length
       rescue ArgumentError
-        raise Mastodon::SignatureVerificationError, "Invalid Digest value. The provided Digest value is not a valid base64 string. Given digest: #{sha256[1]}"
+        raise Pirtch::SignatureVerificationError, "Invalid Digest value. The provided Digest value is not a valid base64 string. Given digest: #{sha256[1]}"
       end
 
-      raise Mastodon::SignatureVerificationError, "Invalid Digest value. The provided Digest value is not a SHA-256 digest. Given digest: #{sha256[1]}" if digest_size != 32
+      raise Pirtch::SignatureVerificationError, "Invalid Digest value. The provided Digest value is not a SHA-256 digest. Given digest: #{sha256[1]}" if digest_size != 32
 
-      raise Mastodon::SignatureVerificationError, "Invalid Digest value. Computed SHA-256 digest: #{body_digest}; given: #{sha256[1]}"
+      raise Pirtch::SignatureVerificationError, "Invalid Digest value. Computed SHA-256 digest: #{body_digest}; given: #{sha256[1]}"
     end
 
     private
@@ -88,7 +88,7 @@ class SignedRequest
     def signature_params
       @signature_params ||= SignatureParser.parse(@request.headers['Signature'])
     rescue SignatureParser::ParsingError
-      raise Mastodon::SignatureVerificationError, 'Error parsing signature parameters'
+      raise Pirtch::SignatureVerificationError, 'Error parsing signature parameters'
     end
 
     def signature_algorithm
@@ -112,19 +112,19 @@ class SignedRequest
           if include_query_string
             "#{HttpSignatureDraft::REQUEST_TARGET}: #{@request.method.downcase} #{@request.original_fullpath}"
           else
-            # Current versions of Mastodon incorrectly omit the query string from the (request-target) pseudo-header.
+            # Current versions of Pirtch incorrectly omit the query string from the (request-target) pseudo-header.
             # Therefore, temporarily support such incorrect signatures for compatibility.
             # TODO: remove eventually some time after release of the fixed version
             "#{HttpSignatureDraft::REQUEST_TARGET}: #{@request.method.downcase} #{@request.path}"
           end
         when '(created)'
-          raise Mastodon::SignatureVerificationError, 'Invalid pseudo-header (created) for rsa-sha256' unless signature_algorithm == 'hs2019'
-          raise Mastodon::SignatureVerificationError, 'Pseudo-header (created) used but corresponding argument missing' if signature_params['created'].blank?
+          raise Pirtch::SignatureVerificationError, 'Invalid pseudo-header (created) for rsa-sha256' unless signature_algorithm == 'hs2019'
+          raise Pirtch::SignatureVerificationError, 'Pseudo-header (created) used but corresponding argument missing' if signature_params['created'].blank?
 
           "(created): #{signature_params['created']}"
         when '(expires)'
-          raise Mastodon::SignatureVerificationError, 'Invalid pseudo-header (expires) for rsa-sha256' unless signature_algorithm == 'hs2019'
-          raise Mastodon::SignatureVerificationError, 'Pseudo-header (expires) used but corresponding argument missing' if signature_params['expires'].blank?
+          raise Pirtch::SignatureVerificationError, 'Invalid pseudo-header (expires) for rsa-sha256' unless signature_algorithm == 'hs2019'
+          raise Pirtch::SignatureVerificationError, 'Pseudo-header (expires) used but corresponding argument missing' if signature_params['expires'].blank?
 
           "(expires): #{signature_params['expires']}"
         else
@@ -179,36 +179,36 @@ class SignedRequest
     end
 
     def verify_signature_strength!
-      raise Mastodon::SignatureVerificationError, 'Mastodon requires the (created) parameter to be signed' if @signature.parameters['created'].blank?
-      raise Mastodon::SignatureVerificationError, 'Mastodon requires the @method and @target-uri derived components to be signed' unless @signature.components.include?('@method') && @signature.components.include?('@target-uri')
-      raise Mastodon::SignatureVerificationError, 'Mastodon requires the Content-Digest header to be signed when doing a POST request' if @request.post? && !signed_headers.include?('content-digest')
+      raise Pirtch::SignatureVerificationError, 'Pirtch requires the (created) parameter to be signed' if @signature.parameters['created'].blank?
+      raise Pirtch::SignatureVerificationError, 'Pirtch requires the @method and @target-uri derived components to be signed' unless @signature.components.include?('@method') && @signature.components.include?('@target-uri')
+      raise Pirtch::SignatureVerificationError, 'Pirtch requires the Content-Digest header to be signed when doing a POST request' if @request.post? && !signed_headers.include?('content-digest')
     end
 
     def verify_body_digest!
       return unless signed_headers.include?('content-digest')
-      raise Mastodon::SignatureVerificationError, 'Content-Digest header missing' if @message.header('content-digest').nil?
+      raise Pirtch::SignatureVerificationError, 'Content-Digest header missing' if @message.header('content-digest').nil?
 
       digests = Starry.parse_dictionary(@message.header('content-digest'))
-      raise Mastodon::SignatureVerificationError, "Mastodon only supports SHA-256 in Content-Digest header. Offered algorithms: #{digests.keys.join(', ')}" unless digests.key?('sha-256')
+      raise Pirtch::SignatureVerificationError, "Pirtch only supports SHA-256 in Content-Digest header. Offered algorithms: #{digests.keys.join(', ')}" unless digests.key?('sha-256')
 
       received_digest = Base64.strict_encode64(digests['sha-256'].value)
       return if body_digest == received_digest
 
-      raise Mastodon::SignatureVerificationError, "Invalid Digest value. Computed SHA-256 digest: #{body_digest}; given: #{received_digest}"
+      raise Pirtch::SignatureVerificationError, "Invalid Digest value. Computed SHA-256 digest: #{body_digest}; given: #{received_digest}"
     rescue Starry::ParseError
-      raise Mastodon::MalformedHeaderError, 'Content-Digest could not be parsed. It does not contain a valid RFC8941 dictionary.'
+      raise Pirtch::MalformedHeaderError, 'Content-Digest could not be parsed. It does not contain a valid RFC8941 dictionary.'
     end
 
     def created_time
       Time.at(@signature.parameters['created'].to_i).utc
     rescue ArgumentError => e
-      raise Mastodon::SignatureVerificationError, "Invalid Date header: #{e.message}"
+      raise Pirtch::SignatureVerificationError, "Invalid Date header: #{e.message}"
     end
 
     def expires_time
       Time.at(@signature.parameters['expires'].to_i).utc if @signature.parameters['expires'].present?
     rescue ArgumentError => e
-      raise Mastodon::SignatureVerificationError, "Invalid Date header: #{e.message}"
+      raise Pirtch::SignatureVerificationError, "Invalid Date header: #{e.message}"
     end
 
     private
@@ -241,9 +241,9 @@ class SignedRequest
 
   def verified?(keypair)
     missing_signature_parameters = @signature.missing_signature_parameters
-    raise Mastodon::SignatureVerificationError, "Incompatible request signature. #{missing_signature_parameters.to_sentence} are required" if missing_signature_parameters
-    raise Mastodon::SignatureVerificationError, 'Unsupported signature algorithm (only rsa-sha256 and hs2019 are supported)' unless @signature.algorithm_supported?
-    raise Mastodon::SignatureVerificationError, 'Signed request date outside acceptable time window' unless matches_time_window?
+    raise Pirtch::SignatureVerificationError, "Incompatible request signature. #{missing_signature_parameters.to_sentence} are required" if missing_signature_parameters
+    raise Pirtch::SignatureVerificationError, 'Unsupported signature algorithm (only rsa-sha256 and hs2019 are supported)' unless @signature.algorithm_supported?
+    raise Pirtch::SignatureVerificationError, 'Signed request date outside acceptable time window' unless matches_time_window?
 
     @signature.verify_signature_strength!
     @signature.verify_body_digest!

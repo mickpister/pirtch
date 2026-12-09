@@ -1,13 +1,13 @@
 import { createRoot } from 'react-dom/client';
 
-import { afterInitialRender } from 'mastodon/hooks/useRenderSignal';
+import { afterInitialRender } from 'pirtch/hooks/useRenderSignal';
 
-import { EmbedRoot } from '../mastodon/features/standalone/status';
-import { loadPolyfills } from '../mastodon/polyfills';
-import ready from '../mastodon/ready';
+import { EmbedRoot } from '../pirtch/features/standalone/status';
+import { loadPolyfills } from '../pirtch/polyfills';
+import ready from '../pirtch/ready';
 
 function loaded() {
-  const mountNode = document.getElementById('mastodon-status');
+  const mountNode = document.getElementById('pirtch-status');
 
   if (mountNode) {
     const attr = mountNode.getAttribute('data-props');

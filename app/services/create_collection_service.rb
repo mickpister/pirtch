@@ -33,7 +33,7 @@ class CreateCollectionService
 
     @account.preload_relations!(@accounts_to_add.map(&:id))
     @accounts_to_add.each do |account_to_add|
-      raise Mastodon::NotPermittedError, I18n.t('accounts.errors.cannot_be_added_to_collections') unless AccountPolicy.new(@account, account_to_add).feature?
+      raise Pirtch::NotPermittedError, I18n.t('accounts.errors.cannot_be_added_to_collections') unless AccountPolicy.new(@account, account_to_add).feature?
 
       state = account_to_add.local? ? :accepted : :pending
       @collection.collection_items.build(account: account_to_add, state:)

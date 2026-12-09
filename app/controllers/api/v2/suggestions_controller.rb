@@ -26,10 +26,10 @@ class Api::V2::SuggestionsController < Api::BaseController
   end
 
   def schedule_fasp_retrieval
-    return unless Mastodon::Feature.fasp_enabled?
+    return unless Pirtch::Feature.fasp_enabled?
     # Do not schedule a new retrieval if the request is a follow-up
     # to an earlier retrieval
-    return if request.headers['Mastodon-Async-Refresh-Id'].present?
+    return if request.headers['Pirtch-Async-Refresh-Id'].present?
 
     refresh_key = "fasp:follow_recommendation:#{current_account.id}"
     return if AsyncRefresh.new(refresh_key).running?

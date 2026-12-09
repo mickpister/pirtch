@@ -1,8 +1,8 @@
 {
-  "mastodon/locales/en-GB.json": {
+  "pirtch/locales/en-GB.json": {
     "file": "intl/en-GB.js",
     "name": "en-GB",
-    "src": "mastodon/locales/en-GB.json",
+    "src": "pirtch/locales/en-GB.json",
     "isDynamicEntry": true,
     "integrity": "abc-1"
   },

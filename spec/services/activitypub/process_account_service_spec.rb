@@ -505,7 +505,7 @@ RSpec.describe ActivityPub::ProcessAccountService do
     end
   end
 
-  context 'with an account that has changed URI but not handle (typically, losing Mastodon database)' do
+  context 'with an account that has changed URI but not handle (typically, losing Pirtch database)' do
     let!(:account) { Fabricate(:remote_account, username: 'alice', domain: 'example.com', uri: 'https://example.com/users/alice') }
 
     let(:payload) do

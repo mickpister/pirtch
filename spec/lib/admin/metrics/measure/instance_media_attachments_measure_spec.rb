@@ -18,7 +18,7 @@ RSpec.describe Admin::Metrics::Measure::InstanceMediaAttachmentsMeasure do
   before do
     travel_to 2.days.ago do
       # We specify the `id` because `travel_to` doesn't affect the database
-      remote_account.media_attachments.create!(id: Mastodon::Snowflake.id_at(Time.now.utc), file: attachment_fixture('attachment.jpg'))
+      remote_account.media_attachments.create!(id: Pirtch::Snowflake.id_at(Time.now.utc), file: attachment_fixture('attachment.jpg'))
     end
 
     remote_account.media_attachments.create!(file: attachment_fixture('attachment.jpg'))

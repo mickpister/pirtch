@@ -1,0 +1,12 @@
+[Unit]
+Description=pirtch-streaming
+After=network.target
+Wants=pirtch-streaming@4000.service
+
+[Service]
+Type=oneshot
+ExecStart=/bin/echo "pirtch-streaming exists only to collectively start and stop pirtch-streaming@ instances, shimming over the migration to templated pirtch-streaming systemd unit"
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

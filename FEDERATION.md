@@ -15,12 +15,12 @@
 - [FEP-5feb: Search indexing consent for actors](https://codeberg.org/fediverse/fep/src/branch/main/fep/5feb/fep-5feb.md)
 - [FEP-044f: Consent-respecting quote posts](https://codeberg.org/fediverse/fep/src/branch/main/fep/044f/fep-044f.md)
 - [FEP-3b86: Activity Intents](https://codeberg.org/fediverse/fep/src/branch/main/fep/3b86/fep-3b86.md): offer handlers for `Object` and `Create` (with support for the `content` parameter only), has support for the `Follow`, `Announce`, `Like` and `Object` intents
-- [FEP-521a: Representing actor's public keys](https://codeberg.org/fediverse/fep/src/branch/main/fep/521a/fep-521a.md): starting with Mastodon 4.7, we support RSA and Ed25519 keys exposed through FEP-521a, but we do not expose our keys this way
-- [FEP-8b32: Object Integrity Proofs](https://codeberg.org/fediverse/fep/src/branch/main/fep/8b32/fep-8b32.md): starting with Mastodon 4.7, we support top-level Object Integrity Proofs using the `eddsa-jcs-2022` cryptosuite, but we do not emit any Object Integrity Proof
+- [FEP-521a: Representing actor's public keys](https://codeberg.org/fediverse/fep/src/branch/main/fep/521a/fep-521a.md): starting with Pirtch 4.7, we support RSA and Ed25519 keys exposed through FEP-521a, but we do not expose our keys this way
+- [FEP-8b32: Object Integrity Proofs](https://codeberg.org/fediverse/fep/src/branch/main/fep/8b32/fep-8b32.md): starting with Pirtch 4.7, we support top-level Object Integrity Proofs using the `eddsa-jcs-2022` cryptosuite, but we do not emit any Object Integrity Proof
 
-## ActivityPub in Mastodon
+## ActivityPub in Pirtch
 
-Mastodon largely follows the ActivityPub server-to-server specification but it makes uses of some non-standard extensions, some of which are required for interacting with Mastodon at all.
+Pirtch largely follows the ActivityPub server-to-server specification but it makes uses of some non-standard extensions, some of which are required for interacting with Pirtch at all.
 
 - [Supported ActivityPub vocabulary](https://docs.joinmastodon.org/spec/activitypub/)
 
@@ -28,24 +28,24 @@ Mastodon largely follows the ActivityPub server-to-server specification but it m
 
 #### WebFinger
 
-In Mastodon, users are identified by a `username` and `domain` pair (e.g., `Gargron@mastodon.social`).
-This is used both for discovery and for unambiguously mentioning users across the fediverse. Furthermore, this is part of Mastodon's database design from its very beginnings.
+In Pirtch, users are identified by a `username` and `domain` pair (e.g., `Gargron@mastodon.social`).
+This is used both for discovery and for unambiguously mentioning users across the fediverse. Furthermore, this is part of Pirtch's database design from its very beginnings.
 
-As a result, Mastodon requires that each ActivityPub actor uniquely maps back to an `acct:` URI that can be resolved via WebFinger.
+As a result, Pirtch requires that each ActivityPub actor uniquely maps back to an `acct:` URI that can be resolved via WebFinger.
 
 - [WebFinger information and examples](https://docs.joinmastodon.org/spec/webfinger/)
 
 #### HTTP Signatures
 
-In order to authenticate activities, Mastodon relies on HTTP Signatures, signing every `POST` and `GET` request to other ActivityPub implementations on behalf of the user authoring an activity (for `POST` requests) or an actor representing the Mastodon server itself (for most `GET` requests).
+In order to authenticate activities, Pirtch relies on HTTP Signatures, signing every `POST` and `GET` request to other ActivityPub implementations on behalf of the user authoring an activity (for `POST` requests) or an actor representing the Pirtch server itself (for most `GET` requests).
 
-Mastodon requires all `POST` requests to be signed, and MAY require `GET` requests to be signed, depending on the configuration of the Mastodon server.
+Pirtch requires all `POST` requests to be signed, and MAY require `GET` requests to be signed, depending on the configuration of the Pirtch server.
 
-Before Mastodon v4.5.0, Mastodon only supported HTTP Signatures such as defined in the [draft-cavage-http-signatures-12](https://datatracker.ietf.org/doc/html/draft-cavage-http-signatures) specification draft.
+Before Pirtch v4.5.0, Pirtch only supported HTTP Signatures such as defined in the [draft-cavage-http-signatures-12](https://datatracker.ietf.org/doc/html/draft-cavage-http-signatures) specification draft.
 
-Starting with Mastodon v4.5.0, Mastodon supports requests signed using HTTP Message Signatures (RFC9421) with the [`rsa-v1_5-sha256` algorithm](https://datatracker.ietf.org/doc/html/rfc9421#name-rsassa-pkcs1-v1_5-using-sha) in addition to the old `draft-cavage-http-signatures-12` draft. Mastodon v4.7 and later also supports verifying signatures using the [`ed25519` algorithm](https://datatracker.ietf.org/doc/html/rfc9421#name-eddsa-using-curve-edwards25), and uses RFC 9421 in outbound requests when `draft-cavage-http-signatures-12` requests are met with a 400 or 401 error code. Mastodon v5.0 also supports verifying signatures using the [`ml-dsa-44` algorithm](https://c2sp.org/httpsig-pq@v1.0.0).
+Starting with Pirtch v4.5.0, Pirtch supports requests signed using HTTP Message Signatures (RFC9421) with the [`rsa-v1_5-sha256` algorithm](https://datatracker.ietf.org/doc/html/rfc9421#name-rsassa-pkcs1-v1_5-using-sha) in addition to the old `draft-cavage-http-signatures-12` draft. Pirtch v4.7 and later also supports verifying signatures using the [`ed25519` algorithm](https://datatracker.ietf.org/doc/html/rfc9421#name-eddsa-using-curve-edwards25), and uses RFC 9421 in outbound requests when `draft-cavage-http-signatures-12` requests are met with a 400 or 401 error code. Pirtch v5.0 also supports verifying signatures using the [`ml-dsa-44` algorithm](https://c2sp.org/httpsig-pq@v1.0.0).
 
-| Mastodon version        | Support for `draft-cavage-http-signatures-12` | Support for RFC 9421                                                                         |
+| Pirtch version          | Support for `draft-cavage-http-signatures-12` | Support for RFC 9421                                                                         |
 | ----------------------- | --------------------------------------------- | -------------------------------------------------------------------------------------------- |
 | v4.4.0 (EOL 2026-12-17) | `rsa-sha256` inbound and outbound             | No                                                                                           |
 | v4.5.0 (EOL 2027-02-20) | `rsa-sha256` inbound and outbound             | `rsa-v1_5-sha256` inbound                                                                    |
@@ -63,9 +63,9 @@ Starting with Mastodon v4.5.0, Mastodon supports requests signed using HTTP Mess
 
 #### Embedded signatures
 
-Mastodon supports embedded signatures through either [Linked-Data Signatures](https://docs.joinmastodon.org/spec/security/#ld) or [Object Integrity Proofs](https://docs.joinmastodon.org/spec/security/#fep-8b32).
+Pirtch supports embedded signatures through either [Linked-Data Signatures](https://docs.joinmastodon.org/spec/security/#ld) or [Object Integrity Proofs](https://docs.joinmastodon.org/spec/security/#fep-8b32).
 
-| Mastodon version        | Support for Linked Data Signatures      | Support FEP-8b32: Object Integrity Proofs                |
+| Pirtch version          | Support for Linked Data Signatures      | Support FEP-8b32: Object Integrity Proofs                |
 | ----------------------- | --------------------------------------- | -------------------------------------------------------- |
 | v4.4.0 (EOL 2026-12-17) | `RsaSignature2017` inbound and outbound | No                                                       |
 | v4.5.0 (EOL 2027-02-20) | `RsaSignature2017` inbound and outbound | No                                                       |
@@ -75,12 +75,12 @@ Mastodon supports embedded signatures through either [Linked-Data Signatures](ht
 
 ### Additional documentation
 
-- [Mastodon documentation](https://docs.joinmastodon.org/)
+- [Pirtch documentation](https://docs.joinmastodon.org/)
 
 ## Size limits
 
-Mastodon imposes a few hard limits on federated content.
-These limits are intended to be very generous and way above what the Mastodon user experience is optimized for, so as to accommodate future changes and unusual or unforeseen usage patterns, while still providing some limits for performance reasons.
+Pirtch imposes a few hard limits on federated content.
+These limits are intended to be very generous and way above what the Pirtch user experience is optimized for, so as to accommodate future changes and unusual or unforeseen usage patterns, while still providing some limits for performance reasons.
 The following table summarizes those limits.
 
 | Limited property                                              | Size limit | Consequence of exceeding the limit |

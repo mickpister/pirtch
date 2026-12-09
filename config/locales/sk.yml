@@ -1,11 +1,11 @@
 ---
 sk:
   about:
-    about_mastodon_html: Mastodon je sociálna sieť založená na otvorených webových protokoloch a na slobodnom softvéri. Je decentralizovaná, podobne ako email.
+    about_pirtch_html: Pirtch je sociálna sieť založená na otvorených webových protokoloch a na slobodnom softvéri. Je decentralizovaná, podobne ako email.
     contact_missing: Nezadaný
     contact_unavailable: Neuvedený/á
-    default_thumbnail_description: Dva usmiate kreslené mastodonty (podobajú sa na slony) si hádžu papierové lietadlo. Okolo nich je jasná modrá obloha a vznášajúce sa planéty so stromami a ďalšími mastodontmi.
-    hosted_on: Mastodon hostovaný na %{domain}
+    default_thumbnail_description: Dva usmiate kreslené pirtchty (podobajú sa na slony) si hádžu papierové lietadlo. Okolo nich je jasná modrá obloha a vznášajúce sa planéty so stromami a ďalšími pirtchtmi.
+    hosted_on: Pirtch hostovaný na %{domain}
     title: Ohľadom
   accounts:
     api_errors:
@@ -620,7 +620,7 @@ sk:
       index:
         disabled:
           cannot_be_enabled: Poskytovateľ technických služieb túto funkciu na vašom serveri nezapol.
-          description: Táto funkcia umožňuje vybraným účtom pridať do profilu formulár, cez ktorý môžu návštevníci bez účtu na Mastodone odoberať ich príspevky e-mailom.
+          description: Táto funkcia umožňuje vybraným účtom pridať do profilu formulár, cez ktorý môžu návštevníci bez účtu na Pirtche odoberať ich príspevky e-mailom.
           get_started: Začať
         lead: Umožnite návštevníkom dostávať príspevky vybraných účtov na tomto serveri e-mailom.
         title: E-mailové bulletiny
@@ -1028,7 +1028,7 @@ sk:
         moderation: Moderácia
         special: Špeciálne
       delete: Vymazať
-      description_html: Pomocou <strong>používateľských rolí</strong> môžete nastaviť, ku ktorým funkciám a častiam Mastodonu majú používatelia prístup.
+      description_html: Pomocou <strong>používateľských rolí</strong> môžete nastaviť, ku ktorým funkciám a častiam Pirtchu majú používatelia prístup.
       edit: Uprav postavenie %{name}
       everyone: Východzie oprávnenia
       everyone_full_description_html: Toto je <strong>základná rola</strong> pre <strong>všetkých používateľov</strong> vrátane tých bez priradenej roly. Všetky ostatné roly z nej dedia oprávnenia.
@@ -1139,7 +1139,7 @@ sk:
               cluster_health_red_html: Klaster Elasticsearch je v chybovom stave (červený stav). Funkcie vyhľadávania nie sú dostupné
               cluster_health_yellow_html: Klaster Elasticsearch je v zhoršenom stave (žltý stav). Skontrolujte príčinu
               index_mismatch_html: Mapovania indexov Elasticsearch sú zastarané. Spustite <code>tootctl search deploy --only=%{mismatched_indexes_str}</code>
-              preset_html: Klaster Elasticsearch má viac než jeden uzol, ale Mastodon ich nemá nakonfigurované na používanie
+              preset_html: Klaster Elasticsearch má viac než jeden uzol, ale Pirtch ich nemá nakonfigurované na používanie
               preset_single_node_html: Klaster Elasticsearch má iba jeden uzol. Hodnotu <code>ES_PRESET</code> nastavte na <code>single_node_cluster</code>
               reset_chewy_html: Systémový index Elasticsearch je po zmene nastavení zastaraný. Aktualizujte ho príkazom <code>tootctl search deploy --reset-chewy</code>
               running_check_html: Nepodarilo sa pripojiť k Elasticsearch. Skontrolujte, či je spustený, alebo vypnite fulltextové vyhľadávanie
@@ -1191,13 +1191,13 @@ sk:
           error:
             title: Pri kontrole aktualizácií softvéru nastala chyba
           ok:
-            title: Váš server Mastodon je aktuálny
+            title: Váš server Pirtch je aktuálny
           pending:
             lead:
-              patch_html: Je dostupná opravná aktualizácia Mastodonu
-              regular_html: Je dostupná nová verzia Mastodonu
-              urgent_html: Je dostupná kritická aktualizácia Mastodonu. Aktualizujte ho čo najskôr
-            title: Aktualizovať server Mastodon
+              patch_html: Je dostupná opravná aktualizácia Pirtchu
+              regular_html: Je dostupná nová verzia Pirtchu
+              urgent_html: Je dostupná kritická aktualizácia Pirtchu. Aktualizujte ho čo najskôr
+            title: Aktualizovať server Pirtch
           running:
             title: Server kontroluje dostupnosť aktualizácií softvéru
           unprocessed:
@@ -1219,30 +1219,30 @@ sk:
         rules_hint: Pravidlá, ktoré majú používatelia dodržiavať, majú vlastnú sekciu.
         title: Ohľadom
       allow_referrer_origin:
-        desc: Keď používatelia kliknú na odkaz na externý web, prehliadač môže odoslať adresu vášho servera Mastodon ako zdroj návštevy. Vypnite túto možnosť, ak by to umožnilo jednoznačne identifikovať používateľov, napríklad pri osobnom serveri Mastodon.
-        title: Povoliť externým webom rozpoznať váš server Mastodon ako zdroj návštevy
+        desc: Keď používatelia kliknú na odkaz na externý web, prehliadač môže odoslať adresu vášho servera Pirtch ako zdroj návštevy. Vypnite túto možnosť, ak by to umožnilo jednoznačne identifikovať používateľov, napríklad pri osobnom serveri Pirtch.
+        title: Povoliť externým webom rozpoznať váš server Pirtch ako zdroj návštevy
       appearance:
-        preamble: Prispôsobte webové rozhranie Mastodonu.
+        preamble: Prispôsobte webové rozhranie Pirtchu.
         title: Vzhľad
       branding:
-        preamble: Vizuálna identita odlišuje váš server od ostatných v sieti. Tieto údaje sa môžu zobraziť vo webovom rozhraní Mastodonu, v natívnych aplikáciách, v náhľadoch odkazov na iných weboch aj v aplikáciách na posielanie správ. Uveďte ich jasne a stručne.
+        preamble: Vizuálna identita odlišuje váš server od ostatných v sieti. Tieto údaje sa môžu zobraziť vo webovom rozhraní Pirtchu, v natívnych aplikáciách, v náhľadoch odkazov na iných weboch aj v aplikáciách na posielanie správ. Uveďte ich jasne a stručne.
         title: Značka
       captcha_enabled:
         desc_html: Táto funkcia používa externé skripty hCaptcha, čo môže ovplyvniť bezpečnosť a súkromie. <strong>Niektorým ľuďom, najmä ľuďom so zdravotným znevýhodnením, môže výrazne sťažiť registráciu</strong>. Zvážte registráciu na základe schválenia alebo pozvánky.
         title: Vyžadovať, aby noví používatelia pri potvrdení účtu vyriešili test CAPTCHA
       content_retention:
         danger_zone: Riziková zóna
-        preamble: Nastavte, ako Mastodon uchováva obsah vytvorený používateľmi.
+        preamble: Nastavte, ako Pirtch uchováva obsah vytvorený používateľmi.
         title: Ponechanie obsahu
       crawlers:
-        preamble: Nastavte, ako môžu so serverom Mastodon pracovať roboty, ktoré rešpektujú pravidlá, napríklad roboty vyhľadávačov. Škodlivé roboty môžu nastavenia ignorovať a treba ich blokovať na úrovni siete.
+        preamble: Nastavte, ako môžu so serverom Pirtch pracovať roboty, ktoré rešpektujú pravidlá, napríklad roboty vyhľadávačov. Škodlivé roboty môžu nastavenia ignorovať a treba ich blokovať na úrovni siete.
         title: Nastavenia pre roboty vyhľadávačov
       default_noindex:
         desc_html: Platí pre všetkých používateľov, ktorí si toto nastavenie sami nezmenili
         title: Predvolene vylúčiť používateľov z indexovania vyhľadávačmi
       discovery:
         follow_recommendations: Odporúčania pre nasledovanie
-        preamble: Zobrazovanie zaujímavého obsahu pomáha novým používateľom, ktorí na Mastodone ešte nikoho nepoznajú. Nastavte, ako budú na vašom serveri fungovať možnosti objavovania obsahu.
+        preamble: Zobrazovanie zaujímavého obsahu pomáha novým používateľom, ktorí na Pirtche ešte nikoho nepoznajú. Nastavte, ako budú na vašom serveri fungovať možnosti objavovania obsahu.
         profile_directory: Katalóg profilov
         public_timelines: Verejné časové osi
         title: Objavovanie
@@ -1258,7 +1258,7 @@ sk:
           description: Povoľte zaradenie svojho servera do adresárov serverov, napríklad na https://joinmastodon.org/servers.
           title: Zaradiť server do adresára serverov
         opt_in_server_recommendation:
-          description: Povoľte odporúčanie svojho servera pri registrácii v aplikáciách, napríklad v oficiálnych klientoch Mastodonu.
+          description: Povoľte odporúčanie svojho servera pri registrácii v aplikáciách, napríklad v oficiálnych klientoch Pirtchu.
           title: Zaradiť server medzi odporúčané servery
         preamble: Určte, koľko informácií o vašom serveri sa zdieľa s inými službami a ako ľahko sa dá nájsť.
         privacy: Súkromie
@@ -1310,7 +1310,7 @@ sk:
     skip_to_content: Preskočiť na obsah
     software_updates:
       critical_update: Kritické — prosím aktualizuj rýchlo
-      description: Odporúčame pravidelne aktualizovať Mastodon, aby ste mali najnovšie opravy a funkcie. Včasná aktualizácia môže byť dôležitá aj kvôli bezpečnosti. Mastodon preto kontroluje aktualizácie každých 30 minút a upozorňuje podľa nastavení e-mailových upozornení.
+      description: Odporúčame pravidelne aktualizovať Pirtch, aby ste mali najnovšie opravy a funkcie. Včasná aktualizácia môže byť dôležitá aj kvôli bezpečnosti. Pirtch preto kontroluje aktualizácie každých 30 minút a upozorňuje podľa nastavení e-mailových upozornení.
       documentation_link: Zisti viac
       nearing_eol: Podpora vetvy, ktorú používate, sa skončí %{date}. Zvážte aktualizáciu.
       release_notes: Poznámky k vydaniu
@@ -1547,7 +1547,7 @@ sk:
     webhooks:
       add_new: Pridať koncový bod
       delete: Vymazať
-      description_html: "<strong>Webhook</strong> umožňuje Mastodonu odosielať vašej aplikácii <strong>upozornenia v reálnom čase</strong> pri vybraných udalostiach, aby na ne mohla <strong>automaticky reagovať</strong>."
+      description_html: "<strong>Webhook</strong> umožňuje Pirtchu odosielať vašej aplikácii <strong>upozornenia v reálnom čase</strong> pri vybraných udalostiach, aby na ne mohla <strong>automaticky reagovať</strong>."
       disable: Vypni
       disabled: Vypnuté
       edit: Upraviť koncový bod
@@ -1571,14 +1571,14 @@ sk:
       body: Keďže moderátori v poslednom čase neboli aktívni, na serveri %{instance} sa automaticky zaplo ručné schvaľovanie registrácií. Tým sa predchádza zneužitiu servera %{instance}. Otvorenú registráciu môžete kedykoľvek znova zapnúť.
       subject: Registrácie na %{instance} boli automaticky prepnuté na vyžadujúce schválenie
     end_of_support_out_of_support_warning:
-      body: Verzia Mastodonu na vašom serveri už nie je podporovaná. Odporúčame aktualizovať čo najskôr!
-      subject: Mastodon %{branch} na serveri %{instance} už nie je podporovaný!
+      body: Verzia Pirtchu na vašom serveri už nie je podporovaná. Odporúčame aktualizovať čo najskôr!
+      subject: Pirtch %{branch} na serveri %{instance} už nie je podporovaný!
     end_of_support_three_months_warning:
-      body: Podpora verzie Mastodonu na vašom serveri sa skončí o 3 mesiace. Zvážte prechod na novšiu vetvu v predstihu.
-      subject: Podpora Mastodonu %{branch} na serveri %{instance} sa skončí o 3 mesiace.
+      body: Podpora verzie Pirtchu na vašom serveri sa skončí o 3 mesiace. Zvážte prechod na novšiu vetvu v predstihu.
+      subject: Podpora Pirtchu %{branch} na serveri %{instance} sa skončí o 3 mesiace.
     end_of_support_two_weeks_warning:
-      body: Podpora verzie Mastodonu na vašom serveri sa skončí o 2 týždne. Odporúčame prejsť na novšiu vetvu v predstihu.
-      subject: Podpora Mastodonu %{branch} na serveri %{instance} sa skončí o 2 týždne.
+      body: Podpora verzie Pirtchu na vašom serveri sa skončí o 2 týždne. Odporúčame prejsť na novšiu vetvu v predstihu.
+      subject: Podpora Pirtchu %{branch} na serveri %{instance} sa skončí o 2 týždne.
     new_appeal:
       actions:
         delete_statuses: vymazať ich príspevky
@@ -1592,8 +1592,8 @@ sk:
       next_steps: Odvolanie môžete schváliť a zrušiť rozhodnutie moderátora alebo ho ignorovať.
       subject: "%{username} sa odvoláva proti moderátorskému rozhodnutiu na serveri %{instance}"
     new_critical_software_updates:
-      body: Vyšli nové kritické verzie Mastodonu. Zvážte aktualizáciu čo najskôr!
-      subject: Pre server %{instance} sú dostupné kritické aktualizácie Mastodonu!
+      body: Vyšli nové kritické verzie Pirtchu. Zvážte aktualizáciu čo najskôr!
+      subject: Pre server %{instance} sú dostupné kritické aktualizácie Pirtchu!
     new_moderation_suggestions:
       body: V moderátorských zoznamoch, ktoré váš server odoberá, pribudli nové návrhy.
       subject: Na serveri %{instance} sú dostupné nové návrhy na moderovanie!
@@ -1608,8 +1608,8 @@ sk:
       body_remote: Niekto z %{domain} nahlásil/a %{target}
       subject: Nové hlásenie pre %{instance} (#%{id})
     new_software_updates:
-      body: Vyšli nové verzie Mastodonu. Zvážte aktualizáciu!
-      subject: Pre server %{instance} sú dostupné nové verzie Mastodonu!
+      body: Vyšli nové verzie Pirtchu. Zvážte aktualizáciu!
+      subject: Pre server %{instance} sú dostupné nové verzie Pirtchu!
     new_trends:
       body: 'Tieto položky treba skontrolovať, aby sa mohli verejne zobraziť:'
       new_trending_links:
@@ -1632,7 +1632,7 @@ sk:
     boosting_preferences: Predvoľby zdieľania
     boosting_preferences_info_html: "<strong>Tip:</strong> Bez ohľadu na nastavenia môžete príspevok ihneď zdieľať kombináciou <kbd>Shift</kbd> + <kbd>kliknutie</kbd> na ikonu %{icon} Zdieľať."
     localization:
-      body: Mastodon je prekladaný dobrovoľníkmi.
+      body: Pirtch je prekladaný dobrovoľníkmi.
       guide_link: https://crowdin.com/project/mastodon
       guide_link_text: Prispievať môže každý.
     sensitive_content: Citlivý obsah
@@ -1670,9 +1670,9 @@ sk:
     delete_account: Odstránenie účtu
     delete_account_html: Pokiaľ chcete odstrániť svoj účet, môžete to <a href="%{path}">urobiť tu</a>. Toto rozhodnutie ešte budete musieť potvrdiť.
     description:
-      prefix_invited_by_user: "@%{name} ťa pozýva na tento Mastodon server!"
-      prefix_sign_up: Zaregistruj sa na Mastodone už dnes!
-      suffix: S účtom budeš môcť nasledovať ľudí, posielať príspevky, a vymieňať si správy s užívateľmi z hocijakého Mastodon servera a viac!
+      prefix_invited_by_user: "@%{name} ťa pozýva na tento Pirtch server!"
+      prefix_sign_up: Zaregistruj sa na Pirtche už dnes!
+      suffix: S účtom budeš môcť nasledovať ľudí, posielať príspevky, a vymieňať si správy s užívateľmi z hocijakého Pirtch servera a viac!
     didnt_get_confirmation: Neobdržal/a si odkaz na potvrdenie?
     dont_have_your_security_key: Nemáš svoj bezpečnostný kľúč?
     forgot_password: Zabudnuté heslo?
@@ -1712,8 +1712,8 @@ sk:
     setup:
       correct_email: Opraviť adresu
       email_below_hint_html: Skontrolujte priečinok s nevyžiadanou poštou alebo požiadajte o nový e-mail. Nesprávnu e-mailovú adresu môžete opraviť.
-      email_settings_hint_html: Ak chcete začať používať Mastodon, kliknite na odkaz, ktorý sme poslali na %{email}. Počkáme tu na vás.
-      email_settings_hint_wait_html: Vaša žiadosť sa posudzuje. Čoskoro by vám mal prísť e-mail na %{email}. Keď dorazí, kliknite na odkaz a začnite používať Mastodon. Počkáme tu na vás.
+      email_settings_hint_html: Ak chcete začať používať Pirtch, kliknite na odkaz, ktorý sme poslali na %{email}. Počkáme tu na vás.
+      email_settings_hint_wait_html: Vaša žiadosť sa posudzuje. Čoskoro by vám mal prísť e-mail na %{email}. Keď dorazí, kliknite na odkaz a začnite používať Pirtch. Počkáme tu na vás.
       link_not_received: Nedostal/a si odkaz?
       new_confirmation_instructions_sent: O niekoľko minút dostanete nový e-mail s potvrdzovacím odkazom!
       title: Skontroluj svoju schránku
@@ -1725,7 +1725,7 @@ sk:
       title: Prihlás sa na %{domain}
     sign_up:
       manual_review: Registrácie na serveri %{domain} ručne posudzujú moderátori. Pomôžete nám spracovať vašu žiadosť, ak napíšete niečo o sebe a uvediete, prečo chcete účet na serveri %{domain}.
-      preamble: S účtom na tomto serveri Mastodon môžete sledovať kohokoľvek vo fediverze bez ohľadu na to, na ktorom serveri má účet.
+      preamble: S účtom na tomto serveri Pirtch môžete sledovať kohokoľvek vo fediverze bez ohľadu na to, na ktorom serveri má účet.
       title: Nastavme vám účet na serveri %{domain}.
     status:
       account_status: Stav účtu
@@ -1741,7 +1741,7 @@ sk:
     user_privacy_agreement_html: Prečítal som si <a href="%{privacy_policy_path}" target="_blank">zásady ochrany osobných údajov</a> a súhlasím s nimi
   author_attribution:
     example_title: Názorný text
-    hint_html: Píšete novinové alebo blogové články mimo Mastodonu? Rozhodujte o tom, ako sú vám pripisované, keď ich niekto zdieľa na Mastodone.
+    hint_html: Píšete novinové alebo blogové články mimo Pirtchu? Rozhodujte o tom, ako sú vám pripisované, keď ich niekto zdieľa na Pirtche.
     instructions: 'Vložte tento kód do kódu HTML vo vašom článku:'
     more_from_html: Viac od %{name}
     s_blog: Blog %{name}
@@ -1849,9 +1849,9 @@ sk:
       subject: Potvrďte svoju e-mailovú adresu
       title: Chcete dostávať e-mailové novinky od %{name}?
     notification:
-      create_account: Vytvoriť účet na Mastodone
+      create_account: Vytvoriť účet na Pirtche
       footer:
-        privacy_html: E-maily odosiela server %{domain}, ktorý používa Mastodon. Ako tento server spracúva osobné údaje, sa dozviete v <a href="%{privacy_policy_path}">zásadách ochrany osobných údajov</a>.
+        privacy_html: E-maily odosiela server %{domain}, ktorý používa Pirtch. Ako tento server spracúva osobné údaje, sa dozviete v <a href="%{privacy_policy_path}">zásadách ochrany osobných údajov</a>.
         reason_for_email_html: Tento e-mail ste dostali, pretože odoberáte e-mailové novinky od %{name}. Nechcete ich dostávať? <a href="%{unsubscribe_path}">Zrušiť odber</a>
       interact_with_this_post:
         few: Reagujte na tieto príspevky a objavte ďalšie.
@@ -1896,7 +1896,7 @@ sk:
       title: Táto stránka nieje v poriadku
     '503': Táto stránka nemôže byť načítaná, kvôli dočasnému výpadku servera.
     go_home: Prejsť na domovskú stránku
-    noscript_html: Aby bolo možné používať Mastodon web aplikáciu, povoľ prosím JavaScript. Alebo skús jednu z <a href="%{apps_path}"> aplikácii </a> dostupných pre vašu platformu.
+    noscript_html: Aby bolo možné používať Pirtch web aplikáciu, povoľ prosím JavaScript. Alebo skús jednu z <a href="%{apps_path}"> aplikácii </a> dostupných pre vašu platformu.
   existing_username_validator:
     not_found: nepodarilo sa nájsť miestného užívateľa s takouto prezývkou
     not_found_multiple: nepodarilo sa nájsť %{usernames}
@@ -2094,7 +2094,7 @@ sk:
         many: Chystáte sa <strong>stíšiť</strong> účty zo súboru <strong>%{filename}</strong> (najviac <strong>%{count}</strong>).
         one: Chystáte sa <strong>stíšiť</strong> účty zo súboru <strong>%{filename}</strong> (najviac <strong>%{count}</strong>).
         other: Chystáte sa <strong>stíšiť</strong> účty zo súboru <strong>%{filename}</strong> (najviac <strong>%{count}</strong>).
-    preface: Môžete importovať dáta exportované z iného serveru na Mastodone, napríklad zoznam sledovaných alebo blokovaných účtov.
+    preface: Môžete importovať dáta exportované z iného serveru na Pirtche, napríklad zoznam sledovaných alebo blokovaných účtov.
     recent_imports: Nedávne nahrania
     states:
       finished: Dokončené
@@ -2234,10 +2234,10 @@ sk:
     collection_update:
       title_html: "%{name} aktualizoval kolekciu, v ktorej ste"
     generic:
-      sign_in: Prihláste sa do webovej aplikácie Mastodon
-      summary_html: Používate aplikáciu, ktorá nepodporuje najnovšiu verziu Mastodonu. Ak chcete použiť všetky funkcie, %{link}.
+      sign_in: Prihláste sa do webovej aplikácie Pirtch
+      summary_html: Používate aplikáciu, ktorá nepodporuje najnovšiu verziu Pirtchu. Ak chcete použiť všetky funkcie, %{link}.
     moderation_warning:
-      summary_html: Používate aplikáciu, ktorá nepodporuje najnovšiu verziu Mastodonu. %{link}.
+      summary_html: Používate aplikáciu, ktorá nepodporuje najnovšiu verziu Pirtchu. %{link}.
       title: Dostali ste upozornenie od moderátora.
     severed_relationships:
       summary_html: Správca servera %{from} pozastavil %{target}. Už odtiaľ nemôžete dostávať novinky ani s ním interagovať. Ak chcete získať zoznam prerušených vzťahov sledovania, použite %{link}.
@@ -2338,14 +2338,14 @@ sk:
     public_timelines: Verejné časové osi
   privacy:
     email_subscriptions: Odosielať príspevky e-mailom
-    email_subscriptions_hint_html: Pridajte do profilu formulár na odber e-mailov, ktorý uvidia neprihlásení návštevníci. Keď zadajú e-mailovú adresu a potvrdia odber, Mastodon im bude posielať novinky o vašich verejných príspevkoch.
-    hint_html: "<strong>Upravte si spôsob nachádzania vášho profilu a príspevkov.</strong> Tieto funkcie vám môžu pomôcť osloviť väčšie publikum na Mastodone. Skontrolujte tieto nastavenia, aby bolo všetko tak, ako to chcete."
+    email_subscriptions_hint_html: Pridajte do profilu formulár na odber e-mailov, ktorý uvidia neprihlásení návštevníci. Keď zadajú e-mailovú adresu a potvrdia odber, Pirtch im bude posielať novinky o vašich verejných príspevkoch.
+    hint_html: "<strong>Upravte si spôsob nachádzania vášho profilu a príspevkov.</strong> Tieto funkcie vám môžu pomôcť osloviť väčšie publikum na Pirtche. Skontrolujte tieto nastavenia, aby bolo všetko tak, ako to chcete."
     privacy: Súkromie
     privacy_hint_html: Rozhodujte o tom, koľko svojej aktivity chcete ukázať ostatným. Ľudia nachádzajú zaujímavé profily a aplikácie aj v profiloch iných, v zoznamoch sledovateľov a sledovaných. Máte možnosť ich skryť.
     reach: Dosah
     reach_hint_html: Rozhodnite o tom, či chcete aby vás iní ľudia nachádzali a sledovali. Chcete, aby sa vaše príspevky zobrazovali vo feede Objavovanie? Chcete, aby bol váš účet zobrazovaný ostatným v návrhoch na sledovanie? Chcete automatický schváliť všetky sledovania vás alebo o nich chcete jednotlivo rozhodovať?
     search: Vyhľadávanie
-    search_hint_html: Rozhodujte o tom, ako je možné vás nájsť. Chcete, aby vás ľudia mohli nájsť cez vaše verejné príspevky? Chcete, aby ľudia mimo Mastodonu mohli nachádzať váš profil pri prehľadávaní internetu? Upozorňujeme, že verejné informácie nie je možné úplne odizolovať od vyhľadávačov.
+    search_hint_html: Rozhodujte o tom, ako je možné vás nájsť. Chcete, aby vás ľudia mohli nájsť cez vaše verejné príspevky? Chcete, aby ľudia mimo Pirtchu mohli nachádzať váš profil pri prehľadávaní internetu? Upozorňujeme, že verejné informácie nie je možné úplne odizolovať od vyhľadávačov.
     title: Súkromie a dosah
   privacy_policy:
     title: Pravidlá ochrany súkromia
@@ -2428,7 +2428,7 @@ sk:
     current_session: Vaše aktuálne prihlásenie
     date: Dátum
     description: "%{browser} na %{platform}"
-    explanation: Tieto prehliadače sú práve prihlásené do vášho účtu na Mastodone.
+    explanation: Tieto prehliadače sú práve prihlásené do vášho účtu na Pirtche.
     ip: IP adresa
     platforms:
       adobe_air: Adobe Air
@@ -2454,7 +2454,7 @@ sk:
     aliases: Aliasy účtov
     appearance: Vzhľad
     authorized_apps: Povolené aplikácie
-    back: Späť na Mastodon
+    back: Späť na Pirtch
     development: Vývoj
     edit_profile: Úprava profilu
     export: Export
@@ -2536,9 +2536,9 @@ sk:
       direct: Súkromné označenie
       private: Iba pre sledujúce účty
       public: Verejné
-      public_long: Ktokoľvek na Mastodone aj mimo neho
+      public_long: Ktokoľvek na Pirtche aj mimo neho
       unlisted: Tiché verejné
-      unlisted_long: Skryté z výsledkov vyhľadávania, populárnych tém a verejných časových osí na Mastodone
+      unlisted_long: Skryté z výsledkov vyhľadávania, populárnych tém a verejných časových osí na Pirtche
   statuses_cleanup:
     enabled: Automaticky mazať staré príspevky
     enabled_hint: Automaticky vymaže vaše príspevky po dosiahnutí stanoveného veku, pokiaľ nespadajú do niektorej z výnimiek nižšie
@@ -2589,7 +2589,7 @@ sk:
     review_link: Prečítať si podmienky používania
     title: Podmienky používania servera %{domain} sa menia
   themes:
-    default: Mastodon
+    default: Pirtch
   time:
     formats:
       default: "%b %d, %R, %H:%M"
@@ -2615,7 +2615,7 @@ sk:
     recovery_codes_regenerated: Záložné kódy boli úspešne znova vygenerované
     recovery_instructions_html: Ak niekedy prídete o prístup k svojmu mobilnému telefónu, prístup k účtu môžete obnoviť použitím jedného zo záložných kódov nižšie. <strong>Záložné kódy si bezpečne uložte.</strong> Môžete si ich napríklad vytlačiť a založiť k iným dôležitým dokumentom.
     resume_app_authorization: Pokračovať v autorizácii aplikácie
-    role_requirement: Na serveri %{domain} si musíte nastaviť dvojfaktorové overenie, aby ste mohli používať Mastodon.
+    role_requirement: Na serveri %{domain} si musíte nastaviť dvojfaktorové overenie, aby ste mohli používať Pirtch.
     webauthn: Bezpečnostné kľúče
   unsubscriptions:
     create:
@@ -2624,7 +2624,7 @@ sk:
         confirmation_html: Od %{name} už nebudete dostávať e-maily.
       title: Odber bol zrušený
       user:
-        confirmation_html: Z Mastodonu na serveri %{domain} už nebudete dostávať e-maily typu „%{type}“.
+        confirmation_html: Z Pirtchu na serveri %{domain} už nebudete dostávať e-maily typu „%{type}“.
     notification_emails:
       favourite: označenia ako obľúbené
       follow: noví sledovatelia
@@ -2637,7 +2637,7 @@ sk:
         confirmation_html: Keď tento účet zverejní nové príspevky, už vám neprídu e-mailom.
         title: Zrušiť odber od %{name}?
       user:
-        confirmation_html: Z Mastodonu na serveri %{domain} prestanete dostávať e-maily typu „%{type}“.
+        confirmation_html: Z Pirtchu na serveri %{domain} prestanete dostávať e-maily typu „%{type}“.
         title: Zrušiť odber e-mailov typu „%{type}“?
   user_mailer:
     announcement_published:
@@ -2656,7 +2656,7 @@ sk:
       subtitle: Tvoje odvolanie bolo zamietnuté.
       title: Námietka zamietnutá
     backup_ready:
-      explanation: Vyžiadal/a si si úplnú zálohu svojho Mastodon účtu.
+      explanation: Vyžiadal/a si si úplnú zálohu svojho Pirtch účtu.
       extra: Teraz je pripravená na stiahnutie!
       subject: Váš archív je pripravený na stiahnutie
       title: Odber archívu
@@ -2725,7 +2725,7 @@ sk:
       apps_android_action: Získaj ju na Google Play
       apps_ios_action: Stiahni z App Store
       apps_step: Stiahni naše oficiálne aplikácie.
-      apps_title: Mastodon aplikácie
+      apps_title: Pirtch aplikácie
       checklist_subtitle: 'Začnite s novým spôsobom, ako byť v kontakte:'
       checklist_title: Prvé kroky
       edit_profile_action: Prispôsob
@@ -2733,16 +2733,16 @@ sk:
       edit_profile_title: Prispôsob si svoj profil
       explanation: Tu nájdeš nejaké tipy do začiatku
       feature_action: Zisti viac
-      feature_audience: Mastodon vám umožňuje budovať si publikum bez sprostredkovateľov. Ak ho prevádzkujete na vlastnej infraštruktúre, môžete sledovať ľudí na ktoromkoľvek inom serveri Mastodon a oni môžu sledovať vás. Váš server máte pod kontrolou vy.
+      feature_audience: Pirtch vám umožňuje budovať si publikum bez sprostredkovateľov. Ak ho prevádzkujete na vlastnej infraštruktúre, môžete sledovať ľudí na ktoromkoľvek inom serveri Pirtch a oni môžu sledovať vás. Váš server máte pod kontrolou vy.
       feature_audience_title: Budujte si publikum s istotou
-      feature_control: Vy najlepšie viete, čo chcete vidieť v domovskom kanáli. Bez algoritmov a reklám, ktoré vás oberajú o čas. Z jedného účtu môžete sledovať kohokoľvek na ľubovoľnom serveri Mastodon a dostávať príspevky chronologicky. Vytvorte si kúsok internetu podľa seba.
+      feature_control: Vy najlepšie viete, čo chcete vidieť v domovskom kanáli. Bez algoritmov a reklám, ktoré vás oberajú o čas. Z jedného účtu môžete sledovať kohokoľvek na ľubovoľnom serveri Pirtch a dostávať príspevky chronologicky. Vytvorte si kúsok internetu podľa seba.
       feature_control_title: Majte svoju časovú os pod kontrolou
-      feature_creativity: Mastodon vám pri tvorbe obsahu a vyjadrovaní sa online umožňuje používať audio, video, obrázky a fotky, opisy pre zleplšenie prístupnosti, ankety, varovania o obsahu, animované profilové fotky, vlastné emoji, upravené náhľady a ďalšie. Nech už chcete zverejňovať svoje vizuálne diela, hudbu či podcasty, Mastodon je tu pre vás.
+      feature_creativity: Pirtch vám pri tvorbe obsahu a vyjadrovaní sa online umožňuje používať audio, video, obrázky a fotky, opisy pre zleplšenie prístupnosti, ankety, varovania o obsahu, animované profilové fotky, vlastné emoji, upravené náhľady a ďalšie. Nech už chcete zverejňovať svoje vizuálne diela, hudbu či podcasty, Pirtch je tu pre vás.
       feature_creativity_title: Tvorivosť bez hraníc
-      feature_moderation: Mastodon vám dáva možnosť rozhodovať. Každý server si tvorí vlastné pravidlá a presadzuje ich miestne. Vďaka tomu sa môže prispôsobiť rôznym komunitám. Pridajte sa k serveru, ktorého pravidlá vám vyhovujú, alebo si založte vlastný.
+      feature_moderation: Pirtch vám dáva možnosť rozhodovať. Každý server si tvorí vlastné pravidlá a presadzuje ich miestne. Vďaka tomu sa môže prispôsobiť rôznym komunitám. Pridajte sa k serveru, ktorého pravidlá vám vyhovujú, alebo si založte vlastný.
       feature_moderation_title: Moderovanie podľa pravidiel komunity
       follow_action: Nasleduj
-      follow_step: Mastodon je predovšetkým o sledovaní zaujímavých ľudí.
+      follow_step: Pirtch je predovšetkým o sledovaní zaujímavých ľudí.
       follow_title: Prispôsob svoj domáci kanál
       follows_subtitle: Sledovať známe účty
       follows_title: Koho nasledovať
@@ -2758,10 +2758,10 @@ sk:
       post_action: Napísať príspevok
       post_step: Pozdravte svet textom, fotkami, videami alebo anketami.
       post_title: Vytvor svoj prvý príspevok
-      share_step: Dajte priateľom vedieť, kde vás nájdu na Mastodone.
-      share_title: Zdieľajte svoj profil na Mastodone
+      share_step: Dajte priateľom vedieť, kde vás nájdu na Pirtche.
+      share_title: Zdieľajte svoj profil na Pirtche
       sign_in_action: Prihlás sa
-      subject: Vitaj na Mastodone
+      subject: Vitaj na Pirtche
       title: Vitaj na palube, %{name}!
   users:
     follow_limit_reached: Nemôžete sledovať viac ako %{limit} ľudí
@@ -2778,7 +2778,7 @@ sk:
   verification:
     extra_instructions_html: <strong>Tip:</strong> Odkaz na vašom webe môže byť neviditeľný. Najdôležitejšia časť je <code>rel="me"</code>, zabraňuje tomu, že sa za vás bude niekto vydávať na weboch s obsahom generovaným používateľmi. V záhlaví stránky môžete dokonca namiesto tagu <code>a</code> použiť tag <code>link</code>, ale kód HTML musí byť prístupný bez potreby spustenia JavaScriptu.
     here_is_how: Ako na to
-    hint_html: "<strong>Každý na Mastodone môže overiť svoju totožnosť.</strong> Okamžite, zadarmo a navždy s využitím otvorených webových štandardov. Potrebujete len svoju vlastnú webovú stránku. Keď odkaz na ňu uvediete vo svojom profile, skontrolujeme, či je prepojená s vaším profilom a úspešné overenie zvýrazníme vizuálnym indikátorom."
+    hint_html: "<strong>Každý na Pirtche môže overiť svoju totožnosť.</strong> Okamžite, zadarmo a navždy s využitím otvorených webových štandardov. Potrebujete len svoju vlastnú webovú stránku. Keď odkaz na ňu uvediete vo svojom profile, skontrolujeme, či je prepojená s vaším profilom a úspešné overenie zvýrazníme vizuálnym indikátorom."
     instructions_html: Skopírujte kód nižšie a vložte ho do kódu HTML svojho webu. Potom pridajte svoju webovú stránku do jedného z extra polí v karte Úprava profilu a uložte zmeny.
     verification: Overenie
     verified_links: Vaše overené odkazy
@@ -2801,5 +2801,5 @@ sk:
     not_supported: Tento prehliadač nepodporuje bezpečnostné kľúče
     registered_on: 'Registrácia: %{date}'
   wrapstodon:
-    description: Pozrite sa, ako %{name} tento rok používal Mastodon!
+    description: Pozrite sa, ako %{name} tento rok používal Pirtch!
     title: Wrapstodon %{year} pre %{name}

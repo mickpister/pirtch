@@ -65,7 +65,7 @@ class ApplyModerationSuggestionService < BaseService
 
   def apply_domain_retraction!(moderation_suggestion)
     ApplicationRecord.transaction do
-      if Rails.configuration.x.mastodon.limited_federation_mode
+      if Rails.configuration.x.pirtch.limited_federation_mode
         domain_allow = DomainAllow.find_by(domain: moderation_suggestion.target_key)
         UnallowDomainService.new.call(domain_allow)
         # TODO: is this the way we want to log it?

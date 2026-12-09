@@ -6,7 +6,7 @@ class Api::V1::CollectionsController < Api::BaseController
   DEFAULT_COLLECTIONS_LIMIT = 40
   MAX_COLLECTIONS_LIMIT = 100
 
-  rescue_from ActiveRecord::RecordInvalid, Mastodon::ValidationError do |e|
+  rescue_from ActiveRecord::RecordInvalid, Pirtch::ValidationError do |e|
     render json: { error: ValidationErrorFormatter.new(e).as_json }, status: 422
   end
 
@@ -28,7 +28,7 @@ class Api::V1::CollectionsController < Api::BaseController
     authorize @account, :index_collections?
 
     render json: @collections, each_serializer: REST::CollectionSerializer, adapter: :json
-  rescue Mastodon::NotPermittedError
+  rescue Pirtch::NotPermittedError
     render json: { collections: [] }
   end
 

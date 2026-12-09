@@ -11,8 +11,8 @@ class MediaProxyController < ApplicationController
   before_action :authenticate_user!, if: :limited_federation_mode?
   before_action :set_media_attachment
 
-  rescue_from ActiveRecord::RecordInvalid, Mastodon::NotPermittedError, Mastodon::UnexpectedResponseError, with: :not_found
-  rescue_from(*Mastodon::HTTP_CONNECTION_ERRORS, with: :internal_server_error)
+  rescue_from ActiveRecord::RecordInvalid, Pirtch::NotPermittedError, Pirtch::UnexpectedResponseError, with: :not_found
+  rescue_from(*Pirtch::HTTP_CONNECTION_ERRORS, with: :internal_server_error)
 
   def show
     if @media_attachment.needs_redownload? && !reject_media?

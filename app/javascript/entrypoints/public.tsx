@@ -13,17 +13,17 @@ import axios from 'axios';
 import { on } from 'delegated-events';
 import { throttle } from 'lodash';
 
-import { determineEmojiMode } from '@/mastodon/features/emoji/mode';
-import { updateHtmlWithEmoji } from '@/mastodon/features/emoji/render';
-import type { InitialState } from '@/mastodon/initial_state';
-import loadKeyboardExtensions from '@/mastodon/load_keyboard_extensions';
-import { loadLocale, getLocale } from '@/mastodon/locales';
-import { loadPolyfills } from '@/mastodon/polyfills';
-import ready from '@/mastodon/ready';
-import { assetHost } from '@/mastodon/utils/config';
-import { getNestedProperty } from '@/mastodon/utils/objects';
-import { isDarkMode } from '@/mastodon/utils/theme';
-import { formatTime } from '@/mastodon/utils/time';
+import { determineEmojiMode } from '@/pirtch/features/emoji/mode';
+import { updateHtmlWithEmoji } from '@/pirtch/features/emoji/render';
+import type { InitialState } from '@/pirtch/initial_state';
+import loadKeyboardExtensions from '@/pirtch/load_keyboard_extensions';
+import { loadLocale, getLocale } from '@/pirtch/locales';
+import { loadPolyfills } from '@/pirtch/polyfills';
+import ready from '@/pirtch/ready';
+import { assetHost } from '@/pirtch/utils/config';
+import { getNestedProperty } from '@/pirtch/utils/objects';
+import { isDarkMode } from '@/pirtch/utils/theme';
+import { formatTime } from '@/pirtch/utils/time';
 
 import 'cocoon-js-vanilla';
 
@@ -196,7 +196,7 @@ async function loaded() {
   const reactComponents = document.querySelectorAll('[data-component]');
 
   if (reactComponents.length > 0) {
-    import('../mastodon/containers/media_container')
+    import('../pirtch/containers/media_container')
       .then(({ default: MediaContainer }) => {
         reactComponents.forEach((component) => {
           Array.from(component.children).forEach((child) => {

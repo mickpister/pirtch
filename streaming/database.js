@@ -14,15 +14,15 @@ export function configFromEnv(env, environment) {
     development: {
       user: env.DB_USER || pg.defaults.user,
       password: env.DB_PASS || pg.defaults.password,
-      database: env.DB_NAME || 'mastodon_development',
+      database: env.DB_NAME || 'pirtch_development',
       host: env.DB_HOST || pg.defaults.host,
       port: parseIntFromEnvValue(env.DB_PORT, pg.defaults.port ?? 5432, 'DB_PORT')
     },
 
     production: {
-      user: env.DB_USER || 'mastodon',
+      user: env.DB_USER || 'pirtch',
       password: env.DB_PASS || '',
-      database: env.DB_NAME || 'mastodon_production',
+      database: env.DB_NAME || 'pirtch_production',
       host: env.DB_HOST || 'localhost',
       port: parseIntFromEnvValue(env.DB_PORT, 5432, 'DB_PORT')
     },

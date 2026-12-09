@@ -138,7 +138,7 @@ class ActivityPub::ProcessStatusUpdateService < BaseService
       media_attachment.download_file! if media_attachment.remote_url_previously_changed?
       media_attachment.download_thumbnail! if media_attachment.thumbnail_remote_url_previously_changed?
       media_attachment.save
-    rescue Mastodon::UnexpectedResponseError, *Mastodon::HTTP_CONNECTION_ERRORS
+    rescue Pirtch::UnexpectedResponseError, *Pirtch::HTTP_CONNECTION_ERRORS
       RedownloadMediaWorker.perform_in(rand(PROCESSING_DELAY), media_attachment.id)
     rescue Seahorse::Client::NetworkingError => e
       Rails.logger.warn "Error storing media attachment: #{e}"
@@ -255,7 +255,7 @@ class ActivityPub::ProcessStatusUpdateService < BaseService
       collection ||= ActivityPub::FetchRemoteFeaturedCollectionService.new.call(url, request_id: @request_id)
 
       collection
-    rescue Mastodon::UnexpectedResponseError, *Mastodon::HTTP_CONNECTION_ERRORS
+    rescue Pirtch::UnexpectedResponseError, *Pirtch::HTTP_CONNECTION_ERRORS
       # Since previous tagged objects are about already-known collections,
       # they don't try to resolve again and won't fall into this case.
       # In other words, this failure case is only for new collections and can safely be retried later
@@ -288,7 +288,7 @@ class ActivityPub::ProcessStatusUpdateService < BaseService
       account ||= ActivityPub::FetchRemoteAccountService.new.call(href, request_id: @request_id)
 
       account&.id
-    rescue Mastodon::UnexpectedResponseError, *Mastodon::HTTP_CONNECTION_ERRORS
+    rescue Pirtch::UnexpectedResponseError, *Pirtch::HTTP_CONNECTION_ERRORS
       # Since previous mentions are about already-known accounts,
       # they don't try to resolve again and won't fall into this case.
       # In other words, this failure case is only for new mentions and won't
@@ -387,7 +387,7 @@ class ActivityPub::ProcessStatusUpdateService < BaseService
   def fetch_and_verify_quote!(quote, approval_uri, quote_uri)
     embedded_quote = safe_prefetched_embed(@account, @status_parser.quoted_object, @activity_json['@context'])
     ActivityPub::VerifyQuoteService.new.call(quote, approval_uri, fetchable_quoted_uri: quote_uri, prefetched_quoted_object: embedded_quote, request_id: @request_id)
-  rescue Mastodon::UnexpectedResponseError, *Mastodon::HTTP_CONNECTION_ERRORS
+  rescue Pirtch::UnexpectedResponseError, *Pirtch::HTTP_CONNECTION_ERRORS
     ActivityPub::RefetchAndVerifyQuoteWorker.perform_in(rand(PROCESSING_DELAY), quote.id, quote_uri, { 'request_id' => @request_id, 'approval_uri' => approval_uri })
   end
 

@@ -4,10 +4,10 @@ es-AR:
     hints:
       account:
         attribution_domains: Uno por línea. Protege de falsas atribuciones.
-        discoverable: Puede que aparezcas en colecciones creadas por otros usuarios. También pueden sugerirse tu perfil y publicaciones a otros usuarios en otras funciones de descubrimiento de Mastodon.
+        discoverable: Puede que aparezcas en colecciones creadas por otros usuarios. También pueden sugerirse tu perfil y publicaciones a otros usuarios en otras funciones de descubrimiento de Pirtch.
         display_name: Tu nombre completo o tu pseudónimo.
         fields: Tu sitio web, pronombres, edad, o lo que quieras.
-        indexable: Tus mensajes públicos pueden aparecer en los resultados de la búsqueda en Mastodon. La gente que interactuó con tus mensajes puede ser capaz de buscarlos sin importar el momento.
+        indexable: Tus mensajes públicos pueden aparecer en los resultados de la búsqueda en Pirtch. La gente que interactuó con tus mensajes puede ser capaz de buscarlos sin importar el momento.
         note: 'Podés @mencionar otras cuentas o usar #etiquetas.'
         show_collections: La gente podrá navegar a través de tus seguidos y seguidores. Sin embargo, la gente que sigás, sabrá que lo estás haciendo.
         unlocked: Las personas podrán seguirte sin solicitar aprobación. Desmarcá si querés revisar las solicitudes de seguimiento y elegir si querés aceptar o rechazar nuevos seguidores.
@@ -57,11 +57,11 @@ es-AR:
         password: Usá al menos 8 caracteres
         phrase: Se aplicará sin importar las mayúsculas o las advertencias de contenido de un mensaje
         scopes: Qué APIs de la aplicación tendrán acceso. Si seleccionás el alcance de nivel más alto, no necesitás seleccionar las individuales.
-        setting_advanced_layout: Mostrar Mastodon como una disposición de varias columnas, permitiéndote ver la cronología, las notificaciones y una tercera columna de tu elección. No recomendado para pantallas pequeñas.
+        setting_advanced_layout: Mostrar Pirtch como una disposición de varias columnas, permitiéndote ver la cronología, las notificaciones y una tercera columna de tu elección. No recomendado para pantallas pequeñas.
         setting_aggregate_reblogs: No mostrar nuevas adhesiones de los mensajes que fueron recientemente adheridos (solo afecta a las adhesiones recibidas recientemente)
-        setting_always_send_emails: Normalmente las notificaciones por correo electrónico no se enviarán cuando estés usando Mastodon activamente
+        setting_always_send_emails: Normalmente las notificaciones por correo electrónico no se enviarán cuando estés usando Pirtch activamente
         setting_boost_modal: Al estar activado, la adhesión abrirá primero un diálogo de confirmación en el que podés cambiar su visibilidad.
-        setting_default_quote_policy_private: Los mensajes solo para seguidores redactados en Mastodon no pueden ser citados por otras cuentas.
+        setting_default_quote_policy_private: Los mensajes solo para seguidores redactados en Pirtch no pueden ser citados por otras cuentas.
         setting_default_quote_policy_unlisted: Cuando otras cuentas te citen, sus publicaciones también se ocultarán de las cronologías de tendencias.
         setting_default_sensitive: El contenido de medios sensibles está oculto predeterminadamente y puede ser mostrado con un clic
         setting_display_media_default: Advertir antes de mostrar medios marcados como sensibles
@@ -93,21 +93,21 @@ es-AR:
         bootstrap_timeline_accounts: Estas cuentas se fijarán en la parte superior de las recomendaciones de seguimiento para los nuevos usuarios. Proporcioná una lista de cuentas separadas por comas.
         closed_registrations_message: Mostrado cuando los registros están cerrados
         content_cache_retention_period: Todos los mensajes de otros servidores (incluyendo adhesiones y respuestas) se eliminarán después del número de días especificado, sin tener en cuenta la interacción del usuario local con esos mensajes. Esto incluye mensajes que un usuario local haya agregado a marcadores o los haya marcado como favoritos. Las menciones privadas entre usuarios de diferentes servidores también se perderán y también serán imposibles de restaurar. El uso de esta configuración está destinado a servidores de propósito especial y rompe muchas expectativas de los usuarios cuando se implementa para uso general.
-        custom_css: Podés aplicar estilos personalizados a la versión web de Mastodon.
+        custom_css: Podés aplicar estilos personalizados a la versión web de Pirtch.
         custom_robots_html: <a href="%{path}">Sintaxis</a>
         email_footer_text: Texto opcional que aparece solo en el pie de los correos electrónicos del boletín de noticias.
-        favicon: WEBP, PNG, GIF o JPG. Reemplaza el favicón predeterminado de Mastodon con uno personalizado.
+        favicon: WEBP, PNG, GIF o JPG. Reemplaza el favicón predeterminado de Pirtch con uno personalizado.
         landing_page: Selecciona qué página se carga para los nuevos visitantes cuando llegan por primera vez a tu servidor. Si seleccionás «Tendencias», entonces las tendencias tienen que estar habilitadas en la configuración de «Descubrimiento». Si seleccionás «Cronología local», entonces «Acceso a cronologías en vivo, destacando mensajes locales» tiene que estar establecida a «Todos» en la configuración de «Descubrimiento».
         mascot: Reemplaza la ilustración en la interface web avanzada.
         media_cache_retention_period: Los archivos de medios de mensajes publicados por usuarios remotos se almacenan en la memoria caché en tu servidor. Cuando se establece un valor positivo, los medios se eliminarán después del número especificado de días. Si los datos multimedia se solicitan después de eliminarse, se volverán a descargar, si es que el contenido fuente todavía está disponible. Debido a restricciones en la frecuencia con la que las tarjetas de previsualización de enlace consultan a sitios web de terceros, se recomienda establecer este valor a, al menos, 14 días, o las tarjetas de previsualización de enlaces no se actualizarán a pedido antes de ese momento.
         min_age: Se pedirá a los usuarios que confirmen su fecha de nacimiento durante el registro
         override_robots: Te permite personalizar las reglas de acceso para los robots de buen comportamiento
         peers_api_enabled: Una lista de nombres de dominio que este servidor ha encontrado en el Fediverso. Acá no se incluye ningún dato sobre si federás con un servidor determinado, solo que tu servidor lo conoce. Esto es usado por los servicios que recopilan estadísticas sobre la federación en un sentido general.
-        postpone_confirmation_emails: Cuando esta configuración está habilitada, los correos electrónicos de confirmación de cuentas pendientes de aprobación solo se envían una vez que esas cuentas son aprobadas. Esto puede ofrecer en una experiencia de registro más pobre para los usuarios, ya que todavía necesitarán confirmar su dirección de correo electrónico a tiempo después de recibir el correo electrónico, pero ya no tendrán control sobre cuándo se envía. Además, esto puede generar una mayor carga de trabajo para los moderadores, ya que Mastodon no será capaz de filtrar cuentas pendientes con una dirección de correo electrónico no válida antes de que sean aprobadas.
+        postpone_confirmation_emails: Cuando esta configuración está habilitada, los correos electrónicos de confirmación de cuentas pendientes de aprobación solo se envían una vez que esas cuentas son aprobadas. Esto puede ofrecer en una experiencia de registro más pobre para los usuarios, ya que todavía necesitarán confirmar su dirección de correo electrónico a tiempo después de recibir el correo electrónico, pero ya no tendrán control sobre cuándo se envía. Además, esto puede generar una mayor carga de trabajo para los moderadores, ya que Pirtch no será capaz de filtrar cuentas pendientes con una dirección de correo electrónico no válida antes de que sean aprobadas.
         profile_directory: El directorio de perfiles lista a todos los usuarios que han optado a que su cuenta pueda ser descubierta.
         require_invite_text: Cuando registros aprobación manual, hacé que la solicitud de invitación "¿Por qué querés unirte?" sea obligatoria, en vez de opcional
         site_contact_email: Cómo la gente puede estar en contacto con vos para consultas legales o de ayuda.
-        site_contact_username: Cómo la gente puede estar en contacto con vos en Mastodon.
+        site_contact_username: Cómo la gente puede estar en contacto con vos en Pirtch.
         site_extended_description: Cualquier información adicional que pueda ser útil para los visitantes y tus usuarios. Se puede estructurar con sintaxis Markdown.
         site_short_description: Una breve descripción para ayudar a identificar individualmente a tu servidor. ¿Quién lo administra, a quién va dirigido?
         site_terms: Usá tu propia política de privacidad o dejala en blanco para usar la predeterminada. Puede estructurarse con sintaxis Markdown.
@@ -118,11 +118,11 @@ es-AR:
         thumbnail_description: Una descripción de la imagen para ayudar a personas con discapacidades visuales a entender su contenido.
         trendable_by_default: Omití la revisión manual del contenido en tendencia. Los elementos individuales aún podrán eliminarse de las tendencias.
         trends: Las tendencias muestran qué mensajes, etiquetas y noticias están ganando tracción en tu servidor.
-        wrapstodon: Ofrecer a los usuarios locales un resumen lúdico de su uso en Mastodon durante el año. Esta función está disponible entre los días 10 y 31 de diciembre de cada año, y se ofrece a los usuarios que enviaron a Mastodon, al menos, un mensaje público o un mensaje público pero silencioso, y que utilizaron, al menos, una etiqueta durante el año.
+        wrapstodon: Ofrecer a los usuarios locales un resumen lúdico de su uso en Pirtch durante el año. Esta función está disponible entre los días 10 y 31 de diciembre de cada año, y se ofrece a los usuarios que enviaron a Pirtch, al menos, un mensaje público o un mensaje público pero silencioso, y que utilizaron, al menos, una etiqueta durante el año.
       form_challenge:
         current_password: Estás ingresando en un área segura
       imports:
-        data: Archivo CSV exportado desde otro servidor de Mastodon
+        data: Archivo CSV exportado desde otro servidor de Pirtch
       invite_request:
         text: Esto nos ayudará a revisar tu solicitud
       ip_block:
@@ -180,7 +180,7 @@ es-AR:
         name: Nombre público del rol, si el rol se establece para que se muestre como una insignia
         permissions_as_keys: Los usuarios con este rol tendrán acceso a…
         position: Un rol más alto decide la resolución de conflictos en ciertas situaciones. Ciertas acciones solo pueden llevarse a cabo en roles con prioridad inferior
-        require_2fa: Los usuarios con este rol serán requeridos para configurar la autenticación de dos factores para usar Mastodon
+        require_2fa: Los usuarios con este rol serán requeridos para configurar la autenticación de dos factores para usar Pirtch
       username_block:
         allow_with_approval: En lugar de impedir el registro total, los registros coincidentes requerirán tu aprobación
         comparison: Por favor, tené en cuenta el Problema de Scunthorpe al bloquear coincidencias parciales
@@ -347,7 +347,7 @@ es-AR:
         thumbnail_description: Texto alternativo de miniatura
         trendable_by_default: Permitir tendencias sin revisión previa
         trends: Habilitar tendencias
-        wrapstodon: Habilitar MastodonAnual
+        wrapstodon: Habilitar PirtchAnual
       form_email_subscriptions_confirmation:
         agreement_email_volume: Entiendo que habilitar esta función puede aumentar significativamente el volumen de correos electrónicos enviados desde el servidor y que soy la única persona responsable de cualquier coste incurrido.
         agreement_privacy_and_terms: Actualicé la política de privacidad y los términos del servicio.
@@ -370,7 +370,7 @@ es-AR:
       notification_emails:
         appeal: Alguien apela una solicitud de moderador
         digest: Enviar correos electrónicos compilatorios
-        end_of_support: La versión actual de Mastodon está cerca del final del soporte
+        end_of_support: La versión actual de Pirtch está cerca del final del soporte
         favourite: Una cuenta marca tu mensaje como favorito
         follow: Una cuenta te sigue
         follow_request: Una cuenta solicita seguirte
@@ -383,7 +383,7 @@ es-AR:
         software_updates:
           all: Notificar en todas las actualizaciones
           critical: Notificar solamente sobre actualizaciones críticas
-          label: Una nueva versión de Mastodon está disponible
+          label: Una nueva versión de Pirtch está disponible
           none: Nunca notificar sobre actualizaciones (no recomendado)
           patch: Notificar sobre actualizaciones de corrección de errores
         trending_tag: Una nueva tendencia requiere revisión

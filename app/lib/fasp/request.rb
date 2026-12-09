@@ -35,7 +35,7 @@ class Fasp::Request
     @provider.delivery_failure_tracker.track_success!
 
     response.parse if response.body.present?
-  rescue *::Mastodon::HTTP_CONNECTION_ERRORS
+  rescue *::Pirtch::HTTP_CONNECTION_ERRORS
     @provider.delivery_failure_tracker.track_failure!
     raise
   end
@@ -53,12 +53,12 @@ class Fasp::Request
   end
 
   def validate!(response)
-    raise Mastodon::UnexpectedResponseError, response if response.code >= 400
+    raise Pirtch::UnexpectedResponseError, response if response.code >= 400
 
     content_digest_header = response.headers['content-digest']
-    raise Mastodon::SignatureVerificationError, 'content-digest missing' if content_digest_header.blank?
-    raise Mastodon::SignatureVerificationError, 'content-digest does not match' if content_digest_header != content_digest(response.body)
-    raise Mastodon::SignatureVerificationError, 'signature-input is missing' if response.headers['signature-input'].blank?
+    raise Pirtch::SignatureVerificationError, 'content-digest missing' if content_digest_header.blank?
+    raise Pirtch::SignatureVerificationError, 'content-digest does not match' if content_digest_header != content_digest(response.body)
+    raise Pirtch::SignatureVerificationError, 'signature-input is missing' if response.headers['signature-input'].blank?
 
     key = Linzer.new_ed25519_public_key(@provider.provider_public_key_pem)
     Linzer.verify!(response, key:)

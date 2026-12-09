@@ -2,7 +2,7 @@
 
 module BulkMailSettingsConcern
   include ActiveSupport::Concern
-  include Mastodon::EmailConfigurationHelper
+  include Pirtch::EmailConfigurationHelper
 
   private
 

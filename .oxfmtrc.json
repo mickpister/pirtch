@@ -20,13 +20,13 @@
     "config/email.yml",
 
     // Vendored CSS
-    "app/javascript/styles/mastodon/reset.scss",
+    "app/javascript/styles/pirtch/reset.scss",
 
     // Automatically generated
-    "/app/javascript/mastodon/features/emoji/emoji_map.json",
-    "/app/javascript/mastodon/features/emoji/emoji_data.json",
+    "/app/javascript/pirtch/features/emoji/emoji_map.json",
+    "/app/javascript/pirtch/features/emoji/emoji_data.json",
     "AUTHORS.md",
-    "/app/javascript/mastodon/locales/*.json",
+    "/app/javascript/pirtch/locales/*.json",
     "/config/locales",
 
     // do not reformat JS files as this will change too many files and cause merge conflicts with open PRs and forks
@@ -44,7 +44,7 @@
       ["redux"],
       ["external", "type-external"],
       ["internal", "type-internal"],
-      ["mastodon-internals"],
+      ["pirtch-internals"],
       ["parent", "type-parent"],
       ["sibling", "type-sibling", "index", "type-index"],
       ["side_effect"]
@@ -83,8 +83,8 @@
         ]
       },
       {
-        "groupName": "mastodon-internals",
-        "elementNamePattern": ["mastodon/**", "@/**"]
+        "groupName": "pirtch-internals",
+        "elementNamePattern": ["pirtch/**", "@/**"]
       }
     ]
   }

@@ -16,7 +16,7 @@ class TaggedCollectionResolveWorker
     return if collection.nil?
 
     status.tagged_objects.upsert({ ap_type: 'FeaturedCollection', object_id: collection.id, object_type: 'Collection' }, unique_by: %w(status_id object_type object_id))
-  rescue Mastodon::UnexpectedResponseError => e
+  rescue Pirtch::UnexpectedResponseError => e
     response = e.response
 
     raise(e) unless response_error_unsalvageable?(response)

@@ -90,8 +90,8 @@ RSpec.describe Vite::Tagger do
 
     describe '#vite_preload_file_tag' do
       it 'returns a preload link tag' do
-        tag = subject.vite_preload_file_tag(helper, 'mastodon/locales/en-GB.json')
-        expect(tag.to_s).to eq('<link rel="modulepreload" href="/packs-dev/mastodon/locales/en-GB.json" as="script" crossorigin="anonymous">')
+        tag = subject.vite_preload_file_tag(helper, 'pirtch/locales/en-GB.json')
+        expect(tag.to_s).to eq('<link rel="modulepreload" href="/packs-dev/pirtch/locales/en-GB.json" as="script" crossorigin="anonymous">')
       end
     end
   end
@@ -170,7 +170,7 @@ RSpec.describe Vite::Tagger do
 
     describe '#vite_preload_file_tag' do
       it 'returns a preload link tag to bundled asset' do
-        tag = subject.vite_preload_file_tag(helper, 'mastodon/locales/en-GB.json')
+        tag = subject.vite_preload_file_tag(helper, 'pirtch/locales/en-GB.json')
         expect(tag.to_s).to eq('<link rel="modulepreload" href="/packs-dev/intl/en-GB.js" as="script" crossorigin="anonymous" integrity="abc-1">')
       end
     end

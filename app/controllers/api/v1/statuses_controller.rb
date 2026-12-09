@@ -99,27 +99,27 @@ class Api::V1::StatusesController < Api::BaseController
   def set_status
     @status = Status.find(params[:id])
     authorize @status, :show?
-  rescue ActiveRecord::RecordNotFound, Mastodon::NotPermittedError
+  rescue ActiveRecord::RecordNotFound, Pirtch::NotPermittedError
     not_found
   end
 
   def set_thread
     @thread = Status.find(status_params[:in_reply_to_id]) if status_params[:in_reply_to_id].present?
     authorize(@thread, :show?) if @thread.present?
-  rescue ActiveRecord::RecordNotFound, Mastodon::NotPermittedError
+  rescue ActiveRecord::RecordNotFound, Pirtch::NotPermittedError
     render json: { error: I18n.t('statuses.errors.in_reply_not_found') }, status: 404
   end
 
   def set_quoted_status
     @quoted_status = Status.find(status_params[:quoted_status_id])&.proper if status_params[:quoted_status_id].present?
     authorize(@quoted_status, :quote?) if @quoted_status.present?
-  rescue ActiveRecord::RecordNotFound, Mastodon::NotPermittedError
+  rescue ActiveRecord::RecordNotFound, Pirtch::NotPermittedError
     # TODO: distinguish between non-existing and non-quotable posts
     render json: { error: I18n.t('statuses.errors.quoted_status_not_found') }, status: 404
   end
 
   def check_statuses_limit
-    raise(Mastodon::ValidationError) if status_ids.size > DEFAULT_STATUSES_LIMIT
+    raise(Pirtch::ValidationError) if status_ids.size > DEFAULT_STATUSES_LIMIT
   end
 
   def status_ids
