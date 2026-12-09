@@ -1,11 +1,11 @@
 ---
 nl:
   about:
-    about_mastodon_html: 'Het sociale netwerk van de toekomst: geen reclame, geen meekijkende bedrijven, ethisch ontwerp, en gedecentraliseerd! Met Mastodon ben je baas over je eigen gegevens!'
+    about_pirtch_html: 'Het sociale netwerk van de toekomst: geen reclame, geen meekijkende bedrijven, ethisch ontwerp, en gedecentraliseerd! Met Pirtch ben je baas over je eigen gegevens!'
     contact_missing: Niet ingesteld
     contact_unavailable: n.v.t
-    default_thumbnail_description: Twee glimlachende getekende mastodonten (die op olifanten lijken) gooien een papieren vliegtuigje tussen elkaar in. Ze zijn omringd door een heldere blauwe lucht en zwevende planeten met bomen en meer mastodonten erop.
-    hosted_on: Mastodon op %{domain}
+    default_thumbnail_description: Twee glimlachende getekende pirtchten (die op olifanten lijken) gooien een papieren vliegtuigje tussen elkaar in. Ze zijn omringd door een heldere blauwe lucht en zwevende planeten met bomen en meer pirtchten erop.
+    hosted_on: Pirtch op %{domain}
     title: Over
   accounts:
     api_errors:
@@ -623,7 +623,7 @@ nl:
       index:
         disabled:
           cannot_be_enabled: Jouw serverbeheerder heeft deze functionaliteit op deze server niet ingeschakeld.
-          description: Deze functionaliteit staat bepaalde accounts toe om een widget op hun profiel te plaatsen, waardoor bezoekers zonder Mastodon-account hun berichten via e-mail kunnen ontvangen.
+          description: Deze functionaliteit staat bepaalde accounts toe om een widget op hun profiel te plaatsen, waardoor bezoekers zonder Pirtch-account hun berichten via e-mail kunnen ontvangen.
           get_started: Aan de slag
         lead: Sta bezoekers toe om berichten van bepaalde accounts op deze server via e-mail te ontvangen.
         title: E-mailnieuwsbrieven
@@ -1037,7 +1037,7 @@ nl:
         moderation: Moderatie
         special: Speciaal
       delete: Verwijderen
-      description_html: Met <strong>gebruikersrollen</strong> kun je de functies en onderdelen van Mastodon waar jouw gebruikers toegang tot hebben aanpassen.
+      description_html: Met <strong>gebruikersrollen</strong> kun je de functies en onderdelen van Pirtch waar jouw gebruikers toegang tot hebben aanpassen.
       edit: Rol '%{name}' bewerken
       everyone: Standaardrechten
       everyone_full_description_html: Dit is de <strong>basisrol</strong> die van toepassing is op <strong>alle gebruikers</strong>, zelfs voor diegenen zonder toegewezen rol. Alle andere rollen hebben de rechten van deze rol als minimum.
@@ -1146,7 +1146,7 @@ nl:
               cluster_health_red_html: Elasticsearch-cluster is ongezond (rode status), zoekfuncties zijn niet beschikbaar
               cluster_health_yellow_html: Elasticsearch-cluster is ongezond (gele status), misschien wil je de reden onderzoeken
               index_mismatch_html: Elasticsearch-index-mappings zijn verouderd. Voer <code>tootctl search deploy --only=%{mismatched_indexes_str}</code> uit
-              preset_html: Jouw Elasticsearch-cluster heeft meer dan één node, maar Mastodon is niet geconfigureerd om ze te gebruiken
+              preset_html: Jouw Elasticsearch-cluster heeft meer dan één node, maar Pirtch is niet geconfigureerd om ze te gebruiken
               preset_single_node_html: Jouw Elasticsearch-cluster heeft slechts één node, <code>ES_PRESET</code> moet worden ingesteld op <code>single_node_cluster</code>
               reset_chewy_html: Jouw Elasticsearch-systeemindex is verouderd vanwege een instellingswijziging. Voer <code>tootctl search deploy --reset-chewy</code> uit om het bij te werken
               running_check_html: Kon geen verbinding maken met Elasticsearch. Controleer dat Elasticsearch wordt uitgevoerd of schakel full-text-zoeken uit
@@ -1198,13 +1198,13 @@ nl:
           error:
             title: Er is een fout opgetreden bij het controleren op software-updates
           ok:
-            title: Jouw Mastodon-server is up to date
+            title: Jouw Pirtch-server is up to date
           pending:
             lead:
-              patch_html: Er is een bugfix-update beschikbaar voor Mastodon
-              regular_html: Er is een nieuwe versie van Mastodon beschikbaar
-              urgent_html: Er is een kritieke update voor Mastodon beschikbaar. Update zo snel mogelijk
-            title: Update je Mastodon-server
+              patch_html: Er is een bugfix-update beschikbaar voor Pirtch
+              regular_html: Er is een nieuwe versie van Pirtch beschikbaar
+              urgent_html: Er is een kritieke update voor Pirtch beschikbaar. Update zo snel mogelijk
+            title: Update je Pirtch-server
           running:
             title: De server controleert of er een software-update in behandeling is
           unprocessed:
@@ -1226,30 +1226,30 @@ nl:
         rules_hint: Er is een speciaal gebied voor regels waaraan uw gebruikers zich dienen te houden.
         title: Over
       allow_referrer_origin:
-        desc: Wanneer je gebruikers op links naar externe sites klikken, kan hun browser het adres van jouw Mastodon-server als de referrer verzenden. Zet dit uit als dit jouw gebruikers uniek zou identificeren, bijvoorbeeld als dit een persoonlijke Mastodon-server is.
-        title: Externe sites toestaan om jouw Mastodon-server te zien als de bron
+        desc: Wanneer je gebruikers op links naar externe sites klikken, kan hun browser het adres van jouw Pirtch-server als de referrer verzenden. Zet dit uit als dit jouw gebruikers uniek zou identificeren, bijvoorbeeld als dit een persoonlijke Pirtch-server is.
+        title: Externe sites toestaan om jouw Pirtch-server te zien als de bron
       appearance:
-        preamble: Mastodons webomgeving aanpassen.
+        preamble: Pirtchs webomgeving aanpassen.
         title: Weergave
       branding:
-        preamble: De branding van jouw server laat zien hoe het met andere servers in het netwerk verschilt. Deze informatie wordt op verschillende plekken getoond, zoals in de webomgeving van Mastodon, in mobiele apps, in linkvoorbeelden op andere websites en berichten-apps, enz. Daarom is het belangrijk om de informatie helder, kort en beknopt te houden.
+        preamble: De branding van jouw server laat zien hoe het met andere servers in het netwerk verschilt. Deze informatie wordt op verschillende plekken getoond, zoals in de webomgeving van Pirtch, in mobiele apps, in linkvoorbeelden op andere websites en berichten-apps, enz. Daarom is het belangrijk om de informatie helder, kort en beknopt te houden.
         title: Branding
       captcha_enabled:
         desc_html: Dit is afhankelijk van externe scripts van hCaptcha, wat veiligheids- en privacyrisico's met zich mee kan brengen. Bovendien kan <strong>dit het registratieproces aanzienlijk minder toegankelijk maken voor sommige (vooral gehandicapte) mensen</strong>. Om deze redenen kun je het beste alternatieve maatregelen overwegen, zoals registratie op basis van goedkeuring of op uitnodiging.
         title: Nieuwe gebruikers dienen een CAPTCHA op te lossen om hun account te bevestigen
       content_retention:
         danger_zone: Gevarenzone
-        preamble: Toezicht houden op hoe berichten en media van gebruikers op Mastodon worden bewaard.
+        preamble: Toezicht houden op hoe berichten en media van gebruikers op Pirtch worden bewaard.
         title: Bewaartermijn berichten
       crawlers:
-        preamble: Bepaal hoe (goed gedragende) bots, zoals die van zoekmachines met jouw Mastodon-server kunnen communiceren. Slecht gedragende bots kunnen deze instellingen negeren en moeten op netwerkniveau worden geblokkeerd.
+        preamble: Bepaal hoe (goed gedragende) bots, zoals die van zoekmachines met jouw Pirtch-server kunnen communiceren. Slecht gedragende bots kunnen deze instellingen negeren en moeten op netwerkniveau worden geblokkeerd.
         title: Webcrawler-instellingen
       default_noindex:
         desc_html: Heeft invloed op alle gebruikers die deze instelling niet zelf hebben veranderd
         title: Gebruikers standaard niet door zoekmachines laten indexeren
       discovery:
         follow_recommendations: Aanbevolen accounts
-        preamble: Interessante inhoud uitlichten is van essentieel belang voor onboarding van nieuwe gebruikers, die mogelijk niemand op Mastodon kennen. Bepaal hoe verschillende functies voor het ontdekken van inhoud en gebruikers op jouw server werken.
+        preamble: Interessante inhoud uitlichten is van essentieel belang voor onboarding van nieuwe gebruikers, die mogelijk niemand op Pirtch kennen. Bepaal hoe verschillende functies voor het ontdekken van inhoud en gebruikers op jouw server werken.
         profile_directory: Gebruikersgids
         public_timelines: Openbare tijdlijnen
         title: Ontdekken
@@ -1265,7 +1265,7 @@ nl:
           description: Toestaan dat jouw server wordt vermeld in servergidsen zoals die op https://joinmastodon.org/servers.
           title: Stel jouw server beschikbaar voor de servergids
         opt_in_server_recommendation:
-          description: Laat je server aanbevelen bij het inschrijven in apps zoals de officiële Mastodon-apps.
+          description: Laat je server aanbevelen bij het inschrijven in apps zoals de officiële Pirtch-apps.
           title: Stel jouw server beschikbaar voor serveraanbevelingen
         preamble: Bepaal hoeveel informatie over jouw server met andere diensten wordt gedeeld en hoe goed jouw server te ontdekken moet zijn.
         privacy: Privacy
@@ -1317,9 +1317,9 @@ nl:
     skip_to_content: Ga naar de inhoud
     software_updates:
       critical_update: Kritiek — update snel
-      description: Het wordt aanbevolen om je Mastodon-installatie up-to-date te houden om gebruik te kunnen maken van de nieuwste oplossingen en functies. Bovendien is het soms cruciaal om Mastodon tijdig bij te werken om veiligheidsproblemen te voorkomen. Om deze redenen controleert Mastodon elke 30 minuten updates en brengt je hiervan op de hoogte volgens jouw voorkeuren voor e-mailmeldingen.
+      description: Het wordt aanbevolen om je Pirtch-installatie up-to-date te houden om gebruik te kunnen maken van de nieuwste oplossingen en functies. Bovendien is het soms cruciaal om Pirtch tijdig bij te werken om veiligheidsproblemen te voorkomen. Om deze redenen controleert Pirtch elke 30 minuten updates en brengt je hiervan op de hoogte volgens jouw voorkeuren voor e-mailmeldingen.
       documentation_link: Meer leren
-      nearing_eol: De ondersteuning voor de branch die je momenteel gebruikt stopt op %{date}. Overweeg om Mastodon te updaten.
+      nearing_eol: De ondersteuning voor de branch die je momenteel gebruikt stopt op %{date}. Overweeg om Pirtch te updaten.
       release_notes: Release-opmerkingen
       supported_until: Ondersteuning eindigt op %{date}
       title: Beschikbare updates
@@ -1328,7 +1328,7 @@ nl:
         major: Grote release
         minor: Kleine release
         patch: Patchrelease - bugfixes en eenvoudig toe te passen wijzigingen
-      unsupported_branch: De branch die je momenteel gebruikt wordt niet meer ondersteund. Werk Mastodon alsjeblieft zo snel mogelijk bij.
+      unsupported_branch: De branch die je momenteel gebruikt wordt niet meer ondersteund. Werk Pirtch alsjeblieft zo snel mogelijk bij.
       unsupported_since: Niet meer ondersteund sinds %{date}
       version: Versie
     statuses:
@@ -1544,7 +1544,7 @@ nl:
     webhooks:
       add_new: Eindpunt toevoegen
       delete: Verwijderen
-      description_html: Met een <strong>webhook</strong> kan Mastodon <strong>meldingen in real-time</strong> over gekozen gebeurtenissen naar jouw eigen toepassing sturen, zodat je applicatie <strong>automatisch reacties kan genereren</strong>.
+      description_html: Met een <strong>webhook</strong> kan Pirtch <strong>meldingen in real-time</strong> over gekozen gebeurtenissen naar jouw eigen toepassing sturen, zodat je applicatie <strong>automatisch reacties kan genereren</strong>.
       disable: Uitschakelen
       disabled: Uitgeschakeld
       edit: Eindpunt bewerken
@@ -1566,14 +1566,14 @@ nl:
       body: In verband met een gebrek aan recentelijke moderatoractiviteit, is de registratiemodus op %{instance} automatisch gewijzigd naar handmatige beoordeling door moderatoren. Dit om te voorkomen dat %{instance} als platform voor eventueel misbruik kan worden gebruikt. Je kunt op elk gewenst moment weer terugschakelen naar open registraties.
       subject: De registratie-modus op %{instance} is automatisch veranderd naar handmatige beoordeling door moderatoren
     end_of_support_out_of_support_warning:
-      body: De Mastodon-versie die jouw server momenteel gebruikt wordt niet meer ondersteund. We raden je aan om Mastodon zo snel mogelijk bij te werken!
-      subject: Mastodon %{branch} op %{instance} wordt nu niet ondersteund!
+      body: De Pirtch-versie die jouw server momenteel gebruikt wordt niet meer ondersteund. We raden je aan om Pirtch zo snel mogelijk bij te werken!
+      subject: Pirtch %{branch} op %{instance} wordt nu niet ondersteund!
     end_of_support_three_months_warning:
-      body: De Mastodon-versie die jouw server momenteel gebruikt, wordt over 3 maanden niet meer ondersteund. We raden je aan om Mastodon zo snel mogelijk naar een nieuwere branch bij te werken.
-      subject: De ondersteuning voor Mastodon %{branch} op %{instance} eindigt over 3 maanden.
+      body: De Pirtch-versie die jouw server momenteel gebruikt, wordt over 3 maanden niet meer ondersteund. We raden je aan om Pirtch zo snel mogelijk naar een nieuwere branch bij te werken.
+      subject: De ondersteuning voor Pirtch %{branch} op %{instance} eindigt over 3 maanden.
     end_of_support_two_weeks_warning:
-      body: De Mastodon-versie die jouw server momenteel gebruikt, wordt over 2 weken niet meer ondersteund. We raden je aan om Mastodon zo snel mogelijk naar een nieuwere branch bij te werken.
-      subject: De ondersteuning voor Mastodon %{branch} op %{instance} eindigt over 2 weken.
+      body: De Pirtch-versie die jouw server momenteel gebruikt, wordt over 2 weken niet meer ondersteund. We raden je aan om Pirtch zo snel mogelijk naar een nieuwere branch bij te werken.
+      subject: De ondersteuning voor Pirtch %{branch} op %{instance} eindigt over 2 weken.
     new_appeal:
       actions:
         delete_statuses: het verwijderen van diens berichten
@@ -1587,8 +1587,8 @@ nl:
       next_steps: Je kunt het bezwaar goedkeuren om daarmee de moderatiemaatregel ongedaan te maken, of je kunt het verwerpen.
       subject: "%{username} maakt bezwaar tegen een moderatiemaatregel op %{instance}"
     new_critical_software_updates:
-      body: Nieuwe kritische versies van Mastodon zijn vrijgegeven. Je zou zo snel mogelijk moeten bijwerken!
-      subject: Kritieke Mastodon-updates zijn beschikbaar voor %{instance}!
+      body: Nieuwe kritische versies van Pirtch zijn vrijgegeven. Je zou zo snel mogelijk moeten bijwerken!
+      subject: Kritieke Pirtch-updates zijn beschikbaar voor %{instance}!
     new_moderation_suggestions:
       body: De moderatielijsten waarop jouw server is geabonneerd, hebben nieuwe aanbevelingen gepubliceerd.
       subject: Nieuwe moderatie-aanbevelingen op %{instance} beschikbaar!
@@ -1603,8 +1603,8 @@ nl:
       body_remote: Iemand van %{domain} heeft %{target} gerapporteerd
       subject: Nieuwe rapportage op %{instance} (#%{id})
     new_software_updates:
-      body: Nieuwe versies van Mastodon zijn vrijgegeven. Je wilt misschien bijwerken!
-      subject: Nieuwe versies van Mastodon zijn beschikbaar voor %{instance}!
+      body: Nieuwe versies van Pirtch zijn vrijgegeven. Je wilt misschien bijwerken!
+      subject: Nieuwe versies van Pirtch zijn beschikbaar voor %{instance}!
     new_trends:
       body: 'De volgende items moeten worden beoordeeld voordat ze openbaar kunnen worden getoond:'
       new_trending_links:
@@ -1627,7 +1627,7 @@ nl:
     boosting_preferences: Boosten
     boosting_preferences_info_html: "<strong>Tip:</strong> Ongeacht je instellingen, kun je met <kbd>Shift</kbd> + <kbd>Klik</kbd> op het %{icon} boostpictogram onmiddelijk boosten."
     localization:
-      body: Mastodon wordt door vrijwilligers vertaald.
+      body: Pirtch wordt door vrijwilligers vertaald.
       guide_link: https://crowdin.com/project/mastodon/nl
       guide_link_text: Iedereen kan bijdragen.
     sensitive_content: Gevoelige inhoud
@@ -1665,9 +1665,9 @@ nl:
     delete_account: Account verwijderen
     delete_account_html: Wanneer je jouw account graag wilt verwijderen, kun je dat <a href="%{path}">hier doen</a>. We vragen jou daar om een bevestiging.
     description:
-      prefix_invited_by_user: "@%{name} nodigt je hierbij uit om een account aan te maken op deze Mastodonserver!"
-      prefix_sign_up: Registreer je vandaag nog op Mastodon!
-      suffix: Met een account ben je in staat om mensen te volgen, berichten te plaatsen en uit te wisselen met mensen die zich op andere Mastodonservers bevinden en meer!
+      prefix_invited_by_user: "@%{name} nodigt je hierbij uit om een account aan te maken op deze Pirtchserver!"
+      prefix_sign_up: Registreer je vandaag nog op Pirtch!
+      suffix: Met een account ben je in staat om mensen te volgen, berichten te plaatsen en uit te wisselen met mensen die zich op andere Pirtchservers bevinden en meer!
     didnt_get_confirmation: Geen bevestigingslink ontvangen?
     dont_have_your_security_key: Heb je jouw beveiligingssleutel niet bij de hand?
     forgot_password: Wachtwoord vergeten?
@@ -1707,8 +1707,8 @@ nl:
     setup:
       correct_email: Adres corrigeren
       email_below_hint_html: Controleer je map met spam, of vraag een nieuwe bevestigingslink aan. Je kan je e-mailadres corrigeren als het verkeerd is.
-      email_settings_hint_html: Klik op de link die we naar %{email} hebben gestuurd om Mastodon te gebruiken. We wachten wel even.
-      email_settings_hint_wait_html: Jouw accountaanvraag wordt beoordeeld. Binnenkort kun je een e-mail verwachten op %{email}. Wanneer dit bericht arriveert, klik je op de link om Mastodon te gebruiken. We wachten hier op je.
+      email_settings_hint_html: Klik op de link die we naar %{email} hebben gestuurd om Pirtch te gebruiken. We wachten wel even.
+      email_settings_hint_wait_html: Jouw accountaanvraag wordt beoordeeld. Binnenkort kun je een e-mail verwachten op %{email}. Wanneer dit bericht arriveert, klik je op de link om Pirtch te gebruiken. We wachten hier op je.
       link_not_received: Geen link ontvangen?
       new_confirmation_instructions_sent: Je ontvangt binnen enkele minuten een nieuwe e-mail met de bevestigingslink!
       title: Kijk in je e-mail
@@ -1720,7 +1720,7 @@ nl:
       title: Inloggen op %{domain}
     sign_up:
       manual_review: Inschrijvingen op %{domain} worden handmatig door onze moderatoren beoordeeld. Schrijf wat over jezelf en waarom je een account op %{domain} wilt. Hiermee help je ons om de aanvraag van jouw account goed te kunnen verwerken.
-      preamble: Met een account op deze Mastodon-server kun je iedereen in de fediverse volgen, ongeacht waar deze persoon een account heeft.
+      preamble: Met een account op deze Pirtch-server kun je iedereen in de fediverse volgen, ongeacht waar deze persoon een account heeft.
       title: Laten we je account op %{domain} instellen.
     status:
       account_status: Accountstatus
@@ -1736,7 +1736,7 @@ nl:
     user_privacy_agreement_html: Ik heb het <a href="%{privacy_policy_path}" target="_blank">privacybeleid</a> gelezen en ga ermee akkoord
   author_attribution:
     example_title: Voorbeeldtekst
-    hint_html: Schrijf je nieuws- of blogartikelen buiten Mastodon? Bepaal hoe je geattribueerd wordt als deze gedeeld worden op Mastodon.
+    hint_html: Schrijf je nieuws- of blogartikelen buiten Pirtch? Bepaal hoe je geattribueerd wordt als deze gedeeld worden op Pirtch.
     instructions: 'Zorg ervoor dat deze code in de HTML van je artikel zit:'
     more_from_html: Meer van %{name}
     s_blog: De weblog van %{name}
@@ -1844,9 +1844,9 @@ nl:
       subject: Je e-mailadres bevestigen
       title: E-mailupdates van %{name} ontvangen?
     notification:
-      create_account: Een Mastodon-account registreren
+      create_account: Een Pirtch-account registreren
       footer:
-        privacy_html: E-mails worden verzonden van %{domain}, een door Mastodon mogelijk gemaakte server. Raadpleeg het <a href="%{privacy_policy_path}">Privacybeleid</a> om te begrijpen hoe deze server jouw persoonsgegevens verwerkt.
+        privacy_html: E-mails worden verzonden van %{domain}, een door Pirtch mogelijk gemaakte server. Raadpleeg het <a href="%{privacy_policy_path}">Privacybeleid</a> om te begrijpen hoe deze server jouw persoonsgegevens verwerkt.
         reason_for_email_html: Je ontvangt deze e-mail omdat je hebt gekozen voor e-mailupdates van %{name}. Wil je deze e-mails niet ontvangen? <a href="%{unsubscribe_path}">Afmelden</a>
       interact_with_this_post:
         one: Reageer op dit bericht en ontdek vergelijkbare inhoud.
@@ -1889,7 +1889,7 @@ nl:
       title: Er is iets mis
     '503': De pagina kon door een tijdelijke serverstoring niet worden geladen.
     go_home: Ga naar Start
-    noscript_html: Schakel JavaScript in om de webapp van Mastodon te kunnen gebruiken. Als alternatief kan je een <a href="%{apps_path}">Mastodon-app</a> zoeken voor jouw platform.
+    noscript_html: Schakel JavaScript in om de webapp van Pirtch te kunnen gebruiken. Als alternatief kan je een <a href="%{apps_path}">Pirtch-app</a> zoeken voor jouw platform.
   existing_username_validator:
     not_found: Kon geen lokale gebruiker met die gebruikersnaam vinden
     not_found_multiple: Kon %{usernames} niet vinden
@@ -2091,7 +2091,7 @@ nl:
       one: 1 keer
       other: "%{count} keer"
     max_uses_prompt: Onbeperkt
-    prompt: Genereer en deel speciale links om mensen toegang tot deze Mastodonserver te geven
+    prompt: Genereer en deel speciale links om mensen toegang tot deze Pirtchserver te geven
     table:
       expires_at: Verloopt op
       uses: Aantal keer te gebruiken
@@ -2177,10 +2177,10 @@ nl:
     collection_update:
       title_html: "%{name} werkte een verzameling bij waar jij in zit"
     generic:
-      sign_in: In de Mastodon web-app inloggen
-      summary_html: Je gebruikt een app die de meest recente versie van Mastodon niet ondersteunt. Ga naar %{link} voor de volledige functionaliteit.
+      sign_in: In de Pirtch web-app inloggen
+      summary_html: Je gebruikt een app die de meest recente versie van Pirtch niet ondersteunt. Ga naar %{link} voor de volledige functionaliteit.
     moderation_warning:
-      summary_html: Je gebruikt een app die de meest recente versie van Mastodon niet ondersteunt. %{link}.
+      summary_html: Je gebruikt een app die de meest recente versie van Pirtch niet ondersteunt. %{link}.
       title: Je hebt een moderatie-waarschuwing ontvangen.
     severed_relationships:
       summary_html: Een beheerder van %{from} heeft %{target} geschorst, wat betekent dat je geen updates meer van deze gebruiker kunt ontvangen of met deze gebruiker kunt communiceren. Ga naar %{link} voor een overzicht van verloren verbindingen.
@@ -2281,15 +2281,15 @@ nl:
     public_timelines: Openbare tijdlijnen
   privacy:
     email_subscriptions: Berichten per e-mail verzenden
-    email_subscriptions_hint_html: Voeg een e-mailaanmeldformulier toe aan je profiel dat verschijnt voor uitgelogde gebruikers. Wanneer bezoekers hun e-mailadres opgeven en zich abonneren, zal Mastodon e-mailupdates voor jouw openbare berichten verzenden.
-    hint_html: "<strong>Hoe wil je dat jouw profiel en berichten kunnen worden gevonden?</strong> Een verscheidenheid aan functies in Mastodon kunnen je helpen om een groter publiek te bereiken als ze zijn ingeschakeld. Neem rustig de tijd om deze instellingen te bekijken, om er zo zeker van te zijn dat ze aan jouw wensen voldoen."
+    email_subscriptions_hint_html: Voeg een e-mailaanmeldformulier toe aan je profiel dat verschijnt voor uitgelogde gebruikers. Wanneer bezoekers hun e-mailadres opgeven en zich abonneren, zal Pirtch e-mailupdates voor jouw openbare berichten verzenden.
+    hint_html: "<strong>Hoe wil je dat jouw profiel en berichten kunnen worden gevonden?</strong> Een verscheidenheid aan functies in Pirtch kunnen je helpen om een groter publiek te bereiken als ze zijn ingeschakeld. Neem rustig de tijd om deze instellingen te bekijken, om er zo zeker van te zijn dat ze aan jouw wensen voldoen."
     privacy: Privacy
     privacy_hint_html: Hoeveel informatie wil je aan andere gebruikers kwijt? Mensen ontdekken interessante accounts en coole apps door te bekijken welke accounts jij volgt en door te bekijken welke app jij gebruikt voor het plaatsen van berichten. Het kan achter zo zijn dat je dit liever verborgen houdt.
     reach: Bereik
     reach_hint_html: Wil je door nieuwe mensen worden ontdekt en gevolgd? Wil je dat jouw berichten op de pagina Verkennen worden getoond? Wil je aan andere mensen worden aanbevolen en in de gebruikersgids staan? Wil je nieuwe volgers automatisch accepteren of wil je die handmatig kunnen goedkeuren?
     relays_hint_html: Je kunt daarnaast ook kiezen voor vooraf ingestelde relays die jouw openbare berichten onder een nog groter publiek in de fediverse verdelen.
     search: Zoeken
-    search_hint_html: Hoe wil je worden gevonden? Wil je dat mensen jou kunnen vinden via jouw openbare berichten? Wil je dat mensen buiten Mastodon jouw profiel kunnen vinden wanneer ze op het web zoeken? Vergeet echter niet dat jouw openbare berichten en profiel nooit volledig beschermd kunnen worden tegen zoekmachines.
+    search_hint_html: Hoe wil je worden gevonden? Wil je dat mensen jou kunnen vinden via jouw openbare berichten? Wil je dat mensen buiten Pirtch jouw profiel kunnen vinden wanneer ze op het web zoeken? Vergeet echter niet dat jouw openbare berichten en profiel nooit volledig beschermd kunnen worden tegen zoekmachines.
     title: Privacy en bereik
     view_relays: Jouw relays beheren
   privacy_policy:
@@ -2374,7 +2374,7 @@ nl:
     current_session: Huidige sessie
     date: Datum
     description: "%{browser} op %{platform}"
-    explanation: Dit zijn de webbrowsers die momenteel met jouw Mastodonaccount zijn ingelogd.
+    explanation: Dit zijn de webbrowsers die momenteel met jouw Pirtchaccount zijn ingelogd.
     ip: IP
     platforms:
       adobe_air: Adobe Air
@@ -2400,7 +2400,7 @@ nl:
     aliases: Accountaliassen
     appearance: Uiterlijk
     authorized_apps: Geautoriseerde apps
-    back: Terug naar Mastodon
+    back: Terug naar Pirtch
     development: Ontwikkelaars
     edit_profile: Profiel bewerken
     export: Exporteren
@@ -2474,9 +2474,9 @@ nl:
       direct: Privébericht
       private: Alleen volgers
       public: Openbaar
-      public_long: Iedereen op en buiten Mastodon
+      public_long: Iedereen op en buiten Pirtch
       unlisted: Minder openbaar
-      unlisted_long: Niet zichtbaar in de zoekresultaten van Mastodon, onder trends, hashtags en op openbare tijdlijnen
+      unlisted_long: Niet zichtbaar in de zoekresultaten van Pirtch, onder trends, hashtags en op openbare tijdlijnen
   statuses_cleanup:
     enabled: Automatisch oude berichten verwijderen
     enabled_hint: Verwijder jouw berichten automatisch zodra ze een bepaalde leeftijdsgrens bereiken, tenzij ze overeenkomen met een van de onderstaande uitzonderingen
@@ -2527,7 +2527,7 @@ nl:
     review_link: De gebruiksvoorwaarden bekijken
     title: De gebruiksvoorwaarden van %{domain} worden gewijzigd
   themes:
-    default: Mastodon
+    default: Pirtch
   time:
     formats:
       default: "%d %B %Y om %H:%M"
@@ -2553,7 +2553,7 @@ nl:
     recovery_codes_regenerated: Opnieuw genereren herstelcodes geslaagd
     recovery_instructions_html: Wanneer je ooit de toegang verliest tot jouw telefoon, kan je met behulp van een van de herstelcodes hieronder opnieuw toegang krijgen tot jouw account. <strong>Zorg ervoor dat je de herstelcodes op een veilige plek bewaart</strong>. Je kunt ze bijvoorbeeld printen en ze samen met andere belangrijke documenten bewaren.
     resume_app_authorization: Applicatie-machtiging hervatten
-    role_requirement: "%{domain} vereist dat je Tweestapsverificatie instelt voordat je Mastodon kunt gebruiken."
+    role_requirement: "%{domain} vereist dat je Tweestapsverificatie instelt voordat je Pirtch kunt gebruiken."
     webauthn: Beveiligingssleutels
   unsubscriptions:
     create:
@@ -2562,7 +2562,7 @@ nl:
         confirmation_html: Je zult geen e-mails meer van %{name} ontvangen.
       title: Je bent afgemeld
       user:
-        confirmation_html: Je zult geen %{type} meer van Mastodon op %{domain} ontvangen.
+        confirmation_html: Je zult geen %{type} meer van Pirtch op %{domain} ontvangen.
     notification_emails:
       favourite: e-mailmeldingen favorieten
       follow: e-mailmeldingen volgers
@@ -2575,7 +2575,7 @@ nl:
         confirmation_html: Je zult geen e-mails meer ontvangen wanneer dit account nieuwe berichten publiceert.
         title: Van %{name} afmelden?
       user:
-        confirmation_html: Je zult geen %{type} meer van Mastodon op %{domain} ontvangen.
+        confirmation_html: Je zult geen %{type} meer van Pirtch op %{domain} ontvangen.
         title: Van %{type} afmelden?
   user_mailer:
     announcement_published:
@@ -2594,7 +2594,7 @@ nl:
       subtitle: Jouw bezwaar is afgewezen.
       title: Bezwaar afgewezen
     backup_ready:
-      explanation: Je hebt een volledige back-up van je Mastodon-account aangevraagd.
+      explanation: Je hebt een volledige back-up van je Pirtch-account aangevraagd.
       extra: Het staat nu klaar om te worden gedownload!
       subject: Jouw archief staat klaar om te worden gedownload
       title: Archief ophalen
@@ -2663,7 +2663,7 @@ nl:
       apps_android_action: Via Google Play downloaden
       apps_ios_action: Via de App Store downloaden
       apps_step: Onze officiële apps downloaden.
-      apps_title: Mastodon-apps
+      apps_title: Pirtch-apps
       checklist_subtitle: 'Laten we aan dit nieuwe sociale avontuur beginnen:'
       checklist_title: Welkomstchecklist
       edit_profile_action: Personaliseren
@@ -2671,16 +2671,16 @@ nl:
       edit_profile_title: Je profiel aanpassen
       explanation: Hier zijn enkele tips om je op weg te helpen
       feature_action: Meer informatie
-      feature_audience: Mastodon biedt je een unieke mogelijkheid om je publiek te beheren zonder tussenpersonen. Mastodon, geïmplementeerd in jouw eigen infrastructuur, stelt je in staat om elke andere Mastodon-server online te volgen en door hen gevolgd te worden, en staat onder controle van niemand, behalve die van jou.
+      feature_audience: Pirtch biedt je een unieke mogelijkheid om je publiek te beheren zonder tussenpersonen. Pirtch, geïmplementeerd in jouw eigen infrastructuur, stelt je in staat om elke andere Pirtch-server online te volgen en door hen gevolgd te worden, en staat onder controle van niemand, behalve die van jou.
       feature_audience_title: Bouw jouw publiek in vertrouwen op
-      feature_control: Je weet zelf het beste wat je op jouw hoofdtijdlijn wilt zien. Geen algoritmes of advertenties om je tijd te verspillen. Volg iedereen op elke Mastodon-server vanaf één account en ontvang hun berichten in chronologische volgorde, en maak jouw hoekje op het internet een beetje meer zoals jezelf.
+      feature_control: Je weet zelf het beste wat je op jouw hoofdtijdlijn wilt zien. Geen algoritmes of advertenties om je tijd te verspillen. Volg iedereen op elke Pirtch-server vanaf één account en ontvang hun berichten in chronologische volgorde, en maak jouw hoekje op het internet een beetje meer zoals jezelf.
       feature_control_title: Houd controle over je eigen tijdlijn
-      feature_creativity: Mastodon ondersteunt audio-, video- en fotoberichten, toegankelijkheidsbeschrijvingen, peilingen, inhoudswaarschuwingen, geanimeerde profielfoto's, aangepaste lokale emoji's, controle over het bijwerken van miniaturen en meer, om je te helpen jezelf online uit te drukken. Of je nu jouw kunst, jouw muziek of jouw podcast publiceert, Mastodon staat voor je klaar.
+      feature_creativity: Pirtch ondersteunt audio-, video- en fotoberichten, toegankelijkheidsbeschrijvingen, peilingen, inhoudswaarschuwingen, geanimeerde profielfoto's, aangepaste lokale emoji's, controle over het bijwerken van miniaturen en meer, om je te helpen jezelf online uit te drukken. Of je nu jouw kunst, jouw muziek of jouw podcast publiceert, Pirtch staat voor je klaar.
       feature_creativity_title: Ongeëvenaarde creativiteit
-      feature_moderation: Mastodon legt de besluitvorming weer in jouw handen. Elke server creëert diens eigen regels en voorschriften, die lokaal worden gehandhaafd en niet van bovenaf zoals sociale media van bedrijven, waardoor het het meest flexibel is in het reageren op de behoeften van verschillende groepen mensen. Word lid van een server met de regels waarmee je akkoord gaat, of host jouw eigen.
+      feature_moderation: Pirtch legt de besluitvorming weer in jouw handen. Elke server creëert diens eigen regels en voorschriften, die lokaal worden gehandhaafd en niet van bovenaf zoals sociale media van bedrijven, waardoor het het meest flexibel is in het reageren op de behoeften van verschillende groepen mensen. Word lid van een server met de regels waarmee je akkoord gaat, of host jouw eigen.
       feature_moderation_title: Moderatie zoals het hoort
       follow_action: Volgen
-      follow_step: Op Mastodon draait het helemaal om het volgen van interessante mensen.
+      follow_step: Op Pirtch draait het helemaal om het volgen van interessante mensen.
       follow_title: Jouw hoofdtijdlijn personaliseren
       follows_subtitle: Volg bekende accounts
       follows_title: Wie te volgen
@@ -2694,10 +2694,10 @@ nl:
       post_action: Opstellen
       post_step: Zeg hallo tegen de wereld met tekst, foto's, video's of peilingen.
       post_title: Je eerste bericht schrijven
-      share_step: Laat je vrienden weten waar je op Mastodon bent te vinden.
-      share_title: Je Mastodonprofiel delen
+      share_step: Laat je vrienden weten waar je op Pirtch bent te vinden.
+      share_title: Je Pirtchprofiel delen
       sign_in_action: Inloggen
-      subject: Welkom op Mastodon
+      subject: Welkom op Pirtch
       title: Welkom aan boord %{name}!
   users:
     follow_limit_reached: Je kunt niet meer dan %{limit} accounts volgen
@@ -2714,7 +2714,7 @@ nl:
   verification:
     extra_instructions_html: <strong>Tip:</strong> De link op je website kan onzichtbaar zijn. Het belangrijke onderdeel is <code>rel="me"</code> dat impersonatie op websites met user-generated content voorkomt. Je kunt zelfs een <code>link</code>-tag gebruiken in de header van de pagina in plaats van <code>a</code>, maar de HTML moet ook zonder JavaScript toegankelijk zijn.
     here_is_how: Zo werkt het
-    hint_html: "<strong>Verificatie van je identiteit op Mastodon is voor iedereen.</strong> Het is gebaseerd op open webstandaarden, en is en blijft altijd gratis. Alles wat nodig is is een persoonlijke website waar mensen je aan kunnen herkennen. Wanneer je vanuit jouw profiel naar deze website linkt, controleren wij of de website naar jouw profiel teruglinkt en geven wij dit duidelijk hierop aan."
+    hint_html: "<strong>Verificatie van je identiteit op Pirtch is voor iedereen.</strong> Het is gebaseerd op open webstandaarden, en is en blijft altijd gratis. Alles wat nodig is is een persoonlijke website waar mensen je aan kunnen herkennen. Wanneer je vanuit jouw profiel naar deze website linkt, controleren wij of de website naar jouw profiel teruglinkt en geven wij dit duidelijk hierop aan."
     instructions_html: Kopieer en plak de onderstaande code in de HTML van je website. Voeg vervolgens het adres van je website toe aan een van de extra velden op je profiel op het tabblad "Profiel bewerken" en sla de wijzigingen op.
     verification: Verificatie
     verified_links: Jouw geverifieerde links
@@ -2737,5 +2737,5 @@ nl:
     not_supported: Deze browser ondersteunt geen beveiligingssleutels
     registered_on: Geregistreerd op %{date}
   wrapstodon:
-    description: Bekijk hoe %{name} dit jaar Mastodon heeft gebruikt!
+    description: Bekijk hoe %{name} dit jaar Pirtch heeft gebruikt!
     title: Wrapstodon %{year} voor %{name}

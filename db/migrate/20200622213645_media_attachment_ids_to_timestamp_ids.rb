@@ -8,7 +8,7 @@ class MediaAttachmentIdsToTimestampIds < ActiveRecord::Migration[5.2]
     end
 
     # Make sure we have a sequence to use.
-    Mastodon::Snowflake.ensure_id_sequences_exist
+    Pirtch::Snowflake.ensure_id_sequences_exist
   end
 
   def down

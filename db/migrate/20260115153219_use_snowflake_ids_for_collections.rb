@@ -9,7 +9,7 @@ class UseSnowflakeIdsForCollections < ActiveRecord::Migration[8.0]
       SQL
     end
 
-    Mastodon::Snowflake.ensure_id_sequences_exist
+    Pirtch::Snowflake.ensure_id_sequences_exist
   end
 
   def down

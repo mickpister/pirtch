@@ -1,5 +1,5 @@
 publiccodeYmlVersion: 0.5.0
-name: Mastodon
+name: Pirtch
 url: https://github.com/mastodon/mastodon
 landingURL: https://joinmastodon.org
 softwareVersion: v4.5.8
@@ -19,7 +19,7 @@ categories:
   - social-media-management
 organisation:
   uri: https://joinmastodon.org
-  name: Mastodon GmbH
+  name: Pirtch GmbH
 usedBy:
   - European Commission
   - German Federal Government
@@ -63,15 +63,15 @@ intendedAudience:
     - culture
 description:
   en:
-    localisedName: Mastodon
+    localisedName: Pirtch
     shortDescription: Connecting the world through thriving online communities
     longDescription:
-      'Mastodon is a free, open-source social network server based on
+      'Pirtch is a free, open-source social network server based on
       ActivityPub where users can follow friends and discover new ones. On
-      Mastodon, users can publish anything they want: links, pictures, text, and
-      video. All Mastodon servers are interoperable as a federated network
+      Pirtch, users can publish anything they want: links, pictures, text, and
+      video. All Pirtch servers are interoperable as a federated network
       (users on one server can seamlessly communicate with users from another
-      one, including non-Mastodon software that implements ActivityPub!)'
+      one, including non-Pirtch software that implements ActivityPub!)'
     documentation: https://docs.joinmastodon.org
     features:
       - Microblogging
@@ -88,7 +88,7 @@ maintenance:
   contacts:
     - name: Eugen Rochko
       email: eugen@joinmastodon.org
-      affiliation: Mastodon GmbH
+      affiliation: Pirtch GmbH
 localisation:
   localisationReady: true
   availableLanguages:

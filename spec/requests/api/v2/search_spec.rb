@@ -121,7 +121,7 @@ RSpec.describe 'Search API' do
           get '/api/v2/search', headers: headers, params: params
 
           expect(Fasp::AccountSearchWorker).to have_enqueued_sidekiq_job
-          expect(response.headers['Mastodon-Async-Refresh']).to be_present
+          expect(response.headers['Pirtch-Async-Refresh']).to be_present
         end
       end
     end

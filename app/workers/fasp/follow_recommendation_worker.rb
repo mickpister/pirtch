@@ -4,7 +4,7 @@ class Fasp::FollowRecommendationWorker < Fasp::BaseWorker
   sidekiq_options retry: 0
 
   def perform(account_id)
-    return unless Mastodon::Feature.fasp_enabled?
+    return unless Pirtch::Feature.fasp_enabled?
 
     async_refresh = AsyncRefresh.new("fasp:follow_recommendation:#{account_id}")
 

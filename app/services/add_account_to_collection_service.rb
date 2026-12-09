@@ -7,7 +7,7 @@ class AddAccountToCollectionService
     @collection = collection
     @account = account
 
-    raise Mastodon::NotPermittedError, I18n.t('accounts.errors.cannot_be_added_to_collections') unless AccountPolicy.new(@collection.account, @account).feature?
+    raise Pirtch::NotPermittedError, I18n.t('accounts.errors.cannot_be_added_to_collections') unless AccountPolicy.new(@collection.account, @account).feature?
 
     @collection_item = create_collection_item
 

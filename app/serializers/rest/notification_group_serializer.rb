@@ -5,7 +5,7 @@ class REST::NotificationGroupSerializer < ActiveModel::Serializer
   include ActionView::Helpers::UrlHelper
   include NotificationFallbackConcern
 
-  # Please update app/javascript/mastodon/api_types/notifications.ts when making changes to the attributes
+  # Please update app/javascript/pirtch/api_types/notifications.ts when making changes to the attributes
   attributes :group_key, :notifications_count, :type, :most_recent_notification_id
 
   attribute :page_min_id, if: :paginated?

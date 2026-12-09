@@ -1,6 +1,6 @@
-import { loadLocale } from 'mastodon/locales';
-import main from 'mastodon/main';
-import { loadPolyfills } from 'mastodon/polyfills';
+import { loadLocale } from 'pirtch/locales';
+import main from 'pirtch/main';
+import { loadPolyfills } from 'pirtch/polyfills';
 
 loadPolyfills()
   .then(loadLocale)

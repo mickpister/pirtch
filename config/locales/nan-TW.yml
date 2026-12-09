@@ -1,11 +1,11 @@
 ---
 nan-TW:
   about:
-    about_mastodon_html: 社交網路ê未來：Bô廣告、bô企業監控、設計有道德，兼非中心化！加入Mastodon，保有lí ê資料！
+    about_pirtch_html: 社交網路ê未來：Bô廣告、bô企業監控、設計有道德，兼非中心化！加入Pirtch，保有lí ê資料！
     contact_missing: Iáu bē設定
     contact_unavailable: 無開放
     default_thumbnail_description: 兩隻笑微微ê bàng-gah奶齒象（看起來像象）互相擲紙飛行機。In予光光ê青天kap漂流ê，有樹仔kap koh較tsē ê奶齒象ê惑星所圍。
-    hosted_on: 佇 %{domain} 運作 ê Mastodon站
+    hosted_on: 佇 %{domain} 運作 ê Pirtch站
     title: 關係本站
   accounts:
     api_errors:
@@ -603,7 +603,7 @@ nan-TW:
       index:
         disabled:
           cannot_be_enabled: Lí ê技術提供者iáu buē替lí ê服侍器啟用tsit ê功能。
-          description: Tsit ê功能允准特定口座加widget kàu in ê個人檔案，予無Mastodon口座ê訪客通用電子phue收著in ê PO文。
+          description: Tsit ê功能允准特定口座加widget kàu in ê個人檔案，予無Pirtch口座ê訪客通用電子phue收著in ê PO文。
           get_started: 開始用
         lead: 允准訪客用電子phue，接受tsit臺服侍器ê專用口座ê PO文。
         title: 電子報
@@ -923,7 +923,7 @@ nan-TW:
         moderation: 管理
         special: 特別
       delete: Thâi掉
-      description_html: 用<strong>用者角色</strong>，lí通自訂lí ê用者ē當接近使用Mastodon ê siánn物功能kap區域。
+      description_html: 用<strong>用者角色</strong>，lí通自訂lí ê用者ē當接近使用Pirtch ê siánn物功能kap區域。
       edit: 編「%{name}」ê角色
       everyone: 預設ê權限
       everyone_full_description_html: Tse是ē影響<strong>所有用者</strong>ê<strong>基本角色</strong>，就算是無分配tio̍h角色ê mā kâng款。所有其他ê角色繼承伊ê權限。
@@ -998,27 +998,27 @@ nan-TW:
         rules_hint: Tse是關係lí ê用者應該遵守ê規則ê專區。
         title: 關係本站
       allow_referrer_origin:
-        desc: Nā是lí ê用者點連結kàu外部網站，in ê瀏覽器可能ē kā lí ê Mastodon服侍器ê地址當做流量ê來源送出。如果tse ē唯一區別lí ê用者，比如tse是個人ê Mastodon服侍器，請kā停止使用。
-        title: 允准外部網站kā lí ê Mastodon服侍器當做流量ê來源
+        desc: Nā是lí ê用者點連結kàu外部網站，in ê瀏覽器可能ē kā lí ê Pirtch服侍器ê地址當做流量ê來源送出。如果tse ē唯一區別lí ê用者，比如tse是個人ê Pirtch服侍器，請kā停止使用。
+        title: 允准外部網站kā lí ê Pirtch服侍器當做流量ê來源
       appearance:
-        preamble: 自訂Mastodon網頁ê界面。
+        preamble: 自訂Pirtch網頁ê界面。
         title: 外觀
       branding:
-        preamble: Lí ê服侍器品牌hōo伊kap別ê服侍器區別。Tsit ê資訊可能展示佇無kâng ê環境，比如Mastodon ê網頁界面、原底ê app、佇別站ê sing看連結ê所在kap佇通信app內底等。因為tsit ê緣故，上好kā資訊保持kah清楚、短koh簡要。
+        preamble: Lí ê服侍器品牌hōo伊kap別ê服侍器區別。Tsit ê資訊可能展示佇無kâng ê環境，比如Pirtch ê網頁界面、原底ê app、佇別站ê sing看連結ê所在kap佇通信app內底等。因為tsit ê緣故，上好kā資訊保持kah清楚、短koh簡要。
         title: 品牌
       captcha_enabled:
         desc_html: Tsit ê功能需要tuì hCaptcha來ê外部kha本，可能有安全kap隱私ê顧慮。另外，<strong>tse ē明顯降kē tsi̍t寡lâng（特別是障礙者）註冊ê容易程度</strong>。因為tsiah ê緣故，請考慮別ê替代方案，比如審核制á是邀請制ê註冊。
         title: 要求新ê用者解決CAPTCHA問題，來確認in ê口座
       content_retention:
         danger_zone: 危險ê所在
-        preamble: 控制使用者產生ê內容tiông佇Mastodon ê方法。
+        preamble: 控制使用者產生ê內容tiông佇Pirtch ê方法。
         title: 內容保存期間
       default_noindex:
         desc_html: 影響逐ê iáu buē改變tsit ê設定ê用者
         title: 預設kā用者tuì tshiau-tshuē ia̋n-jín ê索引排除
       discovery:
         follow_recommendations: 跟tuè建議
-        preamble: Kā心適ê內容浮現出來，ē當幫tsān tī Mastodon頂siáng lóng可能m̄知ê新手。控制tsē-tsē發現lí ê服侍器ê特色作品ê功能án-nuá運作。
+        preamble: Kā心適ê內容浮現出來，ē當幫tsān tī Pirtch頂siáng lóng可能m̄知ê新手。控制tsē-tsē發現lí ê服侍器ê特色作品ê功能án-nuá運作。
         profile_directory: 個人資料ê目錄
         public_timelines: 公共ê時間線
         title: 發現
@@ -1065,7 +1065,7 @@ nan-TW:
     skip_to_content: 跳kàu內容
     software_updates:
       critical_update: 重要—請緊升級
-      description: 建議kā lí ê Mastodon安裝維持上新ê狀態，the̍h著上新ê修正kap功能。另外，隨時更新Mastodon有時陣真重要，ē當避免安全問題。因為tsiah-ê原因，Mastodon每30分鐘檢查更新，mā ē根據lí ê電子phue通知ê偏愛設定kā lí通知。
+      description: 建議kā lí ê Pirtch安裝維持上新ê狀態，the̍h著上新ê修正kap功能。另外，隨時更新Pirtch有時陣真重要，ē當避免安全問題。因為tsiah-ê原因，Pirtch每30分鐘檢查更新，mā ē根據lí ê電子phue通知ê偏愛設定kā lí通知。
       documentation_link: 看詳細
       nearing_eol: Lí leh紡ê分支ê支援ē佇 %{date} 結束，請考慮更新。
       release_notes: 版本ê資訊
@@ -1271,7 +1271,7 @@ nan-TW:
     webhooks:
       add_new: 加添端點
       delete: Thâi掉
-      description_html: "<strong>Webhook</strong> hōo Mastodon 通kā關係所揀ê事件ê<strong>即時通知</strong>sak kàu lí 家己ê應用程式，就án-ne lí ê應用程式ē當<strong>自動啟動反應</strong>。"
+      description_html: "<strong>Webhook</strong> hōo Pirtch 通kā關係所揀ê事件ê<strong>即時通知</strong>sak kàu lí 家己ê應用程式，就án-ne lí ê應用程式ē當<strong>自動啟動反應</strong>。"
       disable: 停止使用
       disabled: 停用ah
       edit: 編輯端點
@@ -1292,14 +1292,14 @@ nan-TW:
       body: 因為欠最近ê管理員活動，佇 %{instance} ê註冊已經自動切kàu需要手動審查，以免 %{instance} hōo 可能行ê pháinn 行為ê當做平臺。Lí不管時lóng通切轉去，開放註冊。
       subject: "%{instance} ê註冊已經自動切kàu需要允准"
     end_of_support_out_of_support_warning:
-      body: Lí ê服侍器leh用ê Mastodon版本已經無受支援ah。Guán建議汝盡量較緊更新！
-      subject: "%{instance} 用ê Mastodon %{branch} 分支tann無受支援ah！"
+      body: Lí ê服侍器leh用ê Pirtch版本已經無受支援ah。Guán建議汝盡量較緊更新！
+      subject: "%{instance} 用ê Pirtch %{branch} 分支tann無受支援ah！"
     end_of_support_three_months_warning:
-      body: Lí ê服侍器leh紡ê Mastodon版本ē佇3個月了後停止支援。Lí可能想beh提早更新kàu較新ê分支。
-      subject: "%{instance} 用ê Mastodon %{branch} ē佇3個月了後停止支援。"
+      body: Lí ê服侍器leh紡ê Pirtch版本ē佇3個月了後停止支援。Lí可能想beh提早更新kàu較新ê分支。
+      subject: "%{instance} 用ê Pirtch %{branch} ē佇3個月了後停止支援。"
     end_of_support_two_weeks_warning:
-      body: Lí ê服侍器leh紡ê Mastodon版本ē佇2禮拜了後停止支援。Guán建議lí提早更新kàu較新ê分支。
-      subject: "%{instance} 用ê Mastodon %{branch} ē佇2禮拜了後停止支援。"
+      body: Lí ê服侍器leh紡ê Pirtch版本ē佇2禮拜了後停止支援。Guán建議lí提早更新kàu較新ê分支。
+      subject: "%{instance} 用ê Pirtch %{branch} ē佇2禮拜了後停止支援。"
     new_appeal:
       actions:
         delete_statuses: thâi掉in ê PO文
@@ -1313,8 +1313,8 @@ nan-TW:
       next_steps: Lí通允准申訴來取消管理決定，á是kā忽略。
       subject: "%{username} teh tuì tī %{instance} 頂ê管理決定送申訴"
     new_critical_software_updates:
-      body: Mastodon 推出新ê重大版本，請liōng早升級！
-      subject: "%{instance} 有通the̍h ê Mastodon ê重大更新！"
+      body: Pirtch 推出新ê重大版本，請liōng早升級！
+      subject: "%{instance} 有通the̍h ê Pirtch ê重大更新！"
     new_pending_account:
       body: 下kha是新口座ê詳細。Lí通允准á是拒絕tsit ê申請。
       subject: "%{instance} 頂有新ê口座 (%{username}) 愛審查"
@@ -1323,8 +1323,8 @@ nan-TW:
       body_remote: Tuì %{domain} 來ê有檢舉 %{target}
       subject: "%{instance} ê 新檢舉（#%{id}）"
     new_software_updates:
-      body: Mastodon推出新ê版本ah，lí huân-sè想beh升級！
-      subject: "%{instance} 有通the̍h ê Mastodon ê新版本！"
+      body: Pirtch推出新ê版本ah，lí huân-sè想beh升級！
+      subject: "%{instance} 有通the̍h ê Pirtch ê新版本！"
     new_trends:
       body: 下kha ê項目愛審查，tsiah ē當公開顯示：
       new_trending_links:
@@ -1347,7 +1347,7 @@ nan-TW:
     boosting_preferences: 轉送ê偏好設定
     boosting_preferences_info_html: "<strong>撇步：</strong>無論án-nuá設定，<kbd>Shift</kbd> + <kbd>Click</kbd> 佇%{icon} 轉送標á ē liâm-mī轉送。"
     localization:
-      body: Mastodon是由志工翻譯。
+      body: Pirtch是由志工翻譯。
       guide_link: https://crowdin.com/project/mastodon
       guide_link_text: Ta̍k家lóng ē當貢獻。
     sensitive_content: 敏感ê內容
@@ -1385,9 +1385,9 @@ nan-TW:
     delete_account: Thâi掉口座
     delete_account_html: Nā lí beh thâi掉lí ê口座，lí ē當<a href="%{path}">ji̍h tsia繼續</a>。Lí著確認動作。
     description:
-      prefix_invited_by_user: "@%{name} 邀請lí加入tsit ê Mastodon 服侍器！"
-      prefix_sign_up: Tsit-má註冊Mastodon ê口座！
-      suffix: 有口座，lí當tuì ta̍k ê Mastodon 服侍器跟tuè lâng、PO更新kap交換訊息等等！
+      prefix_invited_by_user: "@%{name} 邀請lí加入tsit ê Pirtch 服侍器！"
+      prefix_sign_up: Tsit-má註冊Pirtch ê口座！
+      suffix: 有口座，lí當tuì ta̍k ê Pirtch 服侍器跟tuè lâng、PO更新kap交換訊息等等！
     didnt_get_confirmation: Kám無收著確認ê連結？
     dont_have_your_security_key: Lí iáu無安全鎖(security key)？
     forgot_password: 密碼be記得？
@@ -1426,7 +1426,7 @@ nan-TW:
     set_new_password: 設新ê密碼
     setup:
       email_below_hint_html: 請檢查lí ê pùn-sò phue資料giap-á，á是請求koh送tsi̍t改。Lí通改電子phue地址，nā是有出入。
-      email_settings_hint_html: 請tshi̍h guán送kàu %{email} ê連結，來開始用 Mastodon。Guán ē佇tsia等。
+      email_settings_hint_html: 請tshi̍h guán送kàu %{email} ê連結，來開始用 Pirtch。Guán ē佇tsia等。
       link_not_received: Kám iáu bē收著連結？
       new_confirmation_instructions_sent: Lí ē tī幾分鐘後收著新ê電子phue，有確認連結！
       title: 請檢查lí ê收件giap-á
@@ -1451,7 +1451,7 @@ nan-TW:
     user_privacy_agreement_html: 我有讀而且同意 <a href="%{privacy_policy_path}" target="_blank">隱私權政策</a>
   author_attribution:
     example_title: 見本文字
-    hint_html: Lí kám佇Mastodon外口寫新聞á是blog文章？控制當in佇Mastodon分享ê時陣，án-tsuánn表示作者資訊。
+    hint_html: Lí kám佇Pirtch外口寫新聞á是blog文章？控制當in佇Pirtch分享ê時陣，án-tsuánn表示作者資訊。
     instructions: 請確認lí ê文章HTML內底有tsit ê code：
     more_from_html: 看 %{name} ê其他內容
     s_blog: "%{name} ê Blog"
@@ -1549,9 +1549,9 @@ nan-TW:
       subject: 確認lí ê電子phue地址
       title: Kám beh對 %{name}收著電子phue ê更新？
     notification:
-      create_account: 建立Mastodon ê口座
+      create_account: 建立Pirtch ê口座
       footer:
-        privacy_html: 電子phue是由Mastodon ê服侍器 %{domain} 送出。Beh了解tsit臺服侍器án-tsuánn處理lí ê個人資料，請參考<a href="%{privacy_policy_path}">隱私權政策</a>。
+        privacy_html: 電子phue是由Pirtch ê服侍器 %{domain} 送出。Beh了解tsit臺服侍器án-tsuánn處理lí ê個人資料，請參考<a href="%{privacy_policy_path}">隱私權政策</a>。
         reason_for_email_html: 因為lí選擇收著對 %{name} 來ê電子phue更新，所以lí teh收著tsit張電子phue。Kám無beh收著tsiah ê電子phue？<a href="%{unsubscribe_path}">取消訂</a>
       interact_with_this_post:
         other: Kap tsit（tsiah）ê PO文互動，發現其他相siâng ê PO文。
@@ -1593,7 +1593,7 @@ nan-TW:
       title: Tsit頁無正確
     '503': Tsit頁bē當提供，因為服侍器暫時出tshê。
     go_home: 轉tshù
-    noscript_html: Beh用Mastodon web app，請拍開JavaScript。另外，請試Mastodon hōo lí ê平臺用ê <a href="%{apps_path}">app</a>。
+    noscript_html: Beh用Pirtch web app，請拍開JavaScript。另外，請試Pirtch hōo lí ê平臺用ê <a href="%{apps_path}">app</a>。
   existing_username_validator:
     not_found: bē當用tsit ê名tshuē著本地ê用者
     not_found_multiple: tshuē無 %{usernames}
@@ -1851,10 +1851,10 @@ nan-TW:
     collection_update:
       title_html: "%{name} 有更新lí有佇leh ê收藏"
     generic:
-      sign_in: 登入kàu Mastodon ê網頁app
-      summary_html: Lí teh用無支援上新版ê Mastodon ê app。Beh用完整ê功能，請kàu %{link}。
+      sign_in: 登入kàu Pirtch ê網頁app
+      summary_html: Lí teh用無支援上新版ê Pirtch ê app。Beh用完整ê功能，請kàu %{link}。
     moderation_warning:
-      summary_html: Lí teh用無支援上新版ê Mastodon ê app。%{link}。
+      summary_html: Lí teh用無支援上新版ê Pirtch ê app。%{link}。
       title: Lí有收著管理ê警告。
     severed_relationships:
       summary_html: "%{from} ê管理員已經kā %{target} ê權限中止，意思是lí bē使koh收著in ê更新，á是hām in互動。Kàu %{link} the̍h著失去關係ê列單。"
@@ -1953,14 +1953,14 @@ nan-TW:
     public_timelines: 公共ê時間線
   privacy:
     email_subscriptions: 用電子phue寄PO文
-    email_subscriptions_hint_html: 佇lí ê個人資料內底加訂電子phue ê表，予無登入ê用者看。訪客若輸入in ê電子phue地址，揀beh來訂，Mastodon會用電子phue送予伊lí ê公開PO文ê更新。
-    hint_html: "<strong>自訂lí beh án-nuá hōo lí ê個人資料kap PO文受lâng發現。</strong>Mastodon ê tsē-tsē功能nā是拍開，通幫tsān lí接觸kàu較闊ê觀眾。請開一寡時間重看tsiah ê設定，確認in合lí ê使用例。"
+    email_subscriptions_hint_html: 佇lí ê個人資料內底加訂電子phue ê表，予無登入ê用者看。訪客若輸入in ê電子phue地址，揀beh來訂，Pirtch會用電子phue送予伊lí ê公開PO文ê更新。
+    hint_html: "<strong>自訂lí beh án-nuá hōo lí ê個人資料kap PO文受lâng發現。</strong>Pirtch ê tsē-tsē功能nā是拍開，通幫tsān lí接觸kàu較闊ê觀眾。請開一寡時間重看tsiah ê設定，確認in合lí ê使用例。"
     privacy: 隱私權
     privacy_hint_html: 控制lí想欲為別lâng ê利益，公開guā tsē內容。Lâng用瀏覽別lâng ê跟tuè koh看in用啥物應用程式PO文，來發現心適ê個人資料kap時行ê應用程式，但是lí凡勢beh保持khàm起來。
     reach: 接觸
     reach_hint_html: 控制lí kám beh 受新lâng發現kap跟tuè。Lí kám beh予lí ê PO文出現佇探索ê頁？Lí kám 想beh予別lâng佇in ê新ê跟tuè建議內看著lí？Lí kám beh允准別lâng自動跟tuè lí，á是beh一ê一ê控制？
     search: Tshiau-tshuē
-    search_hint_html: 控制lí想beh予lâng發現ê方法。Lí kám beh予別lâng用lí公開PO文ê主題揣著lí？Lí kám beh予Mastodon以外ê lâng，佇網路tshiau-tshuē ê時，tshuē著lí ê個人資料？請注意，公開ê資訊bē當保證lóng總予所有tshiau-tshuē ia̋n-jín排除。
+    search_hint_html: 控制lí想beh予lâng發現ê方法。Lí kám beh予別lâng用lí公開PO文ê主題揣著lí？Lí kám beh予Pirtch以外ê lâng，佇網路tshiau-tshuē ê時，tshuē著lí ê個人資料？請注意，公開ê資訊bē當保證lóng總予所有tshiau-tshuē ia̋n-jín排除。
     title: 隱私kap資訊ê及至
   privacy_policy:
     title: 隱私權政策
@@ -2033,7 +2033,7 @@ nan-TW:
     current_session: 目前ê session
     date: 日期
     description: "%{platform} ê %{browser}"
-    explanation: Tsiah ê是當leh登入lí ê Mastodon 口座ê網頁瀏覽器。
+    explanation: Tsiah ê是當leh登入lí ê Pirtch 口座ê網頁瀏覽器。
     ip: IP
     platforms:
       adobe_air: Adobe Air
@@ -2059,7 +2059,7 @@ nan-TW:
     aliases: 口座ê別名
     appearance: 外觀
     authorized_apps: 受授權ê應用程式
-    back: 轉去Mastodon
+    back: 轉去Pirtch
     development: 開發
     edit_profile: 編輯個人資料
     export: 輸出
@@ -2129,9 +2129,9 @@ nan-TW:
       direct: 私人ê提起
       private: Kan-ta hōo跟tuè ê lâng
       public: 公開ê
-      public_long: 逐ê lâng（無論佇Mastodon以內á是以外）
+      public_long: 逐ê lâng（無論佇Pirtch以內á是以外）
       unlisted: 恬靜公開
-      unlisted_long: Mài顯示tī Mastodon ê tshiau-tshuē結果、趨勢kap公共ê時間線。
+      unlisted_long: Mài顯示tī Pirtch ê tshiau-tshuē結果、趨勢kap公共ê時間線。
   statuses_cleanup:
     enabled: 自動thâi掉舊ê PO文
     enabled_hint: PO文一下kàu指定ê期限，會自動thâi掉PO文，除非in符合下kha其中一个特例
@@ -2182,7 +2182,7 @@ nan-TW:
     review_link: 讀更新ê規定
     title: "%{domain} ê服務規定teh改變"
   themes:
-    default: Mastodon
+    default: Pirtch
   time:
     formats:
       default: "%Y 年 %b 月 %d 日 %H:%M"
@@ -2208,7 +2208,7 @@ nan-TW:
     recovery_codes_regenerated: 恢復碼成功重頭產生
     recovery_instructions_html: Nā準lí ê手機仔bē當用，lí通用下kha其中一个恢復碼來重頭the̍h著lí ê口座ê接近使用權。<strong>請kā恢復碼保存予好</strong>。比論講，lí通kā in印出來，kap其他ê重要文件kâng齊收khǹg。
     resume_app_authorization: 恢復應用程式授權
-    role_requirement: "%{domain} 要求lí佇用Mastodon進前，設雙因素驗證。"
+    role_requirement: "%{domain} 要求lí佇用Pirtch進前，設雙因素驗證。"
     webauthn: 安全鎖匙
   unsubscriptions:
     create:
@@ -2217,7 +2217,7 @@ nan-TW:
         confirmation_html: Lí bē當koh收著對%{name}來ê phue。
       title: 汝取消訂ah
       user:
-        confirmation_html: Lí bē koh收著對 %{domain} ê Mastodon ê %{type}。
+        confirmation_html: Lí bē koh收著對 %{domain} ê Pirtch ê %{type}。
     notification_emails:
       favourite: 收藏通知電子phue
       follow: 跟tuè通知電子phue
@@ -2230,7 +2230,7 @@ nan-TW:
         confirmation_html: 當tsit ê口座刊出新PO文ê時，汝bē koh收著電子phue。
         title: Kám beh取消訂 %{name}？
       user:
-        confirmation_html: Lí ē停止收著對 %{domain} 來ê Mastodon ê %{type}。
+        confirmation_html: Lí ē停止收著對 %{domain} 來ê Pirtch ê %{type}。
         title: Kám beh取消訂 %{type}？
   user_mailer:
     announcement_published:
@@ -2249,7 +2249,7 @@ nan-TW:
       subtitle: Lí ê投訴已經受拒絕。
       title: 投訴受拒絕
     backup_ready:
-      explanation: Lí要求完整備份lí ê Mastodon口座。
+      explanation: Lí要求完整備份lí ê Pirtch口座。
       extra: 備辦好勢，通載落去！
       subject: Lí ê備份檔案ē當載落去
       title: 輸出備份檔
@@ -2310,7 +2310,7 @@ nan-TW:
       apps_android_action: 對Google Play載落去
       apps_ios_action: 對App Store載落去
       apps_step: Kā阮ê官方應用程式載落去。
-      apps_title: Mastodon APP
+      apps_title: Pirtch APP
       checklist_subtitle: 予lán幫tsān lí佇tsit ê社群新境界起行：
       checklist_title: 歡迎ê檢查列單
       edit_profile_action: 個人化
@@ -2318,11 +2318,11 @@ nan-TW:
       edit_profile_title: 個人化lí ê個人資料
       explanation: 下kha是一寡撇步，幫tsān lí開始
       feature_action: 看詳細
-      feature_audience: Mastodon提供lí獨一ê，無需要中lâng，就通管理lí ê觀眾ê可能性。部署佇lí ê基礎設施ê Mastodon，允准lí對別ê線頂ê Mastodon服侍器跟tuè  lâng kap予lâng跟tuè，koh控制權無屬佇別lâng，kan-ta lí。
+      feature_audience: Pirtch提供lí獨一ê，無需要中lâng，就通管理lí ê觀眾ê可能性。部署佇lí ê基礎設施ê Pirtch，允准lí對別ê線頂ê Pirtch服侍器跟tuè  lâng kap予lâng跟tuè，koh控制權無屬佇別lâng，kan-ta lí。
       feature_audience_title: 有自信來建立lí ê觀眾
-      feature_control: Lí上知影佇lí厝ê時間線想beh看siánn物。無演算法á是廣告無彩lí ê時間。自一个口座跟tuè hānn任何Mastodon ê服侍器ê逐ê lâng，kap照時間順序收著in ê PO文，予lí ê網路角勢小寡較像lí。
+      feature_control: Lí上知影佇lí厝ê時間線想beh看siánn物。無演算法á是廣告無彩lí ê時間。自一个口座跟tuè hānn任何Pirtch ê服侍器ê逐ê lâng，kap照時間順序收著in ê PO文，予lí ê網路角勢小寡較像lí。
       feature_control_title: 掌握lí家己ê時間線
-      feature_creativity: Mastodon支持聲音、影kap圖片êPO文、容易使用性ê描述、投票、內容ê警告、動畫ê標頭、自訂ê繪文字kap裁縮小圖ê控制等等，幫tsān lí展現家己。無論beh發表藝術作品、音樂，á是podcast，Mastodon佇tsia為lí服務。
+      feature_creativity: Pirtch支持聲音、影kap圖片êPO文、容易使用性ê描述、投票、內容ê警告、動畫ê標頭、自訂ê繪文字kap裁縮小圖ê控制等等，幫tsān lí展現家己。無論beh發表藝術作品、音樂，á是podcast，Pirtch佇tsia為lí服務。
       feature_creativity_title: 無比ê創造力
-      feature_moderation: Mastodon kā決定權交轉予lí。逐台服侍器建立in ê規定kap規範，佇本地執行，毋是像大企業社交媒體自頂kàu底實施，予伊佇回應無kâng陣lâng ê需求siōng通融。加入規則lí同意ê服侍器，iah是家己pháng一ê。
+      feature_moderation: Pirtch kā決定權交轉予lí。逐台服侍器建立in ê規定kap規範，佇本地執行，毋是像大企業社交媒體自頂kàu底實施，予伊佇回應無kâng陣lâng ê需求siōng通融。加入規則lí同意ê服侍器，iah是家己pháng一ê。
       sign_in_action: 登入

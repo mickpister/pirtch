@@ -58,7 +58,7 @@ class ResolveURLService < BaseService
 
     authorize_with @on_behalf_of, status, :show? unless status.nil?
     status
-  rescue Mastodon::NotPermittedError
+  rescue Pirtch::NotPermittedError
     nil
   end
 
@@ -126,7 +126,7 @@ class ResolveURLService < BaseService
     return if collection.nil?
 
     authorize_with @on_behalf_of, collection, :show?
-  rescue Mastodon::NotPermittedError
+  rescue Pirtch::NotPermittedError
     nil
   end
 
@@ -135,7 +135,7 @@ class ResolveURLService < BaseService
 
     authorize_with @on_behalf_of, status, :show?
     status
-  rescue Mastodon::NotPermittedError
+  rescue Pirtch::NotPermittedError
     nil
   end
 end

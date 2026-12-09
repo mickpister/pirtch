@@ -4,10 +4,10 @@ sk:
     hints:
       account:
         attribution_domains: Jeden na riadok. Chráni vás pred falošným pripisovaním autorstva.
-        discoverable: Váš účet sa môže zobrazovať v kolekciách iných používateľov. Mastodon tiež môže odporúčať váš účet a verejné príspevky v ďalších častiach určených na objavovanie obsahu.
+        discoverable: Váš účet sa môže zobrazovať v kolekciách iných používateľov. Pirtch tiež môže odporúčať váš účet a verejné príspevky v ďalších častiach určených na objavovanie obsahu.
         display_name: Vaše meno a priezvisko alebo prezývka.
         fields: Váš web, zámená, vek, čokoľvek, čo chcete o sebe uviesť.
-        indexable: Vaše verejné príspevky sa môžu zobrazovať vo výsledkoch vyhľadávania na Mastodone. Ľudia, ktorí s nimi interagovali, ich môžu nájsť vždy.
+        indexable: Vaše verejné príspevky sa môžu zobrazovať vo výsledkoch vyhľadávania na Pirtche. Ľudia, ktorí s nimi interagovali, ich môžu nájsť vždy.
         note: 'Môžete @označiť iných ľudí alebo #hashtagy.'
         show_collections: Ľudia si budú môcť prezrieť, ktoré účty sledujete a ktoré účty sledujú vás. Ľudia, ktorých sledujete, o tom budú vždy vedieť.
         unlocked: Ľudia vás budú môcť sledovať bez vášho schválenia. Zrušenie vám dá možnosť kontrolovať žiadosti o sledovanie a rozhodovať sa o prijímaní alebo zamietaní nových sledujúcich.
@@ -54,11 +54,11 @@ sk:
         password: Heslo musí obsahovať aspoň 8 znakov
         phrase: Zhoda sa nájde nezávisle od toho, či je text napísaný, veľkými, alebo malými písmenami, či už v tele, alebo v hlavičke
         scopes: Ktoré API budú povolené aplikácii pre prístup. Ak vyberieš vrcholný stupeň, nemusíš už potom vyberať po jednom.
-        setting_advanced_layout: Zobrazí Mastodon vo viacerých stĺpcoch. Uvidíte časovú os, oznámenia a tretí stĺpec podľa vlastného výberu. Na menších obrazovkách sa toto rozloženie neodporúča.
+        setting_advanced_layout: Zobrazí Pirtch vo viacerých stĺpcoch. Uvidíte časovú os, oznámenia a tretí stĺpec podľa vlastného výberu. Na menších obrazovkách sa toto rozloženie neodporúča.
         setting_aggregate_reblogs: Nezobrazovať nové zdieľania pre nedávno zdieľané príspevky (týka sa iba nových zdieľaní)
-        setting_always_send_emails: Pri bežnom používaní Mastodonu nebudete dostávať e-mailové upozornenia
+        setting_always_send_emails: Pri bežnom používaní Pirtchu nebudete dostávať e-mailové upozornenia
         setting_boost_modal: Ak je táto možnosť zapnutá, pri zdieľaní sa najprv zobrazí okno s potvrdením, v ktorom môžete zmeniť viditeľnosť zdieľania.
-        setting_default_quote_policy_private: Ostatní nemôžu citovať príspevky vytvorené na Mastodone, ktoré sú určené iba pre sledovateľov.
+        setting_default_quote_policy_private: Ostatní nemôžu citovať príspevky vytvorené na Pirtche, ktoré sú určené iba pre sledovateľov.
         setting_default_quote_policy_unlisted: Keď vás niekto cituje, jeho príspevok sa tiež skryje na časových osiach trendov.
         setting_default_sensitive: Citlivé médiá sú predvolene ukryté a môžu byť zobrazené kliknutím
         setting_display_media_default: Upozorniť pred zobrazením médií označených ako citlivé
@@ -90,21 +90,21 @@ sk:
         bootstrap_timeline_accounts: Tieto účty sa novým používateľom zobrazia na začiatku zoznamu odporúčaných účtov na sledovanie. Zadajte zoznam účtov oddelených čiarkami.
         closed_registrations_message: Zobrazí sa, keď je registrácia zatvorená
         content_cache_retention_period: Po zadanom počte dní sa odstránia všetky príspevky z iných serverov (vrátane zdieľaní a odpovedí) bez ohľadu na to, ako s nimi miestni používatelia interagovali. Odstránia sa aj príspevky uložené v záložkách alebo označené ako obľúbené. Stratia sa aj súkromné zmienky medzi používateľmi z rôznych serverov a nebude ich možné obnoviť. Toto nastavenie je určené pre servery so špeciálnym účelom. Na bežných serveroch môže byť v rozpore s očakávaniami používateľov.
-        custom_css: Pre webovú verziu Mastodonu môžete použiť vlastné štýly.
+        custom_css: Pre webovú verziu Pirtchu môžete použiť vlastné štýly.
         custom_robots_html: <a href="%{path}">Syntax</a>
         email_footer_text: Voliteľný text, ktorý sa zobrazí iba v päte e-mailových bulletinov.
-        favicon: WEBP, PNG, GIF alebo JPG. Nahradí predvolenú ikonu webu Mastodon vlastnou ikonou.
+        favicon: WEBP, PNG, GIF alebo JPG. Nahradí predvolenú ikonu webu Pirtch vlastnou ikonou.
         landing_page: Určuje stránku, ktorú návštevníci uvidia pri prvej návšteve servera. Ak vyberiete „Trendy“, musia byť zapnuté v nastaveniach objavovania. Ak vyberiete „Miestny kanál“, v nastaveniach objavovania musí byť „Prístup k živým kanálom s miestnymi príspevkami“ nastavený na „Všetci“.
         mascot: Nahradí ilustráciu v rozšírenom webovom rozhraní.
         media_cache_retention_period: Médiá z príspevkov vzdialených používateľov sa ukladajú do vyrovnávacej pamäte vášho servera. Ak zadáte kladnú hodnotu, médiá sa odstránia po zadanom počte dní. Ak si ich niekto vyžiada po odstránení, server ich znova stiahne, pokiaľ sú ešte dostupné pri zdroji. Keďže frekvencia načítavania náhľadov odkazov z webov tretích strán je obmedzená, odporúča sa nastaviť aspoň 14 dní. Pri nižšej hodnote nebude pred uplynutím tejto lehoty možné aktualizovať náhľady na požiadanie.
         min_age: Pri registrácii sa od používateľov vyžiada potvrdenie dátumu narodenia
         override_robots: Umožňuje prispôsobiť pravidlá prístupu pre roboty, ktoré rešpektujú pravidlá
         peers_api_enabled: Zoznam domén, s ktorými sa tento server stretol vo fediverze. Zoznam uvádza iba to, že server danú doménu pozná. Neuvádza, či s ňou federuje. Používajú ho služby, ktoré zhromažďujú všeobecné štatistiky o federovaní.
-        postpone_confirmation_emails: Ak zapnete túto možnosť, potvrdzujúce e-maily pre účty čakajúce na schválenie sa odošlú až po ich schválení. Používateľom to môže sťažiť registráciu, pretože e-mailovú adresu stále musia po doručení správy včas potvrdiť, no čas odoslania neovplyvnia. Moderátorom môže pribudnúť práca, pretože Mastodon pred schválením nevylúči čakajúce účty s neplatnou e-mailovou adresou.
+        postpone_confirmation_emails: Ak zapnete túto možnosť, potvrdzujúce e-maily pre účty čakajúce na schválenie sa odošlú až po ich schválení. Používateľom to môže sťažiť registráciu, pretože e-mailovú adresu stále musia po doručení správy včas potvrdiť, no čas odoslania neovplyvnia. Moderátorom môže pribudnúť práca, pretože Pirtch pred schválením nevylúči čakajúce účty s neplatnou e-mailovou adresou.
         profile_directory: Adresár profilov zobrazuje všetkých používateľov, ktorí povolili zobrazovanie svojho profilu v odporúčaniach.
         require_invite_text: Ak registrácia vyžaduje ručné schválenie, bude pole „Prečo sa chcete pridať?“ povinné
         site_contact_email: Spôsob, ako vás môžu ľudia kontaktovať pre právne účely alebo podporu.
-        site_contact_username: Ako vás môžu ľudia na Mastodone nájsť.
+        site_contact_username: Ako vás môžu ľudia na Pirtche nájsť.
         site_extended_description: Ďalšie informácie, ktoré môžu byť užitočné pre návštevníkov a používateľov. Môžete ich formátovať pomocou Markdownu.
         site_short_description: Krátky opis, ktorý odlíši váš server od ostatných. Kto ho prevádzkuje a pre koho je určený?
         site_terms: Použite vlastné zásady ochrany osobných údajov alebo nechajte pole prázdne pre predvolené zásady. Text môžete formátovať pomocou Markdownu.
@@ -115,11 +115,11 @@ sk:
         thumbnail_description: Opis obrázka, ktorý pomôže ľuďom so zrakovým znevýhodnením pochopiť jeho obsah.
         trendable_by_default: Preskočiť ručnú kontrolu trendov. Jednotlivé položky môžete z trendov odstrániť aj dodatočne.
         trends: Trendy ukazujú, ktoré príspevky, hashtagy a správy získavajú na vašom serveri popularitu.
-        wrapstodon: Ponúknite miestnym používateľom možnosť vytvoriť si hravý prehľad svojej ročnej aktivity na Mastodone. Funkcia je dostupná každý rok od 10. do 31. decembra pre používateľov, ktorí v danom roku uverejnili aspoň jeden verejný alebo nezaradený verejný príspevok a použili aspoň jeden hashtag.
+        wrapstodon: Ponúknite miestnym používateľom možnosť vytvoriť si hravý prehľad svojej ročnej aktivity na Pirtche. Funkcia je dostupná každý rok od 10. do 31. decembra pre používateľov, ktorí v danom roku uverejnili aspoň jeden verejný alebo nezaradený verejný príspevok a použili aspoň jeden hashtag.
       form_challenge:
         current_password: Vstupuješ do zabezpečenej časti
       imports:
-        data: CSV súbor vyexportovaný z iného Mastodon serveru
+        data: CSV súbor vyexportovaný z iného Pirtch serveru
       invite_request:
         text: Toto pomôže s vyhodnocovaním tvojej žiadosti
       ip_block:
@@ -172,7 +172,7 @@ sk:
         name: Verejný názov roly, ak sa má zobrazovať ako odznak
         permissions_as_keys: Používatelia s touto rolou budú mať prístup k…
         position: V niektorých situáciách má pri riešení konfliktov prednosť vyššia rola. Niektoré akcie možno vykonať iba voči rolám s nižšou prioritou
-        require_2fa: Používatelia s touto rolou budú musieť na používanie Mastodonu nastaviť dvojfaktorové overenie
+        require_2fa: Používatelia s touto rolou budú musieť na používanie Pirtchu nastaviť dvojfaktorové overenie
       username_block:
         allow_with_approval: Zodpovedajúce registrácie sa budú pred dokončením posudzovať a budú vyžadovať vaše schválenie
         comparison: Pri blokovaní čiastočných zhôd myslite na Scunthorpský problém
@@ -360,7 +360,7 @@ sk:
       notification_emails:
         appeal: Niekto sa odvoláva voči moderátorskému rozhodnutiu
         digest: Zasielať súhrnné emaily
-        end_of_support: Podpora aktuálnej verzie Mastodonu sa čoskoro skončí
+        end_of_support: Podpora aktuálnej verzie Pirtchu sa čoskoro skončí
         favourite: Niekto ohviezdičkuje váš príspevok
         follow: Niekto vás začal sledovať
         follow_request: Niekto vám posiela žiadosť o sledovanie
@@ -373,7 +373,7 @@ sk:
         software_updates:
           all: Upozorňovať na všetky novinky
           critical: Upozorňovať iba na kritické novinky
-          label: Je dostupná nová verzia Mastodonu
+          label: Je dostupná nová verzia Pirtchu
           none: Nikdy neupozorňovať na novinky (neodporúčané)
           patch: Upozorňovať na novinky s riešením chýb
         trending_tag: Je potrebné skontrolovať nový trend

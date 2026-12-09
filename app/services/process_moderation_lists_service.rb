@@ -5,7 +5,7 @@ class ProcessModerationListsService < BaseService
   Retraction = Struct.new(:target_type, :action, :moderation_subscription_id, :retract_automatically)
 
   def call
-    applicable_actions = Rails.configuration.x.mastodon.limited_federation_mode ? ['accept'] : ['reject', 'limit']
+    applicable_actions = Rails.configuration.x.pirtch.limited_federation_mode ? ['accept'] : ['reject', 'limit']
 
     @retractions = {}
 

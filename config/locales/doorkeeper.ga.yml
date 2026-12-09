@@ -130,7 +130,7 @@ ga:
         admin/accounts: Cuntas a riar
         admin/all: Feidhmeanna riaracháin go léir
         admin/reports: Tuarascálacha a riar
-        all: Rochtain iomlán ar do chuntas Mastodon
+        all: Rochtain iomlán ar do chuntas Pirtch
         blocks: Bloic
         bookmarks: Leabharmharcanna
         conversations: Comhráite
@@ -143,7 +143,7 @@ ga:
         media: Ceangaltáin meán
         mutes: Múchann
         notifications: Fógraí
-        profile: Do phróifíl Mastodon
+        profile: Do phróifíl Pirtch
         push: Fógraí a bhrú
         reports: Tuarascálacha
         search: Cuardaigh

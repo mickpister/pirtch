@@ -16,13 +16,13 @@ workers ENV.fetch('WEB_CONCURRENCY') { 2 }.to_i
 
 preload_app!
 
-if ENV['MASTODON_PROMETHEUS_EXPORTER_ENABLED'] == 'true'
+if ENV['PIRTCH_PROMETHEUS_EXPORTER_ENABLED'] == 'true'
   require 'prometheus_exporter'
   require 'prometheus_exporter/instrumentation'
 
-  if ENV['MASTODON_PROMETHEUS_EXPORTER_LOCAL'] == 'true'
+  if ENV['PIRTCH_PROMETHEUS_EXPORTER_LOCAL'] == 'true'
     before_fork do
-      Mastodon::PrometheusExporter::LocalServer.setup!
+      Pirtch::PrometheusExporter::LocalServer.setup!
     end
   end
 

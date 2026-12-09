@@ -1,5 +1,5 @@
 name: Bug Report (Web Interface)
-description: There is a problem using Mastodon's web interface.
+description: There is a problem using Pirtch's web interface.
 labels: ['area/web interface']
 type: Bug
 body:
@@ -39,14 +39,14 @@ body:
       required: false
   - type: input
     attributes:
-      label: Mastodon instance
-      description: The address of the Mastodon instance where you experienced the issue
+      label: Pirtch instance
+      description: The address of the Pirtch instance where you experienced the issue
       placeholder: mastodon.social
     validations:
       required: true
   - type: input
     attributes:
-      label: Mastodon version
+      label: Pirtch version
       description: |
         This is displayed at the bottom of the About page, eg. `v4.4.0-beta.1`
       placeholder: v4.4.0-beta.1

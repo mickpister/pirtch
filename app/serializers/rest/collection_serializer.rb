@@ -25,7 +25,7 @@ class REST::CollectionSerializer < ActiveModel::Serializer
     return object.description if object.local?
     return if object.description_html.nil?
 
-    Sanitize.fragment(object.description_html, Sanitize::Config::MASTODON_STRICT)
+    Sanitize.fragment(object.description_html, Sanitize::Config::PIRTCH_STRICT)
   end
 
   def items

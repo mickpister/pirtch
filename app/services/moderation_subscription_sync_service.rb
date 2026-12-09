@@ -53,7 +53,7 @@ class ModerationSubscriptionSyncService < BaseService
 
       synchronize_advisories(subscription, advisories)
     end
-  rescue *Mastodon::HTTP_CONNECTION_ERRORS => e
+  rescue *Pirtch::HTTP_CONNECTION_ERRORS => e
     Rails.logger.warn "Failed syncing moderation subscription #{subscription.url}: #{e}"
 
     false
@@ -82,7 +82,7 @@ class ModerationSubscriptionSyncService < BaseService
 
       synchronize_advisories(subscription, advisories)
     end
-  rescue JSON::ParserError, *Mastodon::HTTP_CONNECTION_ERRORS => e
+  rescue JSON::ParserError, *Pirtch::HTTP_CONNECTION_ERRORS => e
     Rails.logger.warn "Failed syncing moderation subscription #{subscription.url}: #{e}"
 
     false

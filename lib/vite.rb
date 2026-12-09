@@ -1,6 +1,6 @@
 # frozen_string_literal: true
 
-# Integration library between Mastodon backend and Vite
+# Integration library between Pirtch backend and Vite
 module Vite
   autoload :Builder, 'vite/builder'
   autoload :Config, 'vite/config'

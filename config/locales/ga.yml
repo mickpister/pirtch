@@ -1,11 +1,11 @@
 ---
 ga:
   about:
-    about_mastodon_html: 'Líonra sóisialta a sheasfaidh an aimsir: Gan fógraíocht, gan faire chorparáideach, le leagan amach eiticiúil agus dílárú. Bíodh do chuid sonraí agatsa féin le Mastodon!'
+    about_pirtch_html: 'Líonra sóisialta a sheasfaidh an aimsir: Gan fógraíocht, gan faire chorparáideach, le leagan amach eiticiúil agus dílárú. Bíodh do chuid sonraí agatsa féin le Pirtch!'
     contact_missing: Gan socrú
     contact_unavailable: N/A
     default_thumbnail_description: Beirt mhastodón cartúin (atá cosúil le heilifintí) ag aoibh gháire agus ag caitheamh eitleáin páipéir eatarthu. Tá spéir ghorm gheal agus pláinéid ar snámh timpeall orthu, crainn agus níos mó mhastodón orthu.
-    hosted_on: Mastodon arna óstáil ar %{domain}
+    hosted_on: Pirtch arna óstáil ar %{domain}
     title: Maidir le
   accounts:
     api_errors:
@@ -656,7 +656,7 @@ ga:
       index:
         disabled:
           cannot_be_enabled: Níl an ghné seo cumasaithe ag do sholáthraí teicniúil do do fhreastalaí.
-          description: Leis an ngné seo, is féidir le cuntais shonraithe giuirléid a chur lena bpróifílí, rud a chuireann ar chumas cuairteoirí gan cuntas Mastodon a gcuid post a fháil trí ríomhphost.
+          description: Leis an ngné seo, is féidir le cuntais shonraithe giuirléid a chur lena bpróifílí, rud a chuireann ar chumas cuairteoirí gan cuntas Pirtch a gcuid post a fháil trí ríomhphost.
           get_started: Tosaigh
         lead: Lig do chuairteoirí poist a fháil trí ríomhphost ó chuntais tiomnaithe ar an bhfreastalaí seo.
         title: Nuachtlitreacha ríomhphoist
@@ -1085,7 +1085,7 @@ ga:
         moderation: Measarthacht
         special: Speisialta
       delete: Scrios
-      description_html: Le <strong>róil úsáideora</strong>, is féidir leat na feidhmeanna agus na réimsí de Mastodon ar féidir le d'úsáideoirí rochtain a fháil orthu a shaincheapadh.
+      description_html: Le <strong>róil úsáideora</strong>, is féidir leat na feidhmeanna agus na réimsí de Pirtch ar féidir le d'úsáideoirí rochtain a fháil orthu a shaincheapadh.
       edit: Cuir ról '%{name}' in eagar
       everyone: Ceadanna réamhshocraithe
       everyone_full_description_html: Seo é an <strong>bunról</strong> a théann i bhfeidhm ar <strong>gach úsáideoir</strong>, fiú iad siúd nach bhfuil ról sannta acu. Faigheann gach ról eile cead uaidh.
@@ -1197,7 +1197,7 @@ ga:
               cluster_health_red_html: Tá braisle Elasticsearch i riocht neamhshláintiúil (stádas dearg), agus níl gnéithe cuardaigh ar fáil
               cluster_health_yellow_html: Níl braisle Elasticsearch i riocht sláintiúil (stádas buí); b’fhéidir gur mhaith leat an chúis a fhiosrú
               index_mismatch_html: 'Tá mapálacha innéacs Elasticsearch as dáta. Rith an t-ordú seo le do thoil: <code>tootctl search deploy --only=%{mismatched_indexes_str}</code>'
-              preset_html: Tá níos mó ná nód amháin i do chluasán Elasticsearch, ach níl Mastodon cumraithe chun iad a úsáid
+              preset_html: Tá níos mó ná nód amháin i do chluasán Elasticsearch, ach níl Pirtch cumraithe chun iad a úsáid
               preset_single_node_html: Níl ach nód amháin i do chluasán Elasticsearch; ba cheart <code>ES_PRESET</code> a shocrú mar <code>single_node_cluster</code>
               reset_chewy_html: Tá innéacs córais Elasticsearch as dáta de bharr athrú ar shocrú. Rith <code>tootctl search deploy --reset-chewy</code> chun é a nuashonrú, le do thoil
               running_check_html: Níorbh fhéidir ceangal a dhéanamh le Elasticsearch. Seiceáil, le do thoil, go bhfuil sé ag rith, nó díchumasaigh cuardach téacs iomláin
@@ -1249,13 +1249,13 @@ ga:
           error:
             title: Tharla earráid agus nuashonruithe bogearraí á lorg
           ok:
-            title: Tá do shampla Mastodon cothrom le dáta
+            title: Tá do shampla Pirtch cothrom le dáta
           pending:
             lead:
-              patch_html: Tá nuashonrú Mastodon ar fáil a réitíonn fabhtanna
-              regular_html: Tá leagan nua de Mastodon ar fáil
-              urgent_html: Tá nuashonrú ríthábhachtach ar Mastodon ar fáil; déan an nuashonrú chomh luath agus is féidir, le do thoil
-            title: Déan do shampla Mastodon a nuashonrú
+              patch_html: Tá nuashonrú Pirtch ar fáil a réitíonn fabhtanna
+              regular_html: Tá leagan nua de Pirtch ar fáil
+              urgent_html: Tá nuashonrú ríthábhachtach ar Pirtch ar fáil; déan an nuashonrú chomh luath agus is féidir, le do thoil
+            title: Déan do shampla Pirtch a nuashonrú
           running:
             title: Tá an freastalaí ag seiceáil an bhfuil aon nuashonrú bogearraí ar feitheamh
           unprocessed:
@@ -1277,30 +1277,30 @@ ga:
         rules_hint: Tá réimse tiomnaithe rialacha ann a bhfuiltear ag súil go gcloífidh d’úsáideoirí leis.
         title: Faoi
       allow_referrer_origin:
-        desc: Nuair a chliceálann d’úsáideoirí ar naisc chuig suíomhanna seachtracha, féadfaidh a mbrabhsálaí seoladh do fhreastalaí Mastodon a sheoladh mar an tagairt. Díchumasaigh é seo má shainaithníonn sé seo d’úsáideoirí go huathúil, e.g. más freastalaí pearsanta Mastodon é seo.
-        title: Lig do shuíomhanna seachtracha do fhreastalaí Mastodon a fheiceáil mar fhoinse tráchta
+        desc: Nuair a chliceálann d’úsáideoirí ar naisc chuig suíomhanna seachtracha, féadfaidh a mbrabhsálaí seoladh do fhreastalaí Pirtch a sheoladh mar an tagairt. Díchumasaigh é seo má shainaithníonn sé seo d’úsáideoirí go huathúil, e.g. más freastalaí pearsanta Pirtch é seo.
+        title: Lig do shuíomhanna seachtracha do fhreastalaí Pirtch a fheiceáil mar fhoinse tráchta
       appearance:
-        preamble: Saincheap comhéadan gréasáin Mastodon.
+        preamble: Saincheap comhéadan gréasáin Pirtch.
         title: Cuma
       branding:
-        preamble: Déanann brandáil do fhreastalaí é a idirdhealú ó fhreastalaithe eile sa líonra. Féadfar an fhaisnéis seo a thaispeáint ar fud timpeallachtaí éagsúla, mar shampla comhéadan gréasáin Mastodon, feidhmchláir dhúchasacha, i réamhamhairc naisc ar láithreáin ghréasáin eile agus laistigh d’aipeanna teachtaireachtaí, agus mar sin de. Ar an ábhar sin, is fearr an fhaisnéis seo a choinneáil soiléir, gearr agus gonta.
+        preamble: Déanann brandáil do fhreastalaí é a idirdhealú ó fhreastalaithe eile sa líonra. Féadfar an fhaisnéis seo a thaispeáint ar fud timpeallachtaí éagsúla, mar shampla comhéadan gréasáin Pirtch, feidhmchláir dhúchasacha, i réamhamhairc naisc ar láithreáin ghréasáin eile agus laistigh d’aipeanna teachtaireachtaí, agus mar sin de. Ar an ábhar sin, is fearr an fhaisnéis seo a choinneáil soiléir, gearr agus gonta.
         title: Brandáil
       captcha_enabled:
         desc_html: Braitheann sé seo ar scripteanna seachtracha ó hCaptcha, rud a d’fhéadfadh a bheith ina ábhar imní maidir le slándáil agus príobháideacht. Ina theannta sin, <strong>is féidir leis seo an próiseas clárúcháin a dhéanamh i bhfad níos lú inrochtana ag roinnt daoine (go háirithe faoi mhíchumas)</strong>. Ar na cúiseanna seo, smaoinigh le do thoil ar bhearta eile amhail clárú bunaithe ar fhormheas nó ar chuireadh.
         title: A cheangal ar úsáideoirí nua CAPTCHA a réiteach chun a gcuntas a dhearbhú
       content_retention:
         danger_zone: Crios contúirte
-        preamble: Rialú conas a stóráiltear ábhar a ghintear ag úsáideoirí i Mastodon.
+        preamble: Rialú conas a stóráiltear ábhar a ghintear ag úsáideoirí i Pirtch.
         title: Coinneáil ábhair
       crawlers:
-        preamble: Rialaigh an chaoi ar féidir le róbait (atá dea-iompartha) — amhail róbait innill chuardaigh — idirghníomhú le do fhreastalaí Mastodon. Is féidir le róbait mhaitheasacha neamhaird a dhéanamh de na socruithe seo; dá bhrí sin, ní mór iad a bhlocáil ag leibhéal an líonra.
+        preamble: Rialaigh an chaoi ar féidir le róbait (atá dea-iompartha) — amhail róbait innill chuardaigh — idirghníomhú le do fhreastalaí Pirtch. Is féidir le róbait mhaitheasacha neamhaird a dhéanamh de na socruithe seo; dá bhrí sin, ní mór iad a bhlocáil ag leibhéal an líonra.
         title: Rialuithe an fheithcín
       default_noindex:
         desc_html: I bhfeidhm do ghach úsáideoir nár athraigh an socrú seo iad féin
         title: Diúltaigh d'innéacsú inneall cuardaigh mar réamhshocrú d'úsáideoirí
       discovery:
         follow_recommendations: Lean na moltaí
-        preamble: Tá sé ríthábhachtach ábhar suimiúil a chur chun cinn chun úsáideoirí nua a thabhairt isteach ar Mastodon, úsáideoirí nach mbeadh aithne acu ar aon duine. Rialú conas a oibríonn gnéithe éagsúla fionnachtana ar do fhreastalaí.
+        preamble: Tá sé ríthábhachtach ábhar suimiúil a chur chun cinn chun úsáideoirí nua a thabhairt isteach ar Pirtch, úsáideoirí nach mbeadh aithne acu ar aon duine. Rialú conas a oibríonn gnéithe éagsúla fionnachtana ar do fhreastalaí.
         profile_directory: Eolaire próifíle
         public_timelines: Amlínte poiblí
         title: Fionnachtain
@@ -1316,7 +1316,7 @@ ga:
           description: Ceadaigh do fhreastalaí a bheith liostaithe i bheolairí freastalaithe, ar nós an chinn atá le feiceáil ag https://joinmastodon.org/servers.
           title: Cuir do fhreastalaí san áireamh i geolaire na bhfreastalaithe
         opt_in_server_recommendation:
-          description: Ceadaigh do fhreastalaí a mholadh tráth an chláraithe in feidhmchláir ar nós chliaint oifigiúla Mastodon.
+          description: Ceadaigh do fhreastalaí a mholadh tráth an chláraithe in feidhmchláir ar nós chliaint oifigiúla Pirtch.
           title: Roghnaigh do fhreastalaí le haghaidh moltaí freastalaí
         preamble: Rialaigh an méid eolais faoi do fhreastalaí a roinntear le seirbhísí eile agus cé chomh furasta is atá sé do fhreastalaí a aimsiú.
         privacy: Príobháideachas
@@ -1368,7 +1368,7 @@ ga:
     skip_to_content: Léim go dtí an t-ábhar
     software_updates:
       critical_update: Criticiúil - nuashonraigh go tapa le do thoil
-      description: Moltar do shuiteáil Mastodon a choinneáil cothrom le dáta chun leas a bhaint as na socruithe agus na gnéithe is déanaí. Ina theannta sin, tá sé ríthábhachtach uaireanta Mastodon a nuashonrú go tráthúil chun saincheisteanna slándála a sheachaint. Ar na cúiseanna seo, seiceálann Mastodon nuashonruithe gach 30 nóiméad, agus tabharfaidh sé fógra duit de réir do shainroghanna fógra ríomhphoist.
+      description: Moltar do shuiteáil Pirtch a choinneáil cothrom le dáta chun leas a bhaint as na socruithe agus na gnéithe is déanaí. Ina theannta sin, tá sé ríthábhachtach uaireanta Pirtch a nuashonrú go tráthúil chun saincheisteanna slándála a sheachaint. Ar na cúiseanna seo, seiceálann Pirtch nuashonruithe gach 30 nóiméad, agus tabharfaidh sé fógra duit de réir do shainroghanna fógra ríomhphoist.
       documentation_link: Foghlaim níos mó
       nearing_eol: Stopfaidh an tacaíocht don bhrainse atá á rith agat faoi láthair ar %{date}, smaoinigh ar nuashonrú.
       release_notes: Nótaí scaoilte
@@ -1613,7 +1613,7 @@ ga:
     webhooks:
       add_new: Cuir críochphointe leis
       delete: Scrios
-      description_html: Cuireann <strong>cuadóg gréasáin</strong> ar chumas Mastodon <strong>fógraí fíor-ama</strong> faoi imeachtaí roghnaithe a bhrú le d'iarratas féin, ionas gur féidir le d'iarratas <strong>imoibrithe a spreagadh go huathoibríoch</strong>.
+      description_html: Cuireann <strong>cuadóg gréasáin</strong> ar chumas Pirtch <strong>fógraí fíor-ama</strong> faoi imeachtaí roghnaithe a bhrú le d'iarratas féin, ionas gur féidir le d'iarratas <strong>imoibrithe a spreagadh go huathoibríoch</strong>.
       disable: Díchumasaigh
       disabled: Díchumasaithe
       edit: Cuir críochphointe in eagar
@@ -1638,14 +1638,14 @@ ga:
       body: De bharr easpa gníomhaíochta modhnóra le déanaí, aistríodh clárúcháin ar %{instance} go huathoibríoch chuig athbhreithniú de láimh chun nach n-úsáidfear %{instance} mar ardán do dhrochghníomhaithe féideartha. Is féidir leat é a athrú ar ais chuig clárúcháin a oscailt am ar bith.
       subject: Athraíodh clárúcháin le haghaidh %{instance} go huathoibríoch chuig a dteastaíonn ceadú uathu
     end_of_support_out_of_support_warning:
-      body: Ní thacaítear a thuilleadh leis an leagan Mastodon atá in úsáid faoi láthair ar do fhreastalaí. Molaimid duit nuashonrú a dhéanamh chomh luath agus is féidir!
-      subject: Ní thacaítear le mastodon %{branch} a úsáideadh ar %{instance} anois!
+      body: Ní thacaítear a thuilleadh leis an leagan Pirtch atá in úsáid faoi láthair ar do fhreastalaí. Molaimid duit nuashonrú a dhéanamh chomh luath agus is féidir!
+      subject: Ní thacaítear le pirtch %{branch} a úsáideadh ar %{instance} anois!
     end_of_support_three_months_warning:
-      body: Ní thacófar leis an leagan Mastodon atá in úsáid faoi láthair ar do fhreastalaí i gceann 3 mhí. B'fhéidir gur mhaith leat nuashonrú chuig brainse níos nuaí roimh an am.
-      subject: Críochnaíonn an tacaíocht do Mastodon %{branch} ar %{instance} i gceann 3 mhí.
+      body: Ní thacófar leis an leagan Pirtch atá in úsáid faoi láthair ar do fhreastalaí i gceann 3 mhí. B'fhéidir gur mhaith leat nuashonrú chuig brainse níos nuaí roimh an am.
+      subject: Críochnaíonn an tacaíocht do Pirtch %{branch} ar %{instance} i gceann 3 mhí.
     end_of_support_two_weeks_warning:
-      body: Ní thacófar leis an leagan Mastodon atá in úsáid faoi láthair ar do fhreastalaí i gceann coicíse. Molaimid duit nuashonrú a dhéanamh ar bhrainse níos nuaí roimh an am.
-      subject: Críochnaíonn an tacaíocht do Mastodon %{branch} ar %{instance} i gceann coicíse.
+      body: Ní thacófar leis an leagan Pirtch atá in úsáid faoi láthair ar do fhreastalaí i gceann coicíse. Molaimid duit nuashonrú a dhéanamh ar bhrainse níos nuaí roimh an am.
+      subject: Críochnaíonn an tacaíocht do Pirtch %{branch} ar %{instance} i gceann coicíse.
     new_appeal:
       actions:
         delete_statuses: a gcuid postálacha a scrios
@@ -1659,8 +1659,8 @@ ga:
       next_steps: Is féidir leat an t-achomharc a cheadú chun an cinneadh modhnóireachta a chealú, nó neamhaird a dhéanamh air.
       subject: Tá %{username} ag achomharc in aghaidh cinneadh modhnóireachta ar %{instance}
     new_critical_software_updates:
-      body: Tá leaganacha criticiúla nua de Mastodon eisithe, b'fhéidir gur mhaith leat a nuashonrú chomh luath agus is féidir!
-      subject: Tá nuashonruithe Critical Mastodon ar fáil do %{instance}!
+      body: Tá leaganacha criticiúla nua de Pirtch eisithe, b'fhéidir gur mhaith leat a nuashonrú chomh luath agus is féidir!
+      subject: Tá nuashonruithe Critical Pirtch ar fáil do %{instance}!
     new_moderation_suggestions:
       body: Tá moltaí nua foilsithe ag na liostaí modhnóireachta a bhfuil do fhreastalaí liostáilte iontu.
       subject: Moltaí nua maidir le modhnóireacht ar fáil ar %{instance}!
@@ -1675,8 +1675,8 @@ ga:
       body_remote: Thuairiscigh duine éigin ó %{domain} %{target}
       subject: Tuairisc nua do %{instance} (#%{id})
     new_software_updates:
-      body: Tá leaganacha nua Mastodon eisithe, b'fhéidir gur mhaith leat a nuashonrú!
-      subject: Tá leaganacha nua Mastodon ar fáil do %{instance}!
+      body: Tá leaganacha nua Pirtch eisithe, b'fhéidir gur mhaith leat a nuashonrú!
+      subject: Tá leaganacha nua Pirtch ar fáil do %{instance}!
     new_trends:
       body: 'Is gá na míreanna seo a leanas a athbhreithniú sular féidir iad a thaispeáint go poiblí:'
       new_trending_links:
@@ -1701,7 +1701,7 @@ ga:
       <strong>Leid:</strong> Beag beann ar shocruithe, <kbd>Shift</kbd> +
       <kbd>Cliceáil</kbd> ar an deilbhín %{icon} Tabharfaidh an deilbhín borradh láithreach.
     localization:
-      body: Oibrithe deonacha a dhéanann aistriúchán Mastodon.
+      body: Oibrithe deonacha a dhéanann aistriúchán Pirtch.
       guide_link: https://crowdin.com/project/mastodon
       guide_link_text: Is féidir le gach duine cur leis.
     sensitive_content: Ábhar íogair
@@ -1739,9 +1739,9 @@ ga:
     delete_account: Scrios cuntas
     delete_account_html: Más mian leat do chuntas a scriosadh, is féidir leat <a href="%{path}">leanúint ar aghaidh anseo</a>. Iarrfar ort deimhniú.
     description:
-      prefix_invited_by_user: Tugann @%{name} cuireadh duit páirt a ghlacadh sa fhreastalaí seo de Mastodon!
-      prefix_sign_up: Cláraigh ar Mastodon inniu!
-      suffix: Le cuntas, beidh tú in ann daoine a leanúint, nuashonruithe a phostáil agus teachtaireachtaí a mhalartú le húsáideoirí ó aon fhreastalaí Mastodon agus níos mó!
+      prefix_invited_by_user: Tugann @%{name} cuireadh duit páirt a ghlacadh sa fhreastalaí seo de Pirtch!
+      prefix_sign_up: Cláraigh ar Pirtch inniu!
+      suffix: Le cuntas, beidh tú in ann daoine a leanúint, nuashonruithe a phostáil agus teachtaireachtaí a mhalartú le húsáideoirí ó aon fhreastalaí Pirtch agus níos mó!
     didnt_get_confirmation: Nach bhfuair tú nasc deimhnithe?
     dont_have_your_security_key: Nach bhfuil d'eochair shlándála agat?
     forgot_password: Ar rinne tú dearmad ar do Phásfhocail?
@@ -1781,8 +1781,8 @@ ga:
     setup:
       correct_email: Seoladh ceart
       email_below_hint_html: Seiceáil d'fhillteán turscair, nó iarr ceann eile. Is féidir leat do sheoladh ríomhphoist a cheartú má tá sé mícheart.
-      email_settings_hint_html: Cliceáil ar an nasc a sheolamar chuig %{email} chun tús a chur le Mastodon a úsáid. Beidh muid ag fanacht ar dheis anseo.
-      email_settings_hint_wait_html: Tá d’iarratas á mheas. Ba cheart go bhfaighfeá ríomhphost go luath ag %{email}. Nuair a gheobhaidh tú é, cliceáil an nasc chun tús a chur le húsáid Mastodon. Fanfaimid anseo.
+      email_settings_hint_html: Cliceáil ar an nasc a sheolamar chuig %{email} chun tús a chur le Pirtch a úsáid. Beidh muid ag fanacht ar dheis anseo.
+      email_settings_hint_wait_html: Tá d’iarratas á mheas. Ba cheart go bhfaighfeá ríomhphost go luath ag %{email}. Nuair a gheobhaidh tú é, cliceáil an nasc chun tús a chur le húsáid Pirtch. Fanfaimid anseo.
       link_not_received: Nach bhfuair tú nasc?
       new_confirmation_instructions_sent: Gheobhaidh tú ríomhphost nua leis an nasc deimhnithe i gceann cúpla bomaite!
       title: Seiceáil do bhosca isteach
@@ -1794,7 +1794,7 @@ ga:
       title: Logáil isteach go %{domain}
     sign_up:
       manual_review: Téann clárúcháin ar %{domain} trí athbhreithniú láimhe ag ár modhnóirí. Chun cabhrú linn do chlárúchán a phróiseáil, scríobh beagán fút féin agus cén fáth a bhfuil cuntas uait ar %{domain}.
-      preamble: Agus cuntas agat ar an bhfreastalaí Mastodon seo, beidh tú in ann aon duine eile ar an bhfealsúnacht a leanúint, is cuma cá bhfuil a gcuntas á óstáil.
+      preamble: Agus cuntas agat ar an bhfreastalaí Pirtch seo, beidh tú in ann aon duine eile ar an bhfealsúnacht a leanúint, is cuma cá bhfuil a gcuntas á óstáil.
       title: Déanaimis tú a shocrú ar %{domain}.
     status:
       account_status: Stádas cuntais
@@ -1810,7 +1810,7 @@ ga:
     user_privacy_agreement_html: Léigh mé agus aontaím leis an <a href="%{privacy_policy_path}" target="_blank">polasaí príobháideachais</a>
   author_attribution:
     example_title: Téacs samplach
-    hint_html: An bhfuil tú ag scríobh altanna nuachta nó blag lasmuigh de Mastodon? Rialú conas a gheobhaidh tú creidmheas nuair a roinntear iad ar Mastodon.
+    hint_html: An bhfuil tú ag scríobh altanna nuachta nó blag lasmuigh de Pirtch? Rialú conas a gheobhaidh tú creidmheas nuair a roinntear iad ar Pirtch.
     instructions: 'Cinntigh go bhfuil an cód seo i HTML d''alt:'
     more_from_html: Tuilleadh ó %{name}
     s_blog: Blag %{name}
@@ -1918,9 +1918,9 @@ ga:
       subject: Deimhnigh do sheoladh ríomhphoist
       title: Nuashonruithe ríomhphoist a fháil ó %{name}?
     notification:
-      create_account: Cruthaigh cuntas Mastodon
+      create_account: Cruthaigh cuntas Pirtch
       footer:
-        privacy_html: Seoltar ríomhphoist ó %{domain}, freastalaí atá faoi thiomáint ag Mastodon. Chun tuiscint a fháil ar an gcaoi a bpróiseálann an freastalaí seo do shonraí pearsanta, féach ar an <a href="%{privacy_policy_path}">Polasaí Príobháideachais</a>.
+        privacy_html: Seoltar ríomhphoist ó %{domain}, freastalaí atá faoi thiomáint ag Pirtch. Chun tuiscint a fháil ar an gcaoi a bpróiseálann an freastalaí seo do shonraí pearsanta, féach ar an <a href="%{privacy_policy_path}">Polasaí Príobháideachais</a>.
         reason_for_email_html: Tá an ríomhphost seo á fháil agat mar gur roghnaigh tú nuashonruithe ríomhphoist a fháil ó %{name}. Nach mian leat na ríomhphoist seo a fháil? <a href="%{unsubscribe_path}">Díliostáil</a>
       interact_with_this_post:
         few: Idirghníomhaigh leis na poist seo agus faigh amach tuilleadh.
@@ -1966,7 +1966,7 @@ ga:
       title: Níl an leathanach seo ceart
     '503': Níorbh fhéidir an leathanach a sheirbheáil mar gheall ar theip shealadach ar an bhfreastalaí.
     go_home: Téigh abhaile
-    noscript_html: Chun feidhmchlár gréasáin Mastodon a úsáid, cumasaigh JavaScript le do thoil. Nó, bain triail as ceann de na <a href="%{apps_path}">aipeanna dúchasacha</a> do Mastodon do d'ardán.
+    noscript_html: Chun feidhmchlár gréasáin Pirtch a úsáid, cumasaigh JavaScript le do thoil. Nó, bain triail as ceann de na <a href="%{apps_path}">aipeanna dúchasacha</a> do Pirtch do d'ardán.
   existing_username_validator:
     not_found: níorbh fhéidir úsáideoir áitiúil a aimsiú leis an ainm úsáideora sin
     not_found_multiple: níorbh fhéidir %{usernames} a aimsiú
@@ -2329,10 +2329,10 @@ ga:
     collection_update:
       title_html: Nuashonraigh %{name} bailiúchán ina bhfuil tú
     generic:
-      sign_in: Sínigh isteach ar an app gréasáin Mastodon
-      summary_html: Tá tú ar aip nach dtacaíonn leis an leagan is déanaí de Mastodon. %{link} le haghaidh feidhmiúlacht iomlán.
+      sign_in: Sínigh isteach ar an app gréasáin Pirtch
+      summary_html: Tá tú ar aip nach dtacaíonn leis an leagan is déanaí de Pirtch. %{link} le haghaidh feidhmiúlacht iomlán.
     moderation_warning:
-      summary_html: Tá tú ar aip nach dtacaíonn leis an leagan is déanaí de Mastodon. %{link}.
+      summary_html: Tá tú ar aip nach dtacaíonn leis an leagan is déanaí de Pirtch. %{link}.
       title: Tá rabhadh modhnóireachta faighte agat.
     severed_relationships:
       summary_html: Chuir riarthóir ó %{from} %{target} ar fionraí, rud a chiallaíonn nach féidir leat nuashonruithe a fháil uathu nó idirghníomhú leo a thuilleadh. %{link} chun liosta de na gaolta caillte a fháil.
@@ -2433,15 +2433,15 @@ ga:
     public_timelines: Amlínte poiblí
   privacy:
     email_subscriptions: Seol poist trí ríomhphost
-    email_subscriptions_hint_html: Cuir foirm chlárúcháin ríomhphoist le do phróifíl a thaispeánfar d’úsáideoirí atá logáilte amach. Nuair a chuireann cuairteoirí a seoladh ríomhphoist isteach agus a roghnaíonn siad isteach, seolfaidh Mastodon nuashonruithe ríomhphoist chugat le haghaidh do phoist phoiblí.
-    hint_html: "<strong>Saincheap conas is mian leat do phróifíl agus do phostálacha a fháil.</strong> Is féidir le gnéithe éagsúla i Mastodon cabhrú leat teacht ar lucht féachana níos leithne nuair atá tú cumasaithe. Tóg nóiméad chun athbhreithniú a dhéanamh ar na socruithe seo chun a chinntiú go n-oireann siad do do chás úsáide."
+    email_subscriptions_hint_html: Cuir foirm chlárúcháin ríomhphoist le do phróifíl a thaispeánfar d’úsáideoirí atá logáilte amach. Nuair a chuireann cuairteoirí a seoladh ríomhphoist isteach agus a roghnaíonn siad isteach, seolfaidh Pirtch nuashonruithe ríomhphoist chugat le haghaidh do phoist phoiblí.
+    hint_html: "<strong>Saincheap conas is mian leat do phróifíl agus do phostálacha a fháil.</strong> Is féidir le gnéithe éagsúla i Pirtch cabhrú leat teacht ar lucht féachana níos leithne nuair atá tú cumasaithe. Tóg nóiméad chun athbhreithniú a dhéanamh ar na socruithe seo chun a chinntiú go n-oireann siad do do chás úsáide."
     privacy: Príobháideacht
     privacy_hint_html: Rialú ar an méid is mian leat a nochtadh ar mhaithe le daoine eile. Aimsíonn daoine próifílí suimiúla agus aipeanna fionnuara trí na haipeanna seo a leanas a bhrabhsáil agus a fheiceáil cé na haipeanna a bpostálann siad, ach b’fhéidir gurbh fhearr leat é a choinneáil faoi cheilt.
     reach: Shroich
     reach_hint_html: Smacht a fháil ar cé acu is mian leat a fháil amach agus daoine nua a leanúint. Ar mhaith leat do phostálacha a thaispeáint ar an scáileán Explore? Ar mhaith leat go bhfeicfeadh daoine eile tú sna moltaí a leanann siad? Ar mhaith leat glacadh le gach leantóir nua go huathoibríoch, nó smacht gráinneach a bheith agat ar gach leantóir?
     relays_hint_html: Ina theannta sin, is féidir leat roghnú páirt a ghlacadh i sealaí réamhchumraithe a scaipeann do phoist phoiblí chuig lucht féachana atá níos leithne fós ar fud an fhediverse.
     search: Cuardach
-    search_hint_html: Rialú conas ba mhaith leat a fháil. Ar mhaith leat go bhfaighidh daoine tú tríd an rud a chuir tú suas go poiblí faoi? Ar mhaith leat go bhfaighidh daoine lasmuigh de Mastodon do phróifíl agus iad ag cuardach an ghréasáin? Tabhair faoi deara le do thoil nach féidir eisiamh iomlán ó gach inneall cuardaigh a chinntiú mar fhaisnéis don phobal.
+    search_hint_html: Rialú conas ba mhaith leat a fháil. Ar mhaith leat go bhfaighidh daoine tú tríd an rud a chuir tú suas go poiblí faoi? Ar mhaith leat go bhfaighidh daoine lasmuigh de Pirtch do phróifíl agus iad ag cuardach an ghréasáin? Tabhair faoi deara le do thoil nach féidir eisiamh iomlán ó gach inneall cuardaigh a chinntiú mar fhaisnéis don phobal.
     title: Príobháideacht agus teacht
     view_relays: Bainistigh do athsheachadáin
   privacy_policy:
@@ -2532,7 +2532,7 @@ ga:
     current_session: Seisiún reatha
     date: Dáta
     description: "%{browser} ar %{platform}"
-    explanation: Seo iad na brabhsálaithe gréasáin atá logáilte isteach i do chuntas Mastodon faoi láthair.
+    explanation: Seo iad na brabhsálaithe gréasáin atá logáilte isteach i do chuntas Pirtch faoi láthair.
     ip: IP
     platforms:
       adobe_air: Adobe Air
@@ -2558,7 +2558,7 @@ ga:
     aliases: Ailiasanna cuntais
     appearance: Cuma
     authorized_apps: Aipeanna údaraithe
-    back: Ar ais go Mastodon
+    back: Ar ais go Pirtch
     development: Forbairt
     edit_profile: Cuir an phróifíl in eagar
     export: Easpórtáil
@@ -2644,9 +2644,9 @@ ga:
       direct: Lua príobháideach
       private: Leantóirí amháin
       public: Poiblí
-      public_long: Aon duine ar Mastodon agus lasmuigh de
+      public_long: Aon duine ar Pirtch agus lasmuigh de
       unlisted: Pobal ciúin
-      unlisted_long: I bhfolach ó thorthaí cuardaigh Mastodon, treochtaí, agus amlínte poiblí
+      unlisted_long: I bhfolach ó thorthaí cuardaigh Pirtch, treochtaí, agus amlínte poiblí
   statuses_cleanup:
     enabled: Scrios seanphostálacha go huathoibríoch
     enabled_hint: Scriostar do phostálacha go huathoibríoch nuair a shroicheann siad tairseach aoise sonraithe, ach amháin má thagann siad le ceann de na heisceachtaí thíos
@@ -2697,7 +2697,7 @@ ga:
     review_link: Athbhreithnigh téarmaí seirbhíse
     title: Tá téarmaí seirbhíse %{domain} ag athrú
   themes:
-    default: Mastodon
+    default: Pirtch
   time:
     formats:
       default: "%b %d, %Y, %H:%M"
@@ -2723,7 +2723,7 @@ ga:
     recovery_codes_regenerated: D'éirigh le hathghiniúint cóid athshlánaithe
     recovery_instructions_html: Má chailleann tú rochtain ar do ghuthán riamh, is féidir leat ceann de na cóid athshlánaithe thíos a úsáid chun rochtain a fháil ar do chuntas arís. <strong>Coinnigh na cóid athshlánaithe slán</strong>. Mar shampla, is féidir leat iad a phriontáil agus iad a stóráil le doiciméid thábhachtacha eile.
     resume_app_authorization: Údarú iarratais atosú
-    role_requirement: Éilíonn %{domain} ort Fíordheimhniú Dhá Fhachtóir a shocrú sula bhféadfaidh tú Mastodon a úsáid.
+    role_requirement: Éilíonn %{domain} ort Fíordheimhniú Dhá Fhachtóir a shocrú sula bhféadfaidh tú Pirtch a úsáid.
     webauthn: Eochracha slándála
   unsubscriptions:
     create:
@@ -2732,7 +2732,7 @@ ga:
         confirmation_html: Ní bhfaighidh tú ríomhphoist ó %{name} a thuilleadh.
       title: Tá tú díliostáilte
       user:
-        confirmation_html: Ní bhfaighidh tú %{type} ó Mastodon ar %{domain} a thuilleadh.
+        confirmation_html: Ní bhfaighidh tú %{type} ó Pirtch ar %{domain} a thuilleadh.
     notification_emails:
       favourite: ríomhphoist fógra is fearr leat
       follow: lean ríomhphoist fógra
@@ -2745,7 +2745,7 @@ ga:
         confirmation_html: Ní bheidh ríomhphoist á bhfáil agat a thuilleadh nuair a fhoilseoidh an cuntas seo poist nua.
         title: Díliostáil ó %{name}?
       user:
-        confirmation_html: Scoirfidh tú de %{type} a fháil ó Mastodon ar %{domain}.
+        confirmation_html: Scoirfidh tú de %{type} a fháil ó Pirtch ar %{domain}.
         title: Díliostáil ó %{type}?
   user_mailer:
     announcement_published:
@@ -2764,7 +2764,7 @@ ga:
       subtitle: Diúltaíodh do d'achomharc.
       title: Diúltaíodh don achomharc
     backup_ready:
-      explanation: D'iarr tú cúltaca iomlán de do chuntas Mastodon.
+      explanation: D'iarr tú cúltaca iomlán de do chuntas Pirtch.
       extra: Tá sé réidh le híoslódáil anois!
       subject: Tá do chartlann réidh le híoslódáil
       title: Tógáil cartlainne
@@ -2833,7 +2833,7 @@ ga:
       apps_android_action: Faigh é ar Google Play
       apps_ios_action: Íoslódáil ar an App Store
       apps_step: Íoslódáil ár n-aipanna oifigiúla.
-      apps_title: Aipeanna Mastodon
+      apps_title: Aipeanna Pirtch
       checklist_subtitle: 'Cuirimis tús leat ar an teorainn shóisialta nua seo:'
       checklist_title: Seicliosta Fáilte
       edit_profile_action: Pearsanú
@@ -2841,16 +2841,16 @@ ga:
       edit_profile_title: Déan do phróifíl a phearsantú
       explanation: Seo roinnt leideanna chun tú a chur ar bun
       feature_action: Foghlaim níos mó
-      feature_audience: Soláthraíonn Mastodon deis uathúil duit do lucht féachana a bhainistiú gan fir lár. Ligeann Mastodon a imlonnaítear ar do bhonneagar féin duit leanúint agus leanúint ó aon fhreastalaí Mastodon eile ar líne agus níl sé faoi smacht aon duine ach mise.
+      feature_audience: Soláthraíonn Pirtch deis uathúil duit do lucht féachana a bhainistiú gan fir lár. Ligeann Pirtch a imlonnaítear ar do bhonneagar féin duit leanúint agus leanúint ó aon fhreastalaí Pirtch eile ar líne agus níl sé faoi smacht aon duine ach mise.
       feature_audience_title: Tóg do lucht féachana faoi rún
-      feature_control: Is fearr a fhios agat cad ba mhaith leat a fheiceáil ar do bheathú baile. Gan algartam nó fógraí chun do chuid ama a chur amú. Lean aon duine ar fud aon fhreastalaí Mastodon ó chuntas amháin agus faigh a gcuid post in ord croineolaíoch, agus déan do chúinne den idirlíon beagán níos mó cosúil leatsa.
+      feature_control: Is fearr a fhios agat cad ba mhaith leat a fheiceáil ar do bheathú baile. Gan algartam nó fógraí chun do chuid ama a chur amú. Lean aon duine ar fud aon fhreastalaí Pirtch ó chuntas amháin agus faigh a gcuid post in ord croineolaíoch, agus déan do chúinne den idirlíon beagán níos mó cosúil leatsa.
       feature_control_title: Coinnigh smacht ar d’amlíne féin
-      feature_creativity: Tacaíonn Mastodon le postálacha fuaime, físe agus pictiúr, tuairiscí inrochtaineachta, pobalbhreitheanna, rabhaidh inneachair, avatars beoite, emojis saincheaptha, rialú barr mionsamhlacha, agus níos mó, chun cabhrú leat tú féin a chur in iúl ar líne. Cibé an bhfuil do chuid ealaíne, do cheol nó do phodchraoladh á fhoilsiú agat, tá Mastodon ann duit.
+      feature_creativity: Tacaíonn Pirtch le postálacha fuaime, físe agus pictiúr, tuairiscí inrochtaineachta, pobalbhreitheanna, rabhaidh inneachair, avatars beoite, emojis saincheaptha, rialú barr mionsamhlacha, agus níos mó, chun cabhrú leat tú féin a chur in iúl ar líne. Cibé an bhfuil do chuid ealaíne, do cheol nó do phodchraoladh á fhoilsiú agat, tá Pirtch ann duit.
       feature_creativity_title: Cruthaitheacht gan sárú
-      feature_moderation: Cuireann Mastodon cinnteoireacht ar ais i do lámha. Cruthaíonn gach freastalaí a rialacha agus a rialacháin féin, a chuirtear i bhfeidhm go háitiúil agus nach bhfuil ó bharr anuas cosúil le meáin shóisialta chorparáideacha, rud a fhágann gurb é an ceann is solúbtha é chun freagairt do riachtanais grúpaí éagsúla daoine. Bí ar fhreastalaí leis na rialacha a n-aontaíonn tú leo, nó do chuid féin a óstáil.
+      feature_moderation: Cuireann Pirtch cinnteoireacht ar ais i do lámha. Cruthaíonn gach freastalaí a rialacha agus a rialacháin féin, a chuirtear i bhfeidhm go háitiúil agus nach bhfuil ó bharr anuas cosúil le meáin shóisialta chorparáideacha, rud a fhágann gurb é an ceann is solúbtha é chun freagairt do riachtanais grúpaí éagsúla daoine. Bí ar fhreastalaí leis na rialacha a n-aontaíonn tú leo, nó do chuid féin a óstáil.
       feature_moderation_title: Ag maolú ar an mbealach ar cheart dó a bheith
       follow_action: Lean
-      follow_step: Is éard atá i gceist le daoine suimiúla a leanúint ná Mastodon.
+      follow_step: Is éard atá i gceist le daoine suimiúla a leanúint ná Pirtch.
       follow_title: Cuir do chuid fotha baile in oiriúint duit féin
       follows_subtitle: Lean cuntais aitheanta
       follows_title: Cé a leanúint
@@ -2867,10 +2867,10 @@ ga:
       post_action: Cum
       post_step: Abair hello leis an domhan le téacs, grianghraif, físeáin, nó pobalbhreith.
       post_title: Déan do chéad phostáil
-      share_step: Cuir in iúl do do chairde conas tú a aimsiú ar Mastodon.
-      share_title: Roinn do phróifíl Mastodon
+      share_step: Cuir in iúl do do chairde conas tú a aimsiú ar Pirtch.
+      share_title: Roinn do phróifíl Pirtch
       sign_in_action: Sínigh isteach
-      subject: Fáilte go Mastodon
+      subject: Fáilte go Pirtch
       title: Fáilte ar bord, %{name}!
   users:
     follow_limit_reached: Ní féidir leat níos mó ná %{limit} duine a leanúint
@@ -2887,7 +2887,7 @@ ga:
   verification:
     extra_instructions_html: <strong>Leid:</strong> Is féidir an nasc ar do shuíomh Gréasáin a bheith dofheicthe. Is í an chuid thábhachtach ná <code>rel="me"</code> a chuireann cosc ​​ar phearsanú ar shuímh Ghréasáin a bhfuil inneachar a ghintear leis an úsáideoir. Is féidir leat fiú clib <code>nasc</code> a úsáid i gceanntásc an leathanaigh in ionad <code>a</code>, ach caithfidh an HTML a bheith inrochtana gan JavaScript a chur i gcrích.
     here_is_how: Seo é an chaoi
-    hint_html: "<strong>Is do chách é d'aitheantas a fhíorú ar Mastodon.</strong> Bunaithe ar chaighdeáin oscailte gréasáin, saor in aisce anois agus go deo. Níl uait ach láithreán gréasáin pearsanta a aithníonn daoine thú. Nuair a nascann tú leis an suíomh Gréasáin seo ó do phróifíl, seiceóimid go bhfuil nasc idir an suíomh Gréasáin agus do phróifíl agus taispeánfaimid táscaire amhairc air."
+    hint_html: "<strong>Is do chách é d'aitheantas a fhíorú ar Pirtch.</strong> Bunaithe ar chaighdeáin oscailte gréasáin, saor in aisce anois agus go deo. Níl uait ach láithreán gréasáin pearsanta a aithníonn daoine thú. Nuair a nascann tú leis an suíomh Gréasáin seo ó do phróifíl, seiceóimid go bhfuil nasc idir an suíomh Gréasáin agus do phróifíl agus taispeánfaimid táscaire amhairc air."
     instructions_html: Cóipeáil agus greamaigh an cód thíos isteach i HTML do shuíomh Gréasáin. Ansin cuir seoladh do shuíomh Gréasáin isteach i gceann de na réimsí breise ar do phróifíl ón gcluaisín "Cuir próifíl in eagar" agus sábháil athruithe.
     verification: Fíorú
     verified_links: Do naisc fhíoraithe
@@ -2910,5 +2910,5 @@ ga:
     not_supported: Ní thacaíonn an brabhsálaí seo le heochracha slándála
     registered_on: Cláraithe ar %{date}
   wrapstodon:
-    description: Féach conas a d'úsáid %{name} Mastodon i mbliana!
+    description: Féach conas a d'úsáid %{name} Pirtch i mbliana!
     title: Wrapstodon %{year} do %{name}

@@ -2,17 +2,17 @@ import { createRoot } from 'react-dom/client';
 
 import { Provider as ReduxProvider } from 'react-redux';
 
-import { importFetchedStatuses } from '@/mastodon/actions/importer';
-import { hydrateStore } from '@/mastodon/actions/store';
-import type { ApiAnnualReportResponse } from '@/mastodon/api/annual_report';
-import { FocusTargetProvider } from '@/mastodon/components/navigation_focus_target';
-import { Router } from '@/mastodon/components/router';
-import { WrapstodonSharedPage } from '@/mastodon/features/annual_report/shared_page';
-import { IntlProvider, loadLocale } from '@/mastodon/locales';
-import { loadPolyfills } from '@/mastodon/polyfills';
-import ready from '@/mastodon/ready';
-import { setReport } from '@/mastodon/reducers/slices/annual_report';
-import { store } from '@/mastodon/store';
+import { importFetchedStatuses } from '@/pirtch/actions/importer';
+import { hydrateStore } from '@/pirtch/actions/store';
+import type { ApiAnnualReportResponse } from '@/pirtch/api/annual_report';
+import { FocusTargetProvider } from '@/pirtch/components/navigation_focus_target';
+import { Router } from '@/pirtch/components/router';
+import { WrapstodonSharedPage } from '@/pirtch/features/annual_report/shared_page';
+import { IntlProvider, loadLocale } from '@/pirtch/locales';
+import { loadPolyfills } from '@/pirtch/polyfills';
+import ready from '@/pirtch/ready';
+import { setReport } from '@/pirtch/reducers/slices/annual_report';
+import { store } from '@/pirtch/store';
 
 function loaded() {
   const mountNode = document.getElementById('wrapstodon');

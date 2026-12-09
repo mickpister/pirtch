@@ -1,11 +1,11 @@
 ---
 de:
   about:
-    about_mastodon_html: 'Das soziale Netzwerk der Zukunft: Keine Werbung, keine Überwachung durch Unternehmen – dafür dezentral und mit Anstand! Behalte mit Mastodon die Kontrolle über deine Daten!'
+    about_pirtch_html: 'Das soziale Netzwerk der Zukunft: Keine Werbung, keine Überwachung durch Unternehmen – dafür dezentral und mit Anstand! Behalte mit Pirtch die Kontrolle über deine Daten!'
     contact_missing: Nicht festgelegt
     contact_unavailable: Nicht verfügbar
-    default_thumbnail_description: Zwei lächelnde Mastodonten, die wie Elefanten aussehen, werfen sich in einem Cartoon-Zeichenstil ein Papierflugzeug zu. Sie sind von einem hellblauen Himmel und anderen Planeten umgeben. Auf den Planeten befinden sich Bäume und weitere Mastodonten.
-    hosted_on: Mastodon, eingerichtet auf %{domain}
+    default_thumbnail_description: Zwei lächelnde Pirtchten, die wie Elefanten aussehen, werfen sich in einem Cartoon-Zeichenstil ein Papierflugzeug zu. Sie sind von einem hellblauen Himmel und anderen Planeten umgeben. Auf den Planeten befinden sich Bäume und weitere Pirtchten.
+    hosted_on: Pirtch, eingerichtet auf %{domain}
     title: Über
   accounts:
     api_errors:
@@ -620,8 +620,8 @@ de:
       disabled_msg: E-Mail-Abonnements wurden erfolgreich deaktiviert.
       index:
         disabled:
-          cannot_be_enabled: Die Administrator*innen deines Mastodon-Servers haben diese Funktion noch nicht aktiviert.
-          description: Diese Funktion ermöglicht bestimmten Konten, ein Widget zu ihrem Profil hinzuzufügen, damit Gäste ohne Mastodon-Konto deren Beiträge per E-Mail erhalten können.
+          cannot_be_enabled: Die Administrator*innen deines Pirtch-Servers haben diese Funktion noch nicht aktiviert.
+          description: Diese Funktion ermöglicht bestimmten Konten, ein Widget zu ihrem Profil hinzuzufügen, damit Gäste ohne Pirtch-Konto deren Beiträge per E-Mail erhalten können.
           get_started: Loslegen
         lead: Ermögliche Gästen, Beiträge von ausgewählten Konten dieses Servers per E-Mail zu abonnieren.
         title: E-Mail-Newsletter
@@ -1016,7 +1016,7 @@ de:
         moderation: Moderation
         special: Besonderheit
       delete: Entfernen
-      description_html: Mit <strong>Rollen</strong> kannst du die Funktionen und Bereiche von Mastodon anpassen, auf die deine Benutzer*innen zugreifen können.
+      description_html: Mit <strong>Rollen</strong> kannst du die Funktionen und Bereiche von Pirtch anpassen, auf die deine Benutzer*innen zugreifen können.
       edit: Rolle „%{name}“ bearbeiten
       everyone: Standard
       everyone_full_description_html: Das ist die <strong>Basis-Rolle</strong>, die für <strong>alle Benutzer*innen</strong> gilt – auch für diejenigen ohne zugewiesene Rolle. Alle anderen Rollen erben Berechtigungen davon.
@@ -1043,7 +1043,7 @@ de:
         manage_email_subscriptions: E-Mail-Abonnements
         manage_email_subscriptions_description: Konten mit dieser Berechtigung dürfen die Funktion für E-Mail-Newsletter verwenden
         manage_federation: Föderation
-        manage_federation_description: Domains anderer Mastodon-Server sperren/zulassen – und Zustellbarkeit kontrollieren
+        manage_federation_description: Domains anderer Pirtch-Server sperren/zulassen – und Zustellbarkeit kontrollieren
         manage_invites: Einladungen
         manage_invites_description: Einladungslinks durchsuchen und deaktivieren
         manage_reports: Meldungen
@@ -1125,7 +1125,7 @@ de:
               cluster_health_red_html: Elasticsearch-Cluster ist fehlerhaft (roter Status) – Suchfunktionen sind nicht verfügbar
               cluster_health_yellow_html: Elasticsearch-Cluster ist fehlerhaft (gelber Status) – du solltest den Grund dafür untersuchen
               index_mismatch_html: 'Elasticsearch-Index-Mappings sind veraltet. Bitte führe Folgendes aus: <code>tootctl search deploy --only=%{mismatched_indexes_str}</code>'
-              preset_html: Elasticsearch-Cluster besitzt mehr als einen Knoten, aber Mastodon ist nicht für die Verwendung dieser Knoten konfiguriert
+              preset_html: Elasticsearch-Cluster besitzt mehr als einen Knoten, aber Pirtch ist nicht für die Verwendung dieser Knoten konfiguriert
               preset_single_node_html: Elasticsearch-Cluster besitzt nur einen Knoten. <code>ES_PRESET</code> sollte auf <code>single_node_cluster</code> gesetzt werden
               reset_chewy_html: 'Elasticsearch-Systemindex ist aufgrund einer Einstellungsänderung veraltet. Bitte führe Folgendes zum Aktualisieren aus: <code>tootctl search deploy --reset-chewy</code>'
               running_check_html: Verbindung mit Elasticsearch konnte nicht hergestellt werden. Bitte prüfe, ob Elasticsearch läuft, oder deaktiviere die Volltextsuche
@@ -1172,13 +1172,13 @@ de:
           error:
             title: Fehler beim Prüfen auf Updates
           ok:
-            title: Mastodon ist auf dem neuesten Stand
+            title: Pirtch ist auf dem neuesten Stand
           pending:
             lead:
-              patch_html: Ein Mastodon-Update mit Fehlerbehebungen ist verfügbar
-              regular_html: Eine neue Mastodon-Version ist verfügbar
-              urgent_html: Ein wichtiges Sicherheitsupdate ist verfügbar – bitte aktualisiere Mastodon so schnell wie möglich
-            title: Mastodon aktualisieren
+              patch_html: Ein Pirtch-Update mit Fehlerbehebungen ist verfügbar
+              regular_html: Eine neue Pirtch-Version ist verfügbar
+              urgent_html: Ein wichtiges Sicherheitsupdate ist verfügbar – bitte aktualisiere Pirtch so schnell wie möglich
+            title: Pirtch aktualisieren
           running:
             title: Der Server überprüft gerade, ob ein Update verfügbar ist
           unprocessed:
@@ -1200,30 +1200,30 @@ de:
         rules_hint: Es gibt einen eigenen Bereich für Regeln, die deine Benutzer*innen einhalten müssen.
         title: Über
       allow_referrer_origin:
-        desc: Klicken Nutzer*innen auf Links zu externen Seiten, kann der Browser die Adresse deines Mastodon-Servers als Referrer (Verweis) übermitteln. Diese Option sollte deaktiviert werden, wenn Nutzer*innen dadurch eindeutig identifiziert würden – z. B. wenn es sich um einen privaten Mastodon-Server handelt.
-        title: Externen Seiten erlauben, diesen Mastodon-Server als Quelle zu sehen
+        desc: Klicken Nutzer*innen auf Links zu externen Seiten, kann der Browser die Adresse deines Pirtch-Servers als Referrer (Verweis) übermitteln. Diese Option sollte deaktiviert werden, wenn Nutzer*innen dadurch eindeutig identifiziert würden – z. B. wenn es sich um einen privaten Pirtch-Server handelt.
+        title: Externen Seiten erlauben, diesen Pirtch-Server als Quelle zu sehen
       appearance:
-        preamble: Passe das Webinterface von Mastodon an.
+        preamble: Passe das Webinterface von Pirtch an.
         title: Design
       branding:
-        preamble: Das Branding deines Servers unterscheidet ihn von anderen Servern im Netzwerk. Diese Informationen können in einer Vielzahl von Umgebungen angezeigt werden, z. B. im Webinterface von Mastodon, in nativen Anwendungen, in der Linkvorschau auf anderen Websites, in Messaging-Apps und so weiter. Aus diesem Grund ist es am besten, diese Informationen klar, kurz und prägnant zu halten.
+        preamble: Das Branding deines Servers unterscheidet ihn von anderen Servern im Netzwerk. Diese Informationen können in einer Vielzahl von Umgebungen angezeigt werden, z. B. im Webinterface von Pirtch, in nativen Anwendungen, in der Linkvorschau auf anderen Websites, in Messaging-Apps und so weiter. Aus diesem Grund ist es am besten, diese Informationen klar, kurz und prägnant zu halten.
         title: Branding
       captcha_enabled:
         desc_html: Dies beruht auf externen Skripten von hCaptcha, die ein Sicherheits- und Datenschutzproblem darstellen könnten. Darüber hinaus <strong>kann das den Registrierungsprozess für manche Menschen (insbesondere für Menschen mit Behinderung) erheblich erschweren</strong>. Aus diesen Gründen solltest du alternative Maßnahmen in Betracht ziehen, z. B. eine Registrierung basierend auf einer Einladung oder auf Genehmigungen.
         title: Neue Nutzer*innen müssen ein CAPTCHA lösen, um das Konto zu bestätigen
       content_retention:
         danger_zone: Gefahrenzone
-        preamble: Lege fest, wie lange Inhalte von Nutzer*innen auf deinem Mastodon-Server gespeichert bleiben.
+        preamble: Lege fest, wie lange Inhalte von Nutzer*innen auf deinem Pirtch-Server gespeichert bleiben.
         title: Cache & Archive
       crawlers:
-        preamble: Bestimme, wie (artige) Bots (z. B. Suchmaschinen-Crawler) mit deinem Mastodon-Server interagieren dürfen. Böswillige Bots können diese Einstellungen ignorieren und sollten auf Netzwerkebene blockiert werden.
+        preamble: Bestimme, wie (artige) Bots (z. B. Suchmaschinen-Crawler) mit deinem Pirtch-Server interagieren dürfen. Böswillige Bots können diese Einstellungen ignorieren und sollten auf Netzwerkebene blockiert werden.
         title: Crawler-Einstellungen
       default_noindex:
         desc_html: Betrifft alle Profile, die diese Einstellung bei sich nicht geändert haben
         title: Profile standardmäßig von der Suchmaschinen-Indizierung ausnehmen
       discovery:
         follow_recommendations: Follower-Empfehlungen
-        preamble: Interessante Inhalte sichtbar zu machen, ist entscheidend, um neue Nutzer*innen, die möglicherweise noch niemanden auf Mastodon kennen, zu gewinnen. Überprüfe, wie die einzelnen Suchfunktionen auf deinem Server funktionieren.
+        preamble: Interessante Inhalte sichtbar zu machen, ist entscheidend, um neue Nutzer*innen, die möglicherweise noch niemanden auf Pirtch kennen, zu gewinnen. Überprüfe, wie die einzelnen Suchfunktionen auf deinem Server funktionieren.
         profile_directory: Profilverzeichnis
         public_timelines: Öffentliche Timeline
         title: Entdecken
@@ -1239,7 +1239,7 @@ de:
           description: Erlaubt die Aufnahme deines Servers in öffentlichen Verzeichnissen (wie z. B. unter https://joinmastodon.org/servers).
           title: Diesen Server in Serververzeichnissen aufnehmen
         opt_in_server_recommendation:
-          description: Ermöglicht, dass dieser Server bei Registrierungen in Apps (wie den offiziellen Mastodon-Apps) empfohlen wird.
+          description: Ermöglicht, dass dieser Server bei Registrierungen in Apps (wie den offiziellen Pirtch-Apps) empfohlen wird.
           title: Diesen Server in Serverempfehlungen aufnehmen
         preamble: Lege fest, wie viele Informationen über deinen Server mit anderen Diensten und Servern geteilt werden – und bestimme so, wie gut sich die Inhalte deines Servers verbreiten dürfen.
         privacy: Datenschutz
@@ -1287,7 +1287,7 @@ de:
     skip_to_content: Zum Inhalt wechseln
     software_updates:
       critical_update: Kritisch — bitte zügig aktualisieren
-      description: Es wird empfohlen, deine Mastodon-Installation auf dem aktuellen Stand zu halten, um von den neuesten Fehlerkorrekturen und Funktionen zu profitieren. Darüber hinaus ist es wichtig, Mastodon zeitnah zu aktualisieren, um Sicherheitslücken zu schließen. Aus diesen Gründen prüft Mastodon alle 30 Minuten auf Updates und du wirst deinen Einstellungen entsprechend per E-Mail informiert.
+      description: Es wird empfohlen, deine Pirtch-Installation auf dem aktuellen Stand zu halten, um von den neuesten Fehlerkorrekturen und Funktionen zu profitieren. Darüber hinaus ist es wichtig, Pirtch zeitnah zu aktualisieren, um Sicherheitslücken zu schließen. Aus diesen Gründen prüft Pirtch alle 30 Minuten auf Updates und du wirst deinen Einstellungen entsprechend per E-Mail informiert.
       documentation_link: Mehr erfahren
       nearing_eol: Der aktuelle Branch wird ab dem %{date} nicht mehr unterstützt. Bitte ziehe eine Aktualisierung in Erwägung.
       release_notes: Versionshinweise
@@ -1508,7 +1508,7 @@ de:
     webhooks:
       add_new: Endpunkt hinzufügen
       delete: Löschen
-      description_html: Ein <strong>Webhook</strong> ermöglicht Mastodon, <strong>Echtzeitbenachrichtigungen</strong> über ausgewählte Ereignisse an deine eigene Anwendung zu senden, damit deine Anwendung <strong>automatisch Reaktionen auslösen kann</strong>.
+      description_html: Ein <strong>Webhook</strong> ermöglicht Pirtch, <strong>Echtzeitbenachrichtigungen</strong> über ausgewählte Ereignisse an deine eigene Anwendung zu senden, damit deine Anwendung <strong>automatisch Reaktionen auslösen kann</strong>.
       disable: Deaktivieren
       disabled: Deaktiviert
       edit: Endpunkt bearbeiten
@@ -1530,14 +1530,14 @@ de:
       body: Aufgrund fehlender Aktivität von Moderator*innen müssen neue Registrierungen auf %{instance} jetzt manuell genehmigt werden. Dies wurde automatisch umgestellt, damit %{instance} nicht als Plattform für Böswillige missbraucht werden kann. Du kannst jederzeit auf uneingeschränkte Registrierungen zurückwechseln.
       subject: Registrierungen auf %{instance} müssen ab jetzt manuell genehmigt werden (automatisch umgestellt)
     end_of_support_out_of_support_warning:
-      body: Die derzeitige Mastodon-Version wird nicht mehr unterstützt. Bitte führe so bald wie möglich eine Aktualisierung durch!
-      subject: Mastodon %{branch} auf %{instance} wird nicht länger unterstützt!
+      body: Die derzeitige Pirtch-Version wird nicht mehr unterstützt. Bitte führe so bald wie möglich eine Aktualisierung durch!
+      subject: Pirtch %{branch} auf %{instance} wird nicht länger unterstützt!
     end_of_support_three_months_warning:
-      body: Die derzeitige Mastodon-Version wird in 3 Monaten nicht mehr unterstützt. Bitte führe so bald wie möglich eine Aktualisierung auf einen neueren Branch durch.
-      subject: Mastodon %{branch} auf %{instance} wird in 3 Monaten nicht mehr unterstützt.
+      body: Die derzeitige Pirtch-Version wird in 3 Monaten nicht mehr unterstützt. Bitte führe so bald wie möglich eine Aktualisierung auf einen neueren Branch durch.
+      subject: Pirtch %{branch} auf %{instance} wird in 3 Monaten nicht mehr unterstützt.
     end_of_support_two_weeks_warning:
-      body: Die derzeitige Mastodon-Version wird in 2 Wochen nicht mehr unterstützt. Bitte führe so bald wie möglich eine Aktualisierung auf einen neueren Branch durch.
-      subject: Mastodon %{branch} auf %{instance} wird in 2 Wochen nicht mehr unterstützt.
+      body: Die derzeitige Pirtch-Version wird in 2 Wochen nicht mehr unterstützt. Bitte führe so bald wie möglich eine Aktualisierung auf einen neueren Branch durch.
+      subject: Pirtch %{branch} auf %{instance} wird in 2 Wochen nicht mehr unterstützt.
     new_appeal:
       actions:
         delete_statuses: das Löschen der Beiträge
@@ -1551,8 +1551,8 @@ de:
       next_steps: Du kannst dem Einspruch zustimmen, um die Moderationsentscheidung rückgängig zu machen, oder ihn ignorieren.
       subject: "%{username} hat Einspruch gegen eine Moderationsentscheidung auf %{instance} erhoben"
     new_critical_software_updates:
-      body: ein neues Sicherheitsupdate wurde veröffentlicht. Du solltest Mastodon so schnell wie möglich aktualisieren!
-      subject: Kritische Mastodon-Updates sind für %{instance} verfügbar!
+      body: ein neues Sicherheitsupdate wurde veröffentlicht. Du solltest Pirtch so schnell wie möglich aktualisieren!
+      subject: Kritische Pirtch-Updates sind für %{instance} verfügbar!
     new_moderation_suggestions:
       body: Es gibt neue Vorschläge aus deinen abonnierten Listen.
       subject: Neue Moderationsvorschläge auf %{instance} verfügbar!
@@ -1567,8 +1567,8 @@ de:
       body_remote: Jemand von %{domain} hat %{target} gemeldet
       subject: Neue Meldung auf %{instance} (Nr. %{id})
     new_software_updates:
-      body: Neue Mastodon-Versionen wurden veröffentlicht – du solltest aktualisieren!
-      subject: Neue Mastodon-Versionen sind für %{instance} verfügbar!
+      body: Neue Pirtch-Versionen wurden veröffentlicht – du solltest aktualisieren!
+      subject: Neue Pirtch-Versionen sind für %{instance} verfügbar!
     new_trends:
       body: 'Die folgenden Einträge müssen überprüft werden, bevor sie öffentlich angezeigt werden können:'
       new_trending_links:
@@ -1591,7 +1591,7 @@ de:
     boosting_preferences: Teilen
     boosting_preferences_info_html: "<strong>Tipp:</strong> <kbd>Umschalttaste</kbd> + <kbd>Klick</kbd> beim Teilen-Symbol %{icon} wird den Beitrag immer sofort teilen."
     localization:
-      body: Mastodon wird von Freiwilligen übersetzt.
+      body: Pirtch wird von Freiwilligen übersetzt.
       guide_link: https://de.crowdin.com/project/mastodon/de
       guide_link_text: Alle können mitmachen und etwas dazu beitragen.
     sensitive_content: Inhaltswarnung
@@ -1629,9 +1629,9 @@ de:
     delete_account: Konto löschen
     delete_account_html: Falls du dein Konto endgültig löschen möchtest, kannst du das <a href="%{path}">hier vornehmen</a>. Du musst dies zusätzlich bestätigen.
     description:
-      prefix_invited_by_user: "@%{name} lädt dich ein, diesem Mastodon-Server beizutreten!"
-      prefix_sign_up: Registriere dich noch heute bei Mastodon!
-      suffix: Mit einem Konto kannst du Profilen folgen, neue Beiträge veröffentlichen, Nachrichten mit Personen von jedem Mastodon-Server austauschen und vieles mehr!
+      prefix_invited_by_user: "@%{name} lädt dich ein, diesem Pirtch-Server beizutreten!"
+      prefix_sign_up: Registriere dich noch heute bei Pirtch!
+      suffix: Mit einem Konto kannst du Profilen folgen, neue Beiträge veröffentlichen, Nachrichten mit Personen von jedem Pirtch-Server austauschen und vieles mehr!
     didnt_get_confirmation: Keinen Bestätigungslink erhalten?
     dont_have_your_security_key: Du hast keinen Sicherheitsschlüssel?
     forgot_password: Passwort vergessen?
@@ -1671,8 +1671,8 @@ de:
     setup:
       correct_email: Korrekte E-Mail-Adresse
       email_below_hint_html: Überprüfe deinen Spam-/Junk-Ordner oder lass dir den Bestätigungslink erneut zusenden. Falls du die vorherige E-Mail-Adresse falsch eingegeben hast, kannst du sie hier korrigieren.
-      email_settings_hint_html: Klicke auf den Link, den wir dir an %{email} geschickt haben, um mit Mastodon zu starten. Wir warten hier solange auf dich.
-      email_settings_hint_wait_html: Deine Bewerbung wird geprüft. Sobald sie angenommen wurde, wird eine E-Mail mit einem Bestätigungslink an %{email} geschickt. Klicke anschließend auf den Link, um mit Mastodon loszulegen. Wir warten hier solange auf dich.
+      email_settings_hint_html: Klicke auf den Link, den wir dir an %{email} geschickt haben, um mit Pirtch zu starten. Wir warten hier solange auf dich.
+      email_settings_hint_wait_html: Deine Bewerbung wird geprüft. Sobald sie angenommen wurde, wird eine E-Mail mit einem Bestätigungslink an %{email} geschickt. Klicke anschließend auf den Link, um mit Pirtch loszulegen. Wir warten hier solange auf dich.
       link_not_received: Keinen Bestätigungslink erhalten?
       new_confirmation_instructions_sent: In wenigen Minuten wirst du eine neue E-Mail mit dem Bestätigungslink erhalten!
       title: Überprüfe dein E-Mail-Postfach
@@ -1680,11 +1680,11 @@ de:
       wrong_email: Falsche E-Mail-Adresse?
       wrong_email_below_hint_html: Kein Grund zur Sorge! Du kannst deine E-Mail-Adresse im unteren Eingabefeld korrigieren.
     sign_in:
-      preamble_html: Melde dich mit deinen Zugangsdaten für <strong>%{domain}</strong> an. Falls dein Konto auf einem anderen Mastodon-Server erstellt wurde, ist eine Anmeldung hier nicht möglich.
+      preamble_html: Melde dich mit deinen Zugangsdaten für <strong>%{domain}</strong> an. Falls dein Konto auf einem anderen Pirtch-Server erstellt wurde, ist eine Anmeldung hier nicht möglich.
       title: Bei %{domain} anmelden
     sign_up:
       manual_review: Registrierungen für den Server %{domain} werden manuell durch unsere Moderator*innen überprüft. Um uns dabei zu unterstützen, schreibe etwas über dich und sage uns, weshalb du ein Konto auf %{domain} anlegen möchtest.
-      preamble: Mit einem Konto auf diesem Mastodon-Server kannst du jeder anderen Person im Fediverse folgen, unabhängig davon, wo ihr Konto registriert ist.
+      preamble: Mit einem Konto auf diesem Pirtch-Server kannst du jeder anderen Person im Fediverse folgen, unabhängig davon, wo ihr Konto registriert ist.
       title: Lass uns dein Konto auf %{domain} einrichten.
     status:
       account_status: Kontostatus
@@ -1700,7 +1700,7 @@ de:
     user_privacy_agreement_html: Ich habe die <a href="%{privacy_policy_path}" target="_blank">Datenschutzerklärung</a> gelesen und bin mit ihr einverstanden
   author_attribution:
     example_title: Beispieltitel
-    hint_html: Schreibst du außerhalb von Mastodon journalistische Artikel oder andere Texte, beispielsweise in einem Blog? Lege hier fest, wann auf dein Profil verwiesen werden soll, wenn Links zu deinen Werken auf Mastodon geteilt werden.
+    hint_html: Schreibst du außerhalb von Pirtch journalistische Artikel oder andere Texte, beispielsweise in einem Blog? Lege hier fest, wann auf dein Profil verwiesen werden soll, wenn Links zu deinen Werken auf Pirtch geteilt werden.
     instructions: 'Der nachfolgende Code muss im HTML-Header deines zu verlinkenden Textes stehen:'
     more_from_html: Mehr von %{name}
     s_blog: Blog von %{name}
@@ -1808,9 +1808,9 @@ de:
       subject: Bestätige deine E-Mail-Adresse
       title: E-Mail-Benachrichtigungen von %{name} erhalten?
     notification:
-      create_account: Mastodon-Konto erstellen
+      create_account: Pirtch-Konto erstellen
       footer:
-        privacy_html: E-Mails werden über %{domain}, einem Mastodon-Server, verschickt. Wie dieser Server deine personenbezogenen Daten verarbeitet, steht in der <a href="%{privacy_policy_path}">Datenschutzerklärung </a>.
+        privacy_html: E-Mails werden über %{domain}, einem Pirtch-Server, verschickt. Wie dieser Server deine personenbezogenen Daten verarbeitet, steht in der <a href="%{privacy_policy_path}">Datenschutzerklärung </a>.
         reason_for_email_html: Du hast diese E-Mail erhalten, weil du dich für Neuigkeiten von %{name} angemeldet hast. Kein Interesse mehr? <a href="%{unsubscribe_path}">Abmelden</a>
       interact_with_this_post:
         one: Reagiere jetzt auf diesen Beitrag – und entdecke weitere Beiträge wie diesen.
@@ -1853,7 +1853,7 @@ de:
       title: Diese Seite enthält einen Fehler
     '503': Die Seite konnte wegen eines temporären Serverfehlers nicht angezeigt werden.
     go_home: Zur Startseite
-    noscript_html: Bitte aktiviere JavaScript, um das Webinterface von Mastodon zu verwenden. Alternativ kannst du auch eine der <a href="%{apps_path}">nativen Apps</a> für Mastodon verwenden.
+    noscript_html: Bitte aktiviere JavaScript, um das Webinterface von Pirtch zu verwenden. Alternativ kannst du auch eine der <a href="%{apps_path}">nativen Apps</a> für Pirtch verwenden.
   existing_username_validator:
     not_found: kann kein lokales Konto mit diesem Profilnamen finden
     not_found_multiple: "%{usernames} konnten nicht gefunden werden"
@@ -2007,7 +2007,7 @@ de:
       muting_html:
         one: Du bist dabei, bis zu <strong>%{count} Konto</strong> aus <strong>%{filename} stummzuschalten</strong>.
         other: Du bist dabei, bis zu <strong>%{count} Konten</strong> aus <strong>%{filename} stummzuschalten</strong>.
-    preface: Daten, die du von einem Mastodon-Server exportiert hast, kannst du hierher importieren. Das betrifft beispielsweise die Listen von Profilen, denen du folgst oder die du blockiert hast.
+    preface: Daten, die du von einem Pirtch-Server exportiert hast, kannst du hierher importieren. Das betrifft beispielsweise die Listen von Profilen, denen du folgst oder die du blockiert hast.
     recent_imports: Zuletzt importiert
     states:
       finished: Fertig
@@ -2141,10 +2141,10 @@ de:
     collection_update:
       title_html: "%{name} aktualisierte eine Sammlung, in der du vorgestellt wirst"
     generic:
-      sign_in: Auf der Mastodon-Website anmelden
-      summary_html: Deine App unterstützt nicht die neueste Mastodon-Version. Rufe %{link} auf, um alle Funktionen nutzen zu können.
+      sign_in: Auf der Pirtch-Website anmelden
+      summary_html: Deine App unterstützt nicht die neueste Pirtch-Version. Rufe %{link} auf, um alle Funktionen nutzen zu können.
     moderation_warning:
-      summary_html: Deine App unterstützt nicht die neueste Mastodon-Version. %{link}.
+      summary_html: Deine App unterstützt nicht die neueste Pirtch-Version. %{link}.
       title: Die Moderator*innen haben dich verwarnt.
     severed_relationships:
       summary_html: Administrator*innen von %{from} haben den Zugriff auf den externen Server %{target} gesperrt. Das bedeutet, dass du keine Inhalte mehr von dort erhältst. Du kannst auch nicht mehr mit den Profilen dieses Servers interagieren. Rufe %{link} auf, um alle Profile, denen du folgtest und die dir folgten, einzusehen.
@@ -2246,14 +2246,14 @@ de:
     public_timelines: Öffentliche Timelines
   privacy:
     email_subscriptions: Sende Beiträge per E-Mail
-    email_subscriptions_hint_html: Füge deinem Profil ein E-Mail-Formular für nicht angemeldete Personen hinzu. Dadurch können sie von Mastodon E-Mails über deine neuen öffentlichen Beiträge erhalten.
-    hint_html: "<strong>Bestimme selbst, wie dein Profil und deine Beiträge gefunden werden sollen.</strong> Zahlreiche Mastodon-Funktionen können dir für eine größere Reichweite behilflich sein. Nimm dir einen Moment Zeit, um diese Einstellungen zu überprüfen."
+    email_subscriptions_hint_html: Füge deinem Profil ein E-Mail-Formular für nicht angemeldete Personen hinzu. Dadurch können sie von Pirtch E-Mails über deine neuen öffentlichen Beiträge erhalten.
+    hint_html: "<strong>Bestimme selbst, wie dein Profil und deine Beiträge gefunden werden sollen.</strong> Zahlreiche Pirtch-Funktionen können dir für eine größere Reichweite behilflich sein. Nimm dir einen Moment Zeit, um diese Einstellungen zu überprüfen."
     privacy: Datenschutz
     privacy_hint_html: Bestimme, wie viele Informationen du für andere preisgeben möchtest. Viele Menschen entdecken interessante Profile und coole Apps, indem sie die Follower anderer Profile durchstöbern und die Apps sehen, über die Beiträge veröffentlicht wurden – möglicherweise möchtest du diese Informationen ausblenden.
     reach: Reichweite
     reach_hint_html: Bestimme, ob Profile dich entdecken und dir folgen dürfen. Möchtest du, dass deine Beiträge unter „Entdecken“ erscheinen? Möchtest du, dass andere dich in ihren Follower-Empfehlungen sehen? Möchtest du alle neuen Follower automatisch akzeptieren oder jeden einzelnen genehmigen?
     search: Suche
-    search_hint_html: Bestimme, wie du entdeckt werden möchtest. Möchtest du, dass die Leute dich anhand deiner öffentlichen Beiträge finden können? Möchtest du, dass Menschen außerhalb von Mastodon dein Profil finden, wenn sie im Internet suchen? Bitte beachte, dass ein vollständiger Ausschluss aus allen Suchmaschinen für öffentlich zugängliche Informationen nicht garantiert werden kann.
+    search_hint_html: Bestimme, wie du entdeckt werden möchtest. Möchtest du, dass die Leute dich anhand deiner öffentlichen Beiträge finden können? Möchtest du, dass Menschen außerhalb von Pirtch dein Profil finden, wenn sie im Internet suchen? Bitte beachte, dass ein vollständiger Ausschluss aus allen Suchmaschinen für öffentlich zugängliche Informationen nicht garantiert werden kann.
     title: Datenschutz und Reichweite
   privacy_policy:
     title: Datenschutzerklärung
@@ -2332,7 +2332,7 @@ de:
     current_session: Aktuelle Sitzung
     date: Datum
     description: "%{browser} auf %{platform}"
-    explanation: Dies sind die Webbrowser, die derzeit mit deinem Mastodon-Konto verbunden sind.
+    explanation: Dies sind die Webbrowser, die derzeit mit deinem Pirtch-Konto verbunden sind.
     ip: IP-Adresse
     platforms:
       adobe_air: Adobe Air
@@ -2358,7 +2358,7 @@ de:
     aliases: Konto-Aliasse
     appearance: Design
     authorized_apps: Genehmigte Apps
-    back: Zurück zu Mastodon
+    back: Zurück zu Pirtch
     development: Entwicklung
     edit_profile: Profil bearbeiten
     export: Exportieren
@@ -2432,9 +2432,9 @@ de:
       direct: Private Erwähnung
       private: Nur Follower
       public: Öffentlich
-      public_long: Alle innerhalb und außerhalb von Mastodon
+      public_long: Alle innerhalb und außerhalb von Pirtch
       unlisted: Öffentlich (still)
-      unlisted_long: Wird nicht in den Suchergebnissen, Trends oder öffentlichen Timelines von Mastodon angezeigt
+      unlisted_long: Wird nicht in den Suchergebnissen, Trends oder öffentlichen Timelines von Pirtch angezeigt
   statuses_cleanup:
     enabled: Alte Beiträge automatisch entfernen
     enabled_hint: Löscht automatisch deine Beiträge, sobald sie die angegebene Altersgrenze erreicht haben, es sei denn, sie entsprechen einer der unten angegebenen Ausnahmen
@@ -2485,7 +2485,7 @@ de:
     review_link: Nutzungsbedingungen lesen
     title: Die Nutzungsbedingungen von %{domain} ändern sich
   themes:
-    default: Mastodon
+    default: Pirtch
   time:
     formats:
       default: "%d. %b %Y, %H:%M Uhr"
@@ -2511,7 +2511,7 @@ de:
     recovery_codes_regenerated: Wiederherstellungscodes erfolgreich neu erstellt
     recovery_instructions_html: Falls du jemals den Zugang zu deinem Smartphone verlierst, kannst du einen der unten aufgeführten Wiederherstellungscodes verwenden, um wieder Zugang zu deinem Konto zu erhalten. <strong>Bewahre die Wiederherstellungscodes sicher auf</strong>. Du kannst sie zum Beispiel ausdrucken und zusammen mit anderen wichtigen Dokumenten aufbewahren.
     resume_app_authorization: Autorisierung der App fortsetzen
-    role_requirement: "%{domain} verlangt das Einrichten einer Zwei-Faktor-Authentisierung, bevor du Mastodon verwenden kannst."
+    role_requirement: "%{domain} verlangt das Einrichten einer Zwei-Faktor-Authentisierung, bevor du Pirtch verwenden kannst."
     webauthn: Sicherheitsschlüssel
   unsubscriptions:
     create:
@@ -2520,7 +2520,7 @@ de:
         confirmation_html: Du erhältst keine E-Mails mehr von %{name}.
       title: Du wurdest abgemeldet
       user:
-        confirmation_html: Du erhältst von Mastodon zukünftig keine %{type} auf %{domain}.
+        confirmation_html: Du erhältst von Pirtch zukünftig keine %{type} auf %{domain}.
     notification_emails:
       favourite: E-Mail-Benachrichtigungen über neue Favoriten
       follow: E-Mail-Benachrichtigungen über neue Follower
@@ -2533,7 +2533,7 @@ de:
         confirmation_html: Du wirst bei neuen Beiträgen keine E-Mails mehr erhalten.
         title: "%{name} abbestellen?"
       user:
-        confirmation_html: Du wirst von Mastodon zukünftig keine %{type} auf %{domain} erhalten.
+        confirmation_html: Du wirst von Pirtch zukünftig keine %{type} auf %{domain} erhalten.
         title: "%{type} abbestellen?"
   user_mailer:
     announcement_published:
@@ -2552,7 +2552,7 @@ de:
       subtitle: Dein Einspruch wurde abgelehnt.
       title: Einspruch abgelehnt
     backup_ready:
-      explanation: Du hast eine vollständige Datensicherung deines Mastodon-Kontos angefordert.
+      explanation: Du hast eine vollständige Datensicherung deines Pirtch-Kontos angefordert.
       extra: Sie ist jetzt zum Herunterladen bereit!
       subject: Dein persönliches Archiv kann heruntergeladen werden
       title: Archiv-Download
@@ -2621,7 +2621,7 @@ de:
       apps_android_action: Bei Google Play (Android) herunterladen
       apps_ios_action: Im App Store (Apple) herunterladen
       apps_step: Lade unsere offiziellen Apps herunter.
-      apps_title: Mastodon-Apps
+      apps_title: Pirtch-Apps
       checklist_subtitle: 'Fangen wir an, diese neue soziale Dimension zu erkunden:'
       checklist_title: Willkommensleitfaden
       edit_profile_action: Personalisieren
@@ -2629,16 +2629,16 @@ de:
       edit_profile_title: Personalisiere dein Profil
       explanation: Hier sind ein paar Tipps für den Start
       feature_action: Mehr erfahren
-      feature_audience: Mastodon bietet dir eine einzigartige Möglichkeit, deine Reichweite ohne Mittelsperson zu verwalten. Auf deiner eigenen Infrastruktur bereitgestellt, ermöglicht Mastodon es dir, jedem anderen Mastodon-Server zu folgen und von jedem anderen Server aus gefolgt zu werden. Ebenso steht Mastodon unter deiner Kontrolle.
+      feature_audience: Pirtch bietet dir eine einzigartige Möglichkeit, deine Reichweite ohne Mittelsperson zu verwalten. Auf deiner eigenen Infrastruktur bereitgestellt, ermöglicht Pirtch es dir, jedem anderen Pirtch-Server zu folgen und von jedem anderen Server aus gefolgt zu werden. Ebenso steht Pirtch unter deiner Kontrolle.
       feature_audience_title: Baue deine Reichweite mit Vertrauen auf
-      feature_control: Du weißt am besten, was du auf deiner Startseite sehen möchtest. Keine Algorithmen oder Werbung, die deine Zeit verschwenden. Folge Nutzer*innen auf allen Mastodon-Servern von einem einzelnen Konto aus und empfange deren Beiträge in chronologischer Reihenfolge. Mache Mastodon zu deinem ganz persönlichen Fleckchen im Internet.
+      feature_control: Du weißt am besten, was du auf deiner Startseite sehen möchtest. Keine Algorithmen oder Werbung, die deine Zeit verschwenden. Folge Nutzer*innen auf allen Pirtch-Servern von einem einzelnen Konto aus und empfange deren Beiträge in chronologischer Reihenfolge. Mache Pirtch zu deinem ganz persönlichen Fleckchen im Internet.
       feature_control_title: Behalte die Kontrolle über deine eigene Timeline
-      feature_creativity: Mastodon unterstützt Audio-, Video- und Bildbeiträge, Beschreibungen, Umfragen, Inhaltswarnungen, animierte Avatare, benutzerdefinierte Emojis, das Zuschneiden von Vorschaubildern und vieles mehr, um dir zu helfen, dich online zu entfalten. Egal, ob du deine Kunst, deine Musik oder deinen Podcast veröffentlichst – Mastodon ist für dich da.
+      feature_creativity: Pirtch unterstützt Audio-, Video- und Bildbeiträge, Beschreibungen, Umfragen, Inhaltswarnungen, animierte Avatare, benutzerdefinierte Emojis, das Zuschneiden von Vorschaubildern und vieles mehr, um dir zu helfen, dich online zu entfalten. Egal, ob du deine Kunst, deine Musik oder deinen Podcast veröffentlichst – Pirtch ist für dich da.
       feature_creativity_title: Einzigartige Kreativität
-      feature_moderation: Mastodon legt die Entscheidungskraft zurück in deine Hände. Jeder Server erstellt eigene Regeln und Vorschriften, die nur lokal, pro einzelnem Server durchgesetzt werden – und nicht von oben herab, wie es bei den kommerziellen sozialen Medien der Fall ist. Dadurch ist Mastodon viel anpassungsfähiger für verschiedene Gruppen von Menschen. Registriere dich bei einem Server, dessen Regeln du magst, oder hoste deinen eigenen Server.
+      feature_moderation: Pirtch legt die Entscheidungskraft zurück in deine Hände. Jeder Server erstellt eigene Regeln und Vorschriften, die nur lokal, pro einzelnem Server durchgesetzt werden – und nicht von oben herab, wie es bei den kommerziellen sozialen Medien der Fall ist. Dadurch ist Pirtch viel anpassungsfähiger für verschiedene Gruppen von Menschen. Registriere dich bei einem Server, dessen Regeln du magst, oder hoste deinen eigenen Server.
       feature_moderation_title: Moderation so, wie sie sein sollte
       follow_action: Folgen
-      follow_step: Interessanten Profilen zu folgen ist das, was Mastodon ausmacht.
+      follow_step: Interessanten Profilen zu folgen ist das, was Pirtch ausmacht.
       follow_title: Personalisiere deine Startseite
       follows_subtitle: Folge bekannten Profilen
       follows_title: Empfohlene Profile
@@ -2652,10 +2652,10 @@ de:
       post_action: Verfassen
       post_step: Begrüße die Welt mit Text, Fotos, Videos oder Umfragen.
       post_title: Erstelle deinen ersten Beitrag
-      share_step: Lass deine Freund*innen wissen, wie sie dich auf Mastodon finden können.
-      share_title: Teile dein Mastodon-Profil
+      share_step: Lass deine Freund*innen wissen, wie sie dich auf Pirtch finden können.
+      share_title: Teile dein Pirtch-Profil
       sign_in_action: Anmelden
-      subject: Willkommen bei Mastodon!
+      subject: Willkommen bei Pirtch!
       title: Willkommen an Bord, %{name}!
   users:
     follow_limit_reached: Du kannst nicht mehr als %{limit} Profilen folgen
@@ -2672,7 +2672,7 @@ de:
   verification:
     extra_instructions_html: <strong>Hinweis:</strong> Der Link auf deiner Website kann unsichtbar sein. Der wichtige Teil ist <code>rel="me"</code>. Du kannst auch den Tag <code>link</code> im <code>head</code> (statt <code>a</code> im <code>body</code>) verwenden, jedoch muss die Internetseite ohne JavaScript abrufbar sein.
     here_is_how: So funktioniert’s
-    hint_html: "<strong>Alle können ihre Identität auf Mastodon verifizieren.</strong> Basierend auf offenen Standards – jetzt und für immer kostenlos. Alles, was du brauchst, ist eine eigene Website. Wenn du von deinem Profil auf diese Website verlinkst, überprüfen wir, ob die Website zu deinem Profil zurückverlinkt, und zeigen einen visuellen Hinweis an."
+    hint_html: "<strong>Alle können ihre Identität auf Pirtch verifizieren.</strong> Basierend auf offenen Standards – jetzt und für immer kostenlos. Alles, was du brauchst, ist eine eigene Website. Wenn du von deinem Profil auf diese Website verlinkst, überprüfen wir, ob die Website zu deinem Profil zurückverlinkt, und zeigen einen visuellen Hinweis an."
     instructions_html: Kopiere den unten stehenden Code und füge ihn in den HTML-Code deiner Website ein. Trage anschließend die Adresse deiner Website in ein Zusatzfeld auf deinem Profil ein und speichere die Änderungen. Die Zusatzfelder können unter „Profil bearbeiten“ verwaltet werden.
     verification: Verifizierung
     verified_links: Deine verifizierten Links
@@ -2695,5 +2695,5 @@ de:
     not_supported: Dieser Browser unterstützt keine Sicherheitsschlüssel
     registered_on: Registriert am %{date}
   wrapstodon:
-    description: Sieh dir an, wie %{name} dieses Jahr Mastodon verwendet hat!
+    description: Sieh dir an, wie %{name} dieses Jahr Pirtch verwendet hat!
     title: Wrapstodon %{year} für %{name}

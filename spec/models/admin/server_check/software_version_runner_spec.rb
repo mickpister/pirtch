@@ -14,11 +14,11 @@ RSpec.describe Admin::ServerCheck::SoftwareVersionRunner do
 
     context 'when software checks are disabled' do
       around do |example|
-        original = Rails.configuration.x.mastodon.software_update_url
-        Rails.configuration.x.mastodon.software_update_url = ''
+        original = Rails.configuration.x.pirtch.software_update_url
+        Rails.configuration.x.pirtch.software_update_url = ''
         example.run
       ensure
-        Rails.configuration.x.mastodon.software_update_url = original
+        Rails.configuration.x.pirtch.software_update_url = original
       end
 
       it { is_expected.to be_ok }

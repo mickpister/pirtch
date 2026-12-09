@@ -49,7 +49,7 @@ RSpec.describe Fasp::Request do
         it 'raises a signature verification error' do
           expect do
             subject.send(method, '/test_path')
-          end.to raise_error(Mastodon::SignatureVerificationError)
+          end.to raise_error(Pirtch::SignatureVerificationError)
         end
       end
 
@@ -59,7 +59,7 @@ RSpec.describe Fasp::Request do
         it 'raises an unexpected response error' do
           expect do
             subject.send(method, '/test_path')
-          end.to raise_error(Mastodon::UnexpectedResponseError)
+          end.to raise_error(Pirtch::UnexpectedResponseError)
         end
       end
     end
@@ -93,9 +93,9 @@ RSpec.describe Fasp::Request do
         allow(resolv_service).to receive(:getaddresses).with('reqprov.example.com').and_return(%w(0.0.0.0 2001:db8::face))
       end
 
-      it 'raises Mastodon::ValidationError' do
+      it 'raises Pirtch::ValidationError' do
         expect { subject.send(method, '/test_path') }
-          .to raise_error(Mastodon::ValidationError)
+          .to raise_error(Pirtch::ValidationError)
       end
     end
   end

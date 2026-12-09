@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-import ready from '../mastodon/ready';
+import ready from '../pirtch/ready';
 
 async function checkConfirmation() {
   const response = await axios.get('/api/v1/emails/check_confirmation', {

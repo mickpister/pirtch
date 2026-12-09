@@ -96,6 +96,6 @@ class Admin::ModerationSubscriptionsController < Admin::BaseController
   end
 
   def check_feature_enabled
-    raise ActionController::RoutingError, 'Feature disabled' unless Mastodon::Feature.moderation_subscriptions_enabled?
+    raise ActionController::RoutingError, 'Feature disabled' unless Pirtch::Feature.moderation_subscriptions_enabled?
   end
 end

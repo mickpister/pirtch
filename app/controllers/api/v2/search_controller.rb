@@ -39,12 +39,12 @@ class Api::V2::SearchController < Api::BaseController
   end
 
   def handle_fasp_requests
-    return unless Mastodon::Feature.fasp_enabled?
+    return unless Pirtch::Feature.fasp_enabled?
     return if params[:q].blank?
 
     # Do not schedule a new retrieval if the request is a follow-up
     # to an earlier retrieval
-    return if request.headers['Mastodon-Async-Refresh-Id'].present?
+    return if request.headers['Pirtch-Async-Refresh-Id'].present?
 
     refresh_key = "fasp:account_search:#{Digest::MD5.base64digest(params[:q])}"
     return if AsyncRefresh.new(refresh_key).running?

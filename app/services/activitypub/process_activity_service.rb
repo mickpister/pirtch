@@ -29,7 +29,7 @@ class ActivityPub::ProcessActivityService < BaseService
 
       # Unsupported features can be aliased, so re-check after compaction
       check_jsonld_limits!(@json)
-    rescue Mastodon::InvalidJsonLdError => e
+    rescue Pirtch::InvalidJsonLdError => e
       Rails.logger.debug { "JSON-LD handling for document from #{value_or_id(@json['actor'])} skipped: #{e.message}" }
       @json = original_json.without('signature')
     rescue JSON::LD::JsonLdError => e

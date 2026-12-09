@@ -32,18 +32,18 @@ require_relative '../lib/paperclip/transcoder'
 require_relative '../lib/paperclip/type_corrector'
 require_relative '../lib/paperclip/response_with_limit_adapter'
 require_relative '../lib/terrapin/multi_pipe_extensions'
-require_relative '../lib/mastodon/middleware/public_file_server'
-require_relative '../lib/mastodon/middleware/socket_cleanup'
-require_relative '../lib/mastodon/email_configuration_helper'
-require_relative '../lib/mastodon/feature'
-require_relative '../lib/mastodon/snowflake'
-require_relative '../lib/mastodon/version'
+require_relative '../lib/pirtch/middleware/public_file_server'
+require_relative '../lib/pirtch/middleware/socket_cleanup'
+require_relative '../lib/pirtch/email_configuration_helper'
+require_relative '../lib/pirtch/feature'
+require_relative '../lib/pirtch/snowflake'
+require_relative '../lib/pirtch/version'
 require_relative '../lib/devise/strategies/two_factor_ldap_authenticatable'
 require_relative '../lib/devise/strategies/two_factor_pam_authenticatable'
 require_relative '../lib/elasticsearch/client_extensions'
 require_relative '../lib/chewy/settings_extensions'
 require_relative '../lib/chewy/index_extensions'
-require_relative '../lib/chewy/strategy/mastodon'
+require_relative '../lib/chewy/strategy/pirtch'
 require_relative '../lib/chewy/strategy/bypass_with_warning'
 require_relative '../lib/rails/engine_extensions'
 require_relative '../lib/action_dispatch/remote_ip_extensions'
@@ -55,7 +55,7 @@ require_relative '../lib/json-ld/safe_rdf'
 
 Bundler.require(:pam_authentication) if ENV['PAM_ENABLED'] == 'true'
 
-module Mastodon
+module Pirtch
   class Application < Rails::Application
     # Initialize configuration defaults for originally generated Rails version.
     config.load_defaults 8.1
@@ -87,13 +87,13 @@ module Mastodon
     config.public_file_server.enabled = false
 
     config.middleware.use Rack::Deflater if ENV['RACK_COMPRESS'] == 'true'
-    config.middleware.use Mastodon::Middleware::PublicFileServer if Rails.env.local? || ENV['RAILS_SERVE_STATIC_FILES'] == 'true'
+    config.middleware.use Pirtch::Middleware::PublicFileServer if Rails.env.local? || ENV['RAILS_SERVE_STATIC_FILES'] == 'true'
     config.middleware.use Rack::Attack
-    config.middleware.use Mastodon::Middleware::SocketCleanup
+    config.middleware.use Pirtch::Middleware::SocketCleanup
 
     config.before_configuration do
-      require 'mastodon/redis_configuration'
-      ::REDIS_CONFIGURATION = Mastodon::RedisConfiguration.new
+      require 'pirtch/redis_configuration'
+      ::REDIS_CONFIGURATION = Pirtch::RedisConfiguration.new
 
       require_relative '../lib/paperclip/vips_lazy_thumbnail'
     end
@@ -101,7 +101,7 @@ module Mastodon
     config.x.cache_buster = config_for(:cache_buster)
     config.x.captcha = config_for(:captcha)
     config.x.email = config_for(:email)
-    config.x.mastodon = config_for(:mastodon)
+    config.x.pirtch = config_for(:pirtch)
     config.x.omniauth = config_for(:omniauth)
     config.x.translation = config_for(:translation)
     config.x.vapid = config_for(:vapid)

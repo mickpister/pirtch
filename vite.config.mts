@@ -19,10 +19,10 @@ import {
 import manifestSRI from 'vite-plugin-manifest-sri';
 import svgr from 'vite-plugin-svgr';
 
-import { MastodonAssetsManifest } from './config/vite/plugin-assets-manifest.mts';
-import { MastodonThemes } from './config/vite/plugin-mastodon-themes.mts';
-import { MastodonServiceWorkerChunkPaths } from './config/vite/plugin-sw-chunk-paths.mts';
-import { MastodonServiceWorkerLocales } from './config/vite/plugin-sw-locales.mts';
+import { PirtchAssetsManifest } from './config/vite/plugin-assets-manifest.mts';
+import { PirtchThemes } from './config/vite/plugin-pirtch-themes.mts';
+import { PirtchServiceWorkerChunkPaths } from './config/vite/plugin-sw-chunk-paths.mts';
+import { PirtchServiceWorkerLocales } from './config/vite/plugin-sw-locales.mts';
 
 const jsRoot = path.resolve(import.meta.dirname, 'app/javascript');
 
@@ -142,7 +142,7 @@ export const config: UserConfigFnPromise = async ({ mode, command }) => {
             if (!facadeModuleId) {
               return '[name]-[hash].js';
             }
-            if (/mastodon\/locales\/[a-zA-Z\-]+\.json/.exec(facadeModuleId)) {
+            if (/pirtch\/locales\/[a-zA-Z\-]+\.json/.exec(facadeModuleId)) {
               // put all locale files in `intl/`
               return 'intl/[name]-[hash].js';
             } else if (/node_modules\/@formatjs\//.exec(facadeModuleId)) {
@@ -194,10 +194,10 @@ export const config: UserConfigFnPromise = async ({ mode, command }) => {
         presets: [removePropTypesPreset],
       }),
       formatjs(),
-      MastodonThemes(),
-      MastodonAssetsManifest(),
-      MastodonServiceWorkerLocales(),
-      MastodonServiceWorkerChunkPaths(),
+      PirtchThemes(),
+      PirtchAssetsManifest(),
+      PirtchServiceWorkerLocales(),
+      PirtchServiceWorkerChunkPaths(),
       legacy({
         renderLegacyChunks: false,
         modernPolyfills: true,
@@ -221,7 +221,7 @@ export const config: UserConfigFnPromise = async ({ mode, command }) => {
 
 async function findEntrypoints() {
   const entrypoints: Record<string, string> = {
-    sw: path.resolve(jsRoot, 'mastodon/service_worker/sw.ts'),
+    sw: path.resolve(jsRoot, 'pirtch/service_worker/sw.ts'),
   };
 
   // First, JS entrypoints

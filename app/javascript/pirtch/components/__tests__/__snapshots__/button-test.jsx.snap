@@ -1,0 +1,52 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`<Button /> > renders a button element 1`] = `
+<button
+  class="_base_9d7a70 _md_9d7a70 _neutral_9d7a70 _tonal_9d7a70"
+  type="button"
+>
+  <span
+    class="_label_9d7a70"
+  />
+</button>
+`;
+
+exports[`<Button /> > renders a disabled attribute if props.disabled given 1`] = `
+<button
+  class="_base_9d7a70 _md_9d7a70 _neutral_9d7a70 _tonal_9d7a70"
+  disabled=""
+  type="button"
+>
+  <span
+    class="_label_9d7a70"
+  />
+</button>
+`;
+
+exports[`<Button /> > renders the children 1`] = `
+<button
+  class="_base_9d7a70 _md_9d7a70 _neutral_9d7a70 _tonal_9d7a70"
+  type="button"
+>
+  <span
+    class="_label_9d7a70"
+  >
+    <i>
+      children
+    </i>
+  </span>
+</button>
+`;
+
+exports[`<Button /> > renders the given text 1`] = `
+<button
+  class="_base_9d7a70 _md_9d7a70 _neutral_9d7a70 _tonal_9d7a70"
+  type="button"
+>
+  <span
+    class="_label_9d7a70"
+  >
+    foo
+  </span>
+</button>
+`;

@@ -14,12 +14,12 @@ interface AssetManifestChunk {
 
 const ALGORITHM = 'sha384';
 
-export function MastodonAssetsManifest(): Plugin {
+export function PirtchAssetsManifest(): Plugin {
   let manifest: string | boolean = true;
   let jsRoot = '';
 
   return {
-    name: 'mastodon-assets-manifest',
+    name: 'pirtch-assets-manifest',
     applyToEnvironment(environment) {
       return !!environment.config.build.manifest;
     },

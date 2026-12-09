@@ -1,16 +1,16 @@
 # frozen_string_literal: true
 
-require_relative '../../lib/mastodon/sidekiq_middleware'
-require_relative '../../lib/mastodon/worker_batch_middleware'
+require_relative '../../lib/pirtch/sidekiq_middleware'
+require_relative '../../lib/pirtch/worker_batch_middleware'
 
 Sidekiq.configure_server do |config|
   config.redis = REDIS_CONFIGURATION.sidekiq
 
   # This is used in Kubernetes setups, to signal that the Sidekiq process has started and will begin processing jobs
   # This comes from https://github.com/sidekiq/sidekiq/wiki/Kubernetes#sidekiq
-  ready_filename = ENV.fetch('MASTODON_SIDEKIQ_READY_FILENAME', nil)
+  ready_filename = ENV.fetch('PIRTCH_SIDEKIQ_READY_FILENAME', nil)
   if ready_filename
-    raise 'MASTODON_SIDEKIQ_READY_FILENAME is not a valid filename' if File.basename(ready_filename) != ready_filename
+    raise 'PIRTCH_SIDEKIQ_READY_FILENAME is not a valid filename' if File.basename(ready_filename) != ready_filename
 
     ready_path = Rails.root.join('tmp', ready_filename)
 
@@ -23,13 +23,13 @@ Sidekiq.configure_server do |config|
     end
   end
 
-  if ENV['MASTODON_PROMETHEUS_EXPORTER_ENABLED'] == 'true'
+  if ENV['PIRTCH_PROMETHEUS_EXPORTER_ENABLED'] == 'true'
     require 'prometheus_exporter'
     require 'prometheus_exporter/instrumentation'
 
-    if ENV['MASTODON_PROMETHEUS_EXPORTER_LOCAL'] == 'true'
+    if ENV['PIRTCH_PROMETHEUS_EXPORTER_LOCAL'] == 'true'
       config.on :startup do
-        Mastodon::PrometheusExporter::LocalServer.setup!
+        Pirtch::PrometheusExporter::LocalServer.setup!
       end
     end
 
@@ -46,7 +46,7 @@ Sidekiq.configure_server do |config|
         config_labels: [:database, :host]
       )
 
-      if ENV['MASTODON_PROMETHEUS_EXPORTER_SIDEKIQ_DETAILED_METRICS'] == 'true'
+      if ENV['PIRTCH_PROMETHEUS_EXPORTER_SIDEKIQ_DETAILED_METRICS'] == 'true'
         # Optional, as those metrics might generate extra overhead and be redundant with what OTEL provides
 
         # Per-job metrics
@@ -72,13 +72,13 @@ Sidekiq.configure_server do |config|
   end
 
   config.server_middleware do |chain|
-    chain.add Mastodon::SidekiqMiddleware
+    chain.add Pirtch::SidekiqMiddleware
     chain.add SidekiqUniqueJobs::Middleware::Server
   end
 
   config.client_middleware do |chain|
     chain.add SidekiqUniqueJobs::Middleware::Client
-    chain.add Mastodon::WorkerBatchMiddleware
+    chain.add Pirtch::WorkerBatchMiddleware
   end
 
   config.on(:startup) do
@@ -104,7 +104,7 @@ Sidekiq.configure_client do |config|
 
   config.client_middleware do |chain|
     chain.add SidekiqUniqueJobs::Middleware::Client
-    chain.add Mastodon::WorkerBatchMiddleware
+    chain.add Pirtch::WorkerBatchMiddleware
   end
 
   config.logger.level = Logger.const_get(ENV.fetch('RAILS_LOG_LEVEL', 'info').upcase.to_s)

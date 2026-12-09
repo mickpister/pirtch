@@ -37,7 +37,7 @@ class Form::AccountBatch < Form::BaseBatch
 
     accounts.each do |target_account|
       FollowService.new.call(current_account, target_account)
-    rescue Mastodon::NotPermittedError, ActiveRecord::RecordNotFound => e
+    rescue Pirtch::NotPermittedError, ActiveRecord::RecordNotFound => e
       error ||= e
     end
 
@@ -130,7 +130,7 @@ class Form::AccountBatch < Form::BaseBatch
       authorize(report, :update?)
       log_action(:resolve, report)
       report.resolve!(current_account)
-    rescue Mastodon::NotPermittedError
+    rescue Pirtch::NotPermittedError
       # This should not happen, but just in case, do not fail early
     end
   end

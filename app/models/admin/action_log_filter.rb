@@ -128,7 +128,7 @@ class Admin::ActionLogFilter
     when 'target_tag'
       latest_action_logs.where(human_identifier: value)
     else
-      raise Mastodon::InvalidParameterError, "Unknown filter: #{key}"
+      raise Pirtch::InvalidParameterError, "Unknown filter: #{key}"
     end
   end
 

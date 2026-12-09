@@ -1,7 +1,7 @@
 ---
 kab:
   about:
-    about_mastodon_html: 'Azeṭṭa ametti n uzekka: Ulac deg-s asussen, ulac taɛessast n tsuddiwin fell-ak, yebna ɣef leqder d ttrebga, daɣen d akeslemmas! Akked Maṣṭudun, isefka-inek ad qimen inek!'
+    about_pirtch_html: 'Azeṭṭa ametti n uzekka: Ulac deg-s asussen, ulac taɛessast n tsuddiwin fell-ak, yebna ɣef leqder d ttrebga, daɣen d akeslemmas! Akked Maṣṭudun, isefka-inek ad qimen inek!'
     contact_missing: Ur yettusbadu ara
     contact_unavailable: Wlac
     hosted_on: Maṣṭudun yersen deg %{domain}
@@ -521,7 +521,7 @@ kab:
         manage_rules: Sefrek ilugan n uqeddac
         title: Ɣef
       appearance:
-        preamble: Sagen agrudem web n Mastodon.
+        preamble: Sagen agrudem web n Pirtch.
         title: Udem
       discovery:
         profile_directory: Akaram n imaɣnuten
@@ -659,7 +659,7 @@ kab:
   appearance:
     advanced_settings: Iɣewwaren leqqayen
     localization:
-      body: Mastodon suqqlen-t-id yiwiziwen.
+      body: Pirtch suqqlen-t-id yiwiziwen.
       guide_link: https://crowdin.com/project/mastodon
       guide_link_text: Yal yiwen·t y·tezmer a ttekki.
     sensitive_content: Agbur amḥulfu
@@ -687,9 +687,9 @@ kab:
     delete_account: Kkes amiḍan
     delete_account_html: Ma tebɣiḍ ad tekkseḍ amiḍan-ik, tzemreḍ <a href="%{path}">ad tkemmleḍ da</a>. Ad ak-d-yettwasuter usentem.
     description:
-      prefix_invited_by_user: "@%{name} inced-ik·ikem ad ternuḍ ɣer uqeddac-a n Mastodon!"
+      prefix_invited_by_user: "@%{name} inced-ik·ikem ad ternuḍ ɣer uqeddac-a n Pirtch!"
       prefix_sign_up: Zeddi di Maṣṭudun ass-a!
-      suffix: S umiḍan, tzemreḍ ad tḍefreḍ imdanen, ad d-tessufɣeḍ tisuffaɣ d wembadal n yiznan akked yiseqdacen n yal aqeddac Mastodon d wayen-nniḍen!
+      suffix: S umiḍan, tzemreḍ ad tḍefreḍ imdanen, ad d-tessufɣeḍ tisuffaɣ d wembadal n yiznan akked yiseqdacen n yal aqeddac Pirtch d wayen-nniḍen!
     didnt_get_confirmation: Ur d-teṭṭifeḍ ara aseɣwen n usentem ?
     dont_have_your_security_key: Ulac ɣur-k·m tasarut-ik·im n tɣellist?
     forgot_password: Tettud awal-ik uffir?
@@ -725,14 +725,14 @@ kab:
     security: Taɣellist
     set_new_password: Egr-d awal uffir amaynut
     setup:
-      email_settings_hint_html: Sit ɣef useɣwen i nuzen ɣer %{email} akken ad tebduḍ aseqdec n Mastodon. Aql-aɣ da nettraǧu-k.
+      email_settings_hint_html: Sit ɣef useɣwen i nuzen ɣer %{email} akken ad tebduḍ aseqdec n Pirtch. Aql-aɣ da nettraǧu-k.
       link_not_received: Ur k-id-iṣaḥ ara wassaɣ ?
       title: Sefqed Tanaka-inek⋅inem
     sign_in:
       preamble_html: Kcem ar <strong>%{domain}</strong> s inekcam-inek n tuqqna. Ma yella yezga-d umiḍan-ik deg uqeddac-nniḍen, ur tezmireḍ ara ad tkecmeḍ sya.
       title: Akeččum ɣer %{domain}
     sign_up:
-      preamble: S umiḍan yellan deg uqeddac-a n Mastodon, ad tizimreḍ ad t-ḍefreḍ yal yiwen nniḍen i yellan deg fediverse, akken yebɣu yili wanda i yella umiḍan-nsen.
+      preamble: S umiḍan yellan deg uqeddac-a n Pirtch, ad tizimreḍ ad t-ḍefreḍ yal yiwen nniḍen i yellan deg fediverse, akken yebɣu yili wanda i yella umiḍan-nsen.
       title: Iyya ad d-nessewjed tiɣawsiwin i %{domain}.
     status:
       account_status: Addad n umiḍan
@@ -803,7 +803,7 @@ kab:
       action: Sentem tansa imayl
       subject: Sentem tansa-k·m imayl
     notification:
-      create_account: Snulfu-d amiḍan Mastodon
+      create_account: Snulfu-d amiḍan Pirtch
       subject:
         plural: Tisuffaɣ timaynutin sɣur %{name}
         singular: 'Izen amaynut: "%{excerpt}"'
@@ -828,7 +828,7 @@ kab:
     '500':
       title: Asebter-a d arameɣtu
     go_home: Ddu ɣer ugejdan
-    noscript_html: Akken ad tesqedceḍ asnas web n Mastodon, sermed JavaScript, ma ulac aɣilif. Neɣ ma ulac, ɛreḍ yiwet seg <a href="%{apps_path}">yisnasen inasliyin</a> n Mastodon i unagraw-ik.
+    noscript_html: Akken ad tesqedceḍ asnas web n Pirtch, sermed JavaScript, ma ulac aɣilif. Neɣ ma ulac, ɛreḍ yiwet seg <a href="%{apps_path}">yisnasen inasliyin</a> n Pirtch i unagraw-ik.
   existing_username_validator:
     not_found_multiple: ur yezmir ara ad yaf %{usernames}
   exports:
@@ -939,7 +939,7 @@ kab:
     title: Aseɣyed
   notification_fallbacks:
     generic:
-      sign_in: Qqen ar usnas web n Mastodon
+      sign_in: Qqen ar usnas web n Pirtch
   notification_mailer:
     favourite:
       subject: "%{name} yesmenyaf addad-ik·im"
@@ -1002,7 +1002,7 @@ kab:
     search: Anadi
     search_hint_html: |-
       Ḍebber amek i tebɣiḍ ad k-id-afen medden. Tebɣiḍ ad k-id-afen yemdanen s wayen i
-      d-tuzneḍ s wudem azayez? Tebɣiḍ wid ur nelli ara deg Mastodon ad d-afen
+      d-tuzneḍ s wudem azayez? Tebɣiḍ wid ur nelli ara deg Pirtch ad d-afen
       amaɣnu-ik mi ara nadin deg web? Err ddehn-ik dakken ur yezmir yiwen ad iḍmen
       tuffra tummidt seg yimseddayen n unadi i telɣut tazayezt.
     title: Tabḍnit akked wawwaḍ
@@ -1055,7 +1055,7 @@ kab:
     current_session: Tiɣimit tamirant
     date: Azemz
     description: "%{browser} ɣef %{platform}"
-    explanation: Ha-t-en yiminigen web ikecmen akka tura ɣer umiḍan-ik·im Mastodon.
+    explanation: Ha-t-en yiminigen web ikecmen akka tura ɣer umiḍan-ik·im Pirtch.
     ip: IP
     platforms:
       adobe_air: Adobe Air
@@ -1127,7 +1127,7 @@ kab:
       public: Azayez
       public_long: Kra n win yellan deg Masṭudun neɣ berra-s
       unlisted: Azayez asusam
-      unlisted_long: Yettwaffer seg yigmaḍ n unadi n Mastodon, wid yufraren akked yizirigen n wakud izuyaz
+      unlisted_long: Yettwaffer seg yigmaḍ n unadi n Pirtch, wid yufraren akked yizirigen n wakud izuyaz
   statuses_cleanup:
     enabled: Tukksa n tsuffaɣ tiqburin s wudem awurman
     enabled_hint: |-
@@ -1148,7 +1148,7 @@ kab:
   terms_of_service:
     title: Tiwtilin n useqdec
   themes:
-    default: Mastodon
+    default: Pirtch
   time:
     formats:
       default: "%d %b %Y, %H:%M"
@@ -1192,12 +1192,12 @@ kab:
       apps_android_action: Awi-t-id seg Google Play
       apps_ios_action: Sader-it-id seg App Store
       apps_step: Zdem-d isnasen-nneɣ unṣiben.
-      apps_title: Isnasen n Mastodon
+      apps_title: Isnasen n Pirtch
       edit_profile_action: Sagen
       edit_profile_title: Sagen amaɣnu-inek·inem
       feature_action: Issin ugar
       follow_action: Ḍfeṛ
-      follow_step: Mastodon yebna meṛṛa ɣef uḍfar n yemdanen yesɛan azal.
+      follow_step: Pirtch yebna meṛṛa ɣef uḍfar n yemdanen yesɛan azal.
       follow_title: Sagen isuddam n yisallen n wejgu-k·m agejdan
       follows_subtitle: Ḍfer imiḍanen yettwassnen mliḥ
       follows_title: Anwa ara ḍefṛeḍ
@@ -1211,8 +1211,8 @@ kab:
       post_action: Aru
       post_step: Ini-as azul i umaḍal s uḍris, s tiwlafin, s tividyutin neɣ s tefranin.
       post_title: Aru tasuffeɣt-inek·inem tamezwarut
-      share_step: Init-asen i yimeddukal-nwen amek ara ken-id-afen deg Mastodon.
-      share_title: Bḍu amaɣnu-inek·inem n Mastodon
+      share_step: Init-asen i yimeddukal-nwen amek ara ken-id-afen deg Pirtch.
+      share_title: Bḍu amaɣnu-inek·inem n Pirtch
       sign_in_action: Qqen
       subject: Ansuf ɣer Maṣṭudun
       title: Ansuf yessek·em, %{name}!
@@ -1232,5 +1232,5 @@ kab:
     nickname: Meffer isem
     registered_on: Ijerred ass n %{date}
   wrapstodon:
-    description: Wali amek i yesseqdec %{name} Mastodon aseggas-a!
+    description: Wali amek i yesseqdec %{name} Pirtch aseggas-a!
     title: Wrapstodon %{year} i %{name}

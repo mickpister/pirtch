@@ -9,6 +9,6 @@ module AsyncRefreshesConcern
     value = "id=\"#{async_refresh.id}\", retry=#{retry_seconds}"
     value += ", result_count=#{async_refresh.result_count}" unless async_refresh.result_count.nil?
 
-    response.headers['Mastodon-Async-Refresh'] = value
+    response.headers['Pirtch-Async-Refresh'] = value
   end
 end

@@ -134,20 +134,20 @@ module JsonLdHelper
 
     if json.is_a?(Hash)
       json.each do |key, value|
-        raise Mastodon::InvalidJsonLdError, 'contains unsupported JSON-LD features' if UNSUPPORTED_JSONLD_KEYWORDS.include?(key)
-        raise Mastodon::InvalidJsonLdError, 'has too many nodes' if budget < 1
+        raise Pirtch::InvalidJsonLdError, 'contains unsupported JSON-LD features' if UNSUPPORTED_JSONLD_KEYWORDS.include?(key)
+        raise Pirtch::InvalidJsonLdError, 'has too many nodes' if budget < 1
 
         budget = check_jsonld_limits!(value, budget)
       end
     elsif json.is_a?(Array)
       json.each do |value|
-        raise Mastodon::InvalidJsonLdError, 'has too many nodes' if budget < 1
+        raise Pirtch::InvalidJsonLdError, 'has too many nodes' if budget < 1
 
         budget = check_jsonld_limits!(value, budget)
       end
     end
 
-    raise Mastodon::InvalidJsonLdError, 'has too many nodes' if budget < 0 # rubocop:disable Style/NumericPredicate
+    raise Pirtch::InvalidJsonLdError, 'has too many nodes' if budget < 0 # rubocop:disable Style/NumericPredicate
 
     budget
   end
@@ -210,7 +210,7 @@ module JsonLdHelper
   #
   #     begin
   #       fetch_resource_without_id_validation(uri, raise_on_error: :all)
-  #     rescue Mastodon::UnexpectedResponseError => e
+  #     rescue Pirtch::UnexpectedResponseError => e
   #       e.response
   #     end
   #
@@ -228,7 +228,7 @@ module JsonLdHelper
     request_options = request_options.merge(follow: false) unless allow_redirects
 
     build_request(uri, on_behalf_of, options: request_options).perform do |response|
-      raise Mastodon::UnexpectedResponseError, response if !response_successful?(response) && (
+      raise Pirtch::UnexpectedResponseError, response if !response_successful?(response) && (
         raise_on_error == :all ||
         (!response_error_unsalvageable?(response) && raise_on_error == :temporary)
       )

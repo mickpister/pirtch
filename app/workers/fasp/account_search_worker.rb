@@ -4,7 +4,7 @@ class Fasp::AccountSearchWorker < Fasp::BaseWorker
   sidekiq_options retry: 0
 
   def perform(query)
-    return unless Mastodon::Feature.fasp_enabled?
+    return unless Pirtch::Feature.fasp_enabled?
 
     async_refresh = AsyncRefresh.new("fasp:account_search:#{Digest::MD5.base64digest(query)}")
 

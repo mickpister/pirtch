@@ -94,7 +94,7 @@ class InitialStateSerializer < ActiveModel::Serializer
   end
 
   def features
-    Mastodon::Feature.enabled_features
+    Pirtch::Feature.enabled_features
   end
 
   private
@@ -115,12 +115,12 @@ class InitialStateSerializer < ActiveModel::Serializer
       activity_api_enabled: Setting.activity_api_enabled,
       admin: object.admin&.id&.to_s,
       domain: Addressable::IDNA.to_unicode(instance_presenter.domain),
-      limited_federation_mode: Rails.configuration.x.mastodon.limited_federation_mode,
+      limited_federation_mode: Rails.configuration.x.pirtch.limited_federation_mode,
       locale: I18n.locale,
       mascot: instance_presenter.mascot&.file&.url,
       profile_directory: Setting.profile_directory,
       registrations_open: Setting.registrations_mode != 'none' && !Rails.configuration.x.single_user_mode,
-      repository: Mastodon::Version.repository,
+      repository: Pirtch::Version.repository,
       search_enabled: Chewy.enabled?,
       single_user_mode: Rails.configuration.x.single_user_mode,
       source_url: instance_presenter.source_url,

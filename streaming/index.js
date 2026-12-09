@@ -1365,7 +1365,7 @@ const startServer = async () => {
     ws.on('message', (data, isBinary) => {
       if (isBinary) {
         log.warn('Received binary data, closing connection');
-        ws.close(1003, 'The mastodon streaming server does not support binary messages');
+        ws.close(1003, 'The pirtch streaming server does not support binary messages');
         return;
       }
       const message = data.toString('utf8');

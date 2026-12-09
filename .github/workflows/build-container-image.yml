@@ -91,8 +91,8 @@ jobs:
           context: .
           file: ${{ inputs.file_to_build }}
           build-args: |
-            MASTODON_VERSION_PRERELEASE=${{ inputs.version_prerelease }}
-            MASTODON_VERSION_METADATA=${{ inputs.version_metadata }}
+            PIRTCH_VERSION_PRERELEASE=${{ inputs.version_prerelease }}
+            PIRTCH_VERSION_METADATA=${{ inputs.version_metadata }}
             SOURCE_COMMIT=${{ github.sha }}
           platforms: ${{ matrix.platform }}
           provenance: false

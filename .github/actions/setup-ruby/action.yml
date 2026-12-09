@@ -1,5 +1,5 @@
 name: 'Setup Ruby'
-description: 'Setup a Ruby environment ready to run the Mastodon code'
+description: 'Setup a Ruby environment ready to run the Pirtch code'
 inputs:
   additional-system-dependencies:
     description: 'Additional packages to install'

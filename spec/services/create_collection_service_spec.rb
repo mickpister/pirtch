@@ -58,7 +58,7 @@ RSpec.describe CreateCollectionService do
           it 'raises an error' do
             expect do
               subject.call(params, author)
-            end.to raise_error(Mastodon::NotPermittedError)
+            end.to raise_error(Pirtch::NotPermittedError)
           end
         end
 

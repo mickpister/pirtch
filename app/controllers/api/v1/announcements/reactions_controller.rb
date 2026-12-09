@@ -21,7 +21,7 @@ class Api::V1::Announcements::ReactionsController < Api::BaseController
   private
 
   def require_feature_enabled!
-    render json: { error: 'Emoji reactions are currently not supported on this server' }, status: 400 if Rails.configuration.x.mastodon.disable_announcement_reactions
+    render json: { error: 'Emoji reactions are currently not supported on this server' }, status: 400 if Rails.configuration.x.pirtch.disable_announcement_reactions
   end
 
   def set_reaction

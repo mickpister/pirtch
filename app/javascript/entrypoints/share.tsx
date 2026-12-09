@@ -2,20 +2,20 @@ import { createRoot } from 'react-dom/client';
 
 import { Provider } from 'react-redux';
 
-import { fetchServer } from '@/mastodon/actions/server';
-import { hydrateStore } from '@/mastodon/actions/store';
-import { Router } from '@/mastodon/components/router';
-import { initializeEmoji } from '@/mastodon/features/emoji';
-import { Compose } from '@/mastodon/features/standalone/compose';
-import { initialState } from '@/mastodon/initial_state';
-import { IntlProvider } from '@/mastodon/locales';
-import { loadPolyfills } from '@/mastodon/polyfills';
-import ready from '@/mastodon/ready';
-import { requestComposerFocus } from '@/mastodon/reducers/slices/composer';
-import { store } from '@/mastodon/store';
+import { fetchServer } from '@/pirtch/actions/server';
+import { hydrateStore } from '@/pirtch/actions/store';
+import { Router } from '@/pirtch/components/router';
+import { initializeEmoji } from '@/pirtch/features/emoji';
+import { Compose } from '@/pirtch/features/standalone/compose';
+import { initialState } from '@/pirtch/initial_state';
+import { IntlProvider } from '@/pirtch/locales';
+import { loadPolyfills } from '@/pirtch/polyfills';
+import ready from '@/pirtch/ready';
+import { requestComposerFocus } from '@/pirtch/reducers/slices/composer';
+import { store } from '@/pirtch/store';
 
 async function loaded() {
-  const mountNode = document.getElementById('mastodon-compose');
+  const mountNode = document.getElementById('pirtch-compose');
 
   if (!mountNode) {
     return;

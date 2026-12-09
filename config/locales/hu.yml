@@ -1,11 +1,11 @@
 ---
 hu:
   about:
-    about_mastodon_html: 'A jövő közösségi hálózata: Hirdetések és céges megfigyelés nélkül, etikus dizájnnal és decentralizációval! Legyél a saját adataid ura a Mastodonnal!'
+    about_pirtch_html: 'A jövő közösségi hálózata: Hirdetések és céges megfigyelés nélkül, etikus dizájnnal és decentralizációval! Legyél a saját adataid ura a Pirtchnal!'
     contact_missing: Nincs megadva
     contact_unavailable: N/A
     default_thumbnail_description: Két mosolygó rajzfilmes kinézetű masztodon (úgy néznek ki mint az elefántok) papírrepülőt dob egymásnak. Kék ég és lebegő bolygók veszik őket körbe, a bolygókon fák és további masztodonok vannak.
-    hosted_on: "%{domain} Mastodon-kiszolgáló"
+    hosted_on: "%{domain} Pirtch-kiszolgáló"
     title: Névjegy
   accounts:
     api_errors:
@@ -623,7 +623,7 @@ hu:
       index:
         disabled:
           cannot_be_enabled: A műszaki szolgáltató nem kapcsolta be ezt a funkciót a kiszolgálód számára.
-          description: A funkció lehetővé teszi, hogy a megadott fiókok hozzáadjanak egy kisalkalmazást a profiljukhoz, mellyel a Mastodon-fiók nélküli látogatók e-mailben megkaphatják a bejegyzéseiket.
+          description: A funkció lehetővé teszi, hogy a megadott fiókok hozzáadjanak egy kisalkalmazást a profiljukhoz, mellyel a Pirtch-fiók nélküli látogatók e-mailben megkaphatják a bejegyzéseiket.
           get_started: Első lépések
         lead: Lehetővé teszi, hogy a látogatók e-mailben kapják meg a kiszolgáló dedikált fiókjainak bejegyzéseit.
         title: E-mailes hírlevelek
@@ -1037,7 +1037,7 @@ hu:
         moderation: Moderáció
         special: Speciális
       delete: Törlés
-      description_html: A <strong>felhasználói szerepekkel</strong> testreszabhatod, hogy a felhasználóid milyen Mastodon funkciókat és területeket érjenek el.
+      description_html: A <strong>felhasználói szerepekkel</strong> testreszabhatod, hogy a felhasználóid milyen Pirtch funkciókat és területeket érjenek el.
       edit: "'%{name}' szerep szerkesztése"
       everyone: Alapértelmezett engedélyek
       everyone_full_description_html: Ez az <strong>alap szerep</strong>, mely <strong>minden felhasználóra</strong> kihat, azokra is, akiknek nincs hozzárendelt szerepük. Minden más szerep ebből örökli az engedélyeit.
@@ -1146,7 +1146,7 @@ hu:
               cluster_health_red_html: Az Elasticsearch klaszter egészségtelen (piros állapotú), a keresési funkciók nem érhetők el
               cluster_health_yellow_html: Az Elasticsearch klaszter egészségtelen (sárga állapotú), érdemes megvizsgálni az okát
               index_mismatch_html: Az Elasticsearch index-leképezései elavultak. Futtasd a <code>tootctl search deploy --only=%{mismatched_indexes_str}</code> parancsot.
-              preset_html: Az Elasticsearch klaszter egynél több csomóponttal rendelkezik, de a Mastodon nincs beállítva ezek használatára
+              preset_html: Az Elasticsearch klaszter egynél több csomóponttal rendelkezik, de a Pirtch nincs beállítva ezek használatára
               preset_single_node_html: Az Elasticsearch klaszterednek csak egy csomópontja van, az <code>ES_PRESET</code> értéket <code>single_node_cluster</code> értékre kell állítani
               reset_chewy_html: Az Elasticsearch rendszerindexed egy beállításmódosítás miatt elavult. A frissítéshez futtasd a <code>tootctl search deploy --reset-chewy</code> parancsot.
               running_check_html: Nem sikerült az Elasticsearchhöz kapcsolódni. Ellenőrizd, hogy fut-e, vagy kapcsold ki a teljes szöveges keresést.
@@ -1198,13 +1198,13 @@ hu:
           error:
             title: Hiba történt a szoftverfrissítések ellenőrzése során
           ok:
-            title: A Mastodon-példány naprakész
+            title: A Pirtch-példány naprakész
           pending:
             lead:
-              patch_html: Egy hibajavító Mastodon-frissítés érhető el
-              regular_html: A Mastodon új verziója érhető el
-              urgent_html: Kritikus Mastodon frissítés érhető el, frissíts a lehető leggyorsabban
-            title: Frissítsd a Mastodon-példányodat
+              patch_html: Egy hibajavító Pirtch-frissítés érhető el
+              regular_html: A Pirtch új verziója érhető el
+              urgent_html: Kritikus Pirtch frissítés érhető el, frissíts a lehető leggyorsabban
+            title: Frissítsd a Pirtch-példányodat
           running:
             title: A kiszolgáló ellenőrzi, hogy van-e függőben lévő szoftverfrissítés
           unprocessed:
@@ -1226,30 +1226,30 @@ hu:
         rules_hint: Van egy helyünk a szabályoknak, melyeket a felhasználóidnak be kellene tartani.
         title: Névjegy
       allow_referrer_origin:
-        desc: Amikor a felhasználók külső webhelyekre mutató hivatkozásokra kattintanak, a böngészőjük elküldheti a Mastodon kiszolgálócímét hivatkozóként (Referer fejléc). Kapcsold ki a funkciót, ha ez egyértelműen azonosítaná a felhasználókat, például ha ez egy személyes Mastodon-kiszolgáló.
-        title: Engedélyezés, hogy külső oldalak a Mastodon-kiszolgálódat lássák a forgalom forrásaként
+        desc: Amikor a felhasználók külső webhelyekre mutató hivatkozásokra kattintanak, a böngészőjük elküldheti a Pirtch kiszolgálócímét hivatkozóként (Referer fejléc). Kapcsold ki a funkciót, ha ez egyértelműen azonosítaná a felhasználókat, például ha ez egy személyes Pirtch-kiszolgáló.
+        title: Engedélyezés, hogy külső oldalak a Pirtch-kiszolgálódat lássák a forgalom forrásaként
       appearance:
-        preamble: A Mastodon webes felületének testreszabása.
+        preamble: A Pirtch webes felületének testreszabása.
         title: Megjelenés
       branding:
-        preamble: A kiszolgáló márkajelzése különbözteti meg a hálózat többi kiszolgálójától. Ez az információ számos környezetben megjelenhet, például a Mastodon webes felületén, natív alkalmazásokban, más weboldalakon és üzenetküldő alkalmazásokban megjelenő hivatkozások előnézetben stb. Ezért a legjobb, ha ez az információ világos, rövid és tömör.
+        preamble: A kiszolgáló márkajelzése különbözteti meg a hálózat többi kiszolgálójától. Ez az információ számos környezetben megjelenhet, például a Pirtch webes felületén, natív alkalmazásokban, más weboldalakon és üzenetküldő alkalmazásokban megjelenő hivatkozások előnézetben stb. Ezért a legjobb, ha ez az információ világos, rövid és tömör.
         title: Branding
       captcha_enabled:
         desc_html: Ez hCaptcha-ból származó külső scripteket használ, mely biztonsági vagy adatvédelmi résnek bizonyulhat. Ezen kívül ez <strong>a regisztrációs folyamatot jelentősen megnehezítheti bizonyos (kifejezetten különleges szükségletű) emberek számára</strong>. Emiatt fontold meg más módszerek, mint pl. jóváhagyás-alapú vagy meghívásalapú regisztráció használatát.
         title: Az új felhasználóknak egy CAPTCHA-t kell megoldaniuk, hogy megerősítsék a fiókjuk regisztrációját
       content_retention:
         danger_zone: Veszélyzóna
-        preamble: A felhasználók által előállított tartalom Mastodonon való tárolásának szabályozása.
+        preamble: A felhasználók által előállított tartalom Pirtchon való tárolásának szabályozása.
         title: Tartalom megtartása
       crawlers:
-        preamble: Add meg, hogy a (jól viselkedő) botok – például a keresőmotorok indexelői – hogyan léphetnek kapcsolatba a Mastodon-kiszolgálóddal. A rosszindulatú botok figyelmen kívül hagyhatják ezeket a beállításokat, ezért azokat hálózati szinten kell tiltani.
+        preamble: Add meg, hogy a (jól viselkedő) botok – például a keresőmotorok indexelői – hogyan léphetnek kapcsolatba a Pirtch-kiszolgálóddal. A rosszindulatú botok figyelmen kívül hagyhatják ezeket a beállításokat, ezért azokat hálózati szinten kell tiltani.
         title: Keresőrobot-vezérlők
       default_noindex:
         desc_html: Azokat a felhasználókat érinti, akik nem módosították ezt a beállítást
         title: Alapértelmezetten ne indexeljék a keresők a felhasználókat
       discovery:
         follow_recommendations: Ajánlottak követése
-        preamble: Az érdekes tartalmak felszínre hozása fontos szerepet játszik az új felhasználók bevonásában, akik esetleg nem ismerik a Mastodont. Szabályozd, hogy a különböző felfedezési funkciók hogyan működjenek a kiszolgálón.
+        preamble: Az érdekes tartalmak felszínre hozása fontos szerepet játszik az új felhasználók bevonásában, akik esetleg nem ismerik a Pirtcht. Szabályozd, hogy a különböző felfedezési funkciók hogyan működjenek a kiszolgálón.
         profile_directory: Profiladatbázis
         public_timelines: Nyilvános idővonalak
         title: Felfedezés
@@ -1265,7 +1265,7 @@ hu:
           description: Engedélyezés, hogy a kiszolgálódat felsorolják a kiszolgálócímtárakban, például a https://joinmastodon.org/servers címen találhatóban.
           title: A kiszolgáló szerepelhet a kiszolgálócímtárban
         opt_in_server_recommendation:
-          description: Engedélyezés, hogy a kiszolgálódat javasolják az alkalmazásokban történő regisztrációkor, mint például a hivatalos Mastodon-kliensekben.
+          description: Engedélyezés, hogy a kiszolgálódat javasolják az alkalmazásokban történő regisztrációkor, mint például a hivatalos Pirtch-kliensekben.
           title: A kiszolgáló szerepelhet a kiszolgálójavaslatokban
         preamble: Állítsd be, hogy a kiszolgálódról mennyi információt osztasz meg más szolgáltatásokkal, és hogy a kiszolgálód mennyire legyen felfedezhező.
         privacy: Adatvédelem
@@ -1317,7 +1317,7 @@ hu:
     skip_to_content: Ugrás a tartalomhoz
     software_updates:
       critical_update: Kritikus - frissíts gyorsan
-      description: Javasolt, hogy a Mastodon telepítésed naprakész legyen, hogy kihasználhasd a legújabb javításokat és funkciókat. Ezenkívül néha különösen fontos a Mastodon időben történő frissítése a biztonsági problémák elkerülése érdekében. Ezen okok miatt a Mastodon 30 percenként ellenőrzi a frissítéseket és az e-mail-értesítési beállításoknak megfelelően értesítést küld.
+      description: Javasolt, hogy a Pirtch telepítésed naprakész legyen, hogy kihasználhasd a legújabb javításokat és funkciókat. Ezenkívül néha különösen fontos a Pirtch időben történő frissítése a biztonsági problémák elkerülése érdekében. Ezen okok miatt a Pirtch 30 percenként ellenőrzi a frissítéseket és az e-mail-értesítési beállításoknak megfelelően értesítést küld.
       documentation_link: További információ
       nearing_eol: 'A most futtatott ág támogatása ekkor lejár: %{date}, fontold meg a frissítést.'
       release_notes: Kiadási megjegyzések
@@ -1544,7 +1544,7 @@ hu:
     webhooks:
       add_new: Végpont hozzáadása
       delete: Törlés
-      description_html: Egy <strong>webhook</strong> lehetővé teszi a Mastodon számára, hogy <strong>valósidejű értesítéseket</strong> küldjön le a kiválasztott eseményekről a te alkalmazásodnak, így az alkalmazásod <strong>automatikusan reagálhat</strong> ezekre.
+      description_html: Egy <strong>webhook</strong> lehetővé teszi a Pirtch számára, hogy <strong>valósidejű értesítéseket</strong> küldjön le a kiválasztott eseményekről a te alkalmazásodnak, így az alkalmazásod <strong>automatikusan reagálhat</strong> ezekre.
       disable: Letiltás
       disabled: Letiltva
       edit: Végpont szerkesztése
@@ -1566,14 +1566,14 @@ hu:
       body: A közelmúlt moderátori tevékenységének hiánya miatt a %{instance} regisztrációja automatikusan kézi ellenőrzést igénylőre váltott azért, hogy megakadályozzuk, hogy a %{instance} potenciálisan rossz szándékú szereplők számára szolgálhasson platformként. A nyílt regisztrációt bármikor visszakapcsolhatod.
       subject: "%{instance} regisztrációja automatikusan átállt jóváhagyást igénylőre"
     end_of_support_out_of_support_warning:
-      body: A kiszogálón használt Mastodon-verzió már nem támogatott. Azt javasoljuk, hogy frissíts, amint lehetséges.
-      subject: A(z) %{instance} példányon használt Mastodon %{branch} ág már nem támogatott!
+      body: A kiszogálón használt Pirtch-verzió már nem támogatott. Azt javasoljuk, hogy frissíts, amint lehetséges.
+      subject: A(z) %{instance} példányon használt Pirtch %{branch} ág már nem támogatott!
     end_of_support_three_months_warning:
-      body: A most használt Mastodon-verzió 3 hónap múlva már nem lesz támogatott. Még időben frissíts újabb ágra.
-      subject: A(z) %{instance} példányon használt Mastodon %{branch} ág támogatása 3 hónap múlva lejár.
+      body: A most használt Pirtch-verzió 3 hónap múlva már nem lesz támogatott. Még időben frissíts újabb ágra.
+      subject: A(z) %{instance} példányon használt Pirtch %{branch} ág támogatása 3 hónap múlva lejár.
     end_of_support_two_weeks_warning:
-      body: A kiszolgálón használt Mastodon-verzió 2 hét múlva már nem lesz támogatott. Azt javasoljuk, hogy még időben frissíts újabb ágra.
-      subject: A(z) %{instance} példányon használt Mastodon %{branch} ág támogatása 2 hét múlva lejár.
+      body: A kiszolgálón használt Pirtch-verzió 2 hét múlva már nem lesz támogatott. Azt javasoljuk, hogy még időben frissíts újabb ágra.
+      subject: A(z) %{instance} példányon használt Pirtch %{branch} ág támogatása 2 hét múlva lejár.
     new_appeal:
       actions:
         delete_statuses: bejegyzések törléséről
@@ -1587,8 +1587,8 @@ hu:
       next_steps: Jóváhagyhatod a fellebbezést, hogy semmissé tedd a moderátori döntést, vagy figyelmen kívül hagyhatod.
       subject: "%{username} fellebbez egy moderátori döntést a %{instance} szerveren"
     new_critical_software_updates:
-      body: Megjelent a Mastodon új kritikus verziója, érdemes lehet a lehető leghamarabb frissíteni!
-      subject: A %{instance} kiszolgálóhoz kritikus Mastodon frissítések érhetőek el!
+      body: Megjelent a Pirtch új kritikus verziója, érdemes lehet a lehető leghamarabb frissíteni!
+      subject: A %{instance} kiszolgálóhoz kritikus Pirtch frissítések érhetőek el!
     new_moderation_suggestions:
       body: A moderációs listák, amelyre a kiszolgáló fel van iratkozva, új javaslatokkal rendelkeznek.
       subject: 'Új moderációs javaslatok érhetők el ezen: %{instance}!'
@@ -1603,8 +1603,8 @@ hu:
       body_remote: Valaki a %{domain} domainről jelentette %{target}
       subject: 'Új jelentés az alábbi szerveren: %{instance} (#%{id})'
     new_software_updates:
-      body: Új Mastodon verziók jelentek meg, amelyeket érdemes frissíteni!
-      subject: Új Mastodon verziók érhetőek el a %{instance} kiszolgálóhoz!
+      body: Új Pirtch verziók jelentek meg, amelyeket érdemes frissíteni!
+      subject: Új Pirtch verziók érhetőek el a %{instance} kiszolgálóhoz!
     new_trends:
       body: 'A következő elemeket ellenőrizni kell, mielőtt nyilvánosan megjelennének:'
       new_trending_links:
@@ -1627,7 +1627,7 @@ hu:
     boosting_preferences: Megtolási beállítások
     boosting_preferences_info_html: "<strong>Tipp:</strong> A beállításoktól függetlenül, ha <kbd>Shift</kbd> + <kbd>katinttást</kbd> használsz a %{icon} Megtolás ikonon, akkor azonnal megteszi."
     localization:
-      body: A Mastodont önkéntesek fordítják.
+      body: A Pirtcht önkéntesek fordítják.
       guide_link: https://crowdin.com/project/mastodon
       guide_link_text: Bárki közreműködhet.
     sensitive_content: Kényes tartalom
@@ -1665,9 +1665,9 @@ hu:
     delete_account: Felhasználói fiók törlése
     delete_account_html: Felhasználói fiókod törléséhez <a href="%{path}">kattints ide</a>. A rendszer újbóli megerősítést fog kérni.
     description:
-      prefix_invited_by_user: "@%{name} meghív téged, hogy csatlakozz ehhez a Mastodon-kiszolgálóhoz."
-      prefix_sign_up: Regisztrláj még ma a Mastodonra!
-      suffix: Egy fiókkal követhetsz másokat, bejegyzéseket tehetsz közzé, eszmét cserélhetsz más Mastodon szerverek felhasználóival!
+      prefix_invited_by_user: "@%{name} meghív téged, hogy csatlakozz ehhez a Pirtch-kiszolgálóhoz."
+      prefix_sign_up: Regisztrláj még ma a Pirtchra!
+      suffix: Egy fiókkal követhetsz másokat, bejegyzéseket tehetsz közzé, eszmét cserélhetsz más Pirtch szerverek felhasználóival!
     didnt_get_confirmation: Nem kaptál visszaigazoló hivatkozást?
     dont_have_your_security_key: Nincs biztonsági kulcsod?
     forgot_password: Elfelejtetted a jelszavad?
@@ -1707,8 +1707,8 @@ hu:
     setup:
       correct_email: Cím javítása
       email_below_hint_html: Nézd meg a levélszemét mappát, vagy kérj egy újat. Módosíthatod az e-mail-címet, ha az hibás.
-      email_settings_hint_html: A Mastodon használatának megkezdéséhez kattints a(z) %{email} címre küldött hivatkozásra. Itt fogunk várni.
-      email_settings_hint_wait_html: 'A jelentkezésed jóváhagyásra vár. Hamarosan kapnod kell egy e-mailt erre a címre: %{email}. Ha megkapod, akkor kattints a benne lévő hivatkozásra a Mastodon használatának megkezdéséhez. Itt várunk.'
+      email_settings_hint_html: A Pirtch használatának megkezdéséhez kattints a(z) %{email} címre küldött hivatkozásra. Itt fogunk várni.
+      email_settings_hint_wait_html: 'A jelentkezésed jóváhagyásra vár. Hamarosan kapnod kell egy e-mailt erre a címre: %{email}. Ha megkapod, akkor kattints a benne lévő hivatkozásra a Pirtch használatának megkezdéséhez. Itt várunk.'
       link_not_received: Nem kaptad meg a hivatkozást?
       new_confirmation_instructions_sent: Néhány perc múlva új e-mailt fogsz kapni a megerősítési hivatkozással.
       title: Bejövő postaláda ellenőrzése
@@ -1720,7 +1720,7 @@ hu:
       title: 'Bejelentkezés ide: %{domain}'
     sign_up:
       manual_review: A(z) %{domain} regisztrációi a moderátorok kézi felülvizsgálatán mennek át. Hogy segítsd a regisztráció feldolgozását, írj röviden magadról, és hogy miért szeretnél fiókot a(z) %{domain} oldalon.
-      preamble: Egy fiókkal ezen a Mastodon kiszolgálón követhetsz bárkit a födiverzumban, függetlenül attól, hogy az illető fiókja melyik kiszolgálón található.
+      preamble: Egy fiókkal ezen a Pirtch kiszolgálón követhetsz bárkit a födiverzumban, függetlenül attól, hogy az illető fiókja melyik kiszolgálón található.
       title: Állítsuk be a fiókod a %{domain} kiszolgálón.
     status:
       account_status: Fiók állapota
@@ -1736,7 +1736,7 @@ hu:
     user_privacy_agreement_html: Elolvastam és egyetértek az <a href="%{privacy_policy_path}" target="_blank">adatvédemi nyilatkozattal</a>
   author_attribution:
     example_title: Mintaszöveg
-    hint_html: Mastodonon kívül írsz híreket vagy blogbejegyzéseket? Szabályozd, hogyan tüntethetnek fel szerzőként, amikor Mastodonon osztják meg őket.
+    hint_html: Pirtchon kívül írsz híreket vagy blogbejegyzéseket? Szabályozd, hogyan tüntethetnek fel szerzőként, amikor Pirtchon osztják meg őket.
     instructions: 'Győződj meg róla, hogy ez a kód a cikked HTML-jében van:'
     more_from_html: 'Több tőle: %{name}'
     s_blog: "%{name} blogja"
@@ -1844,9 +1844,9 @@ hu:
       subject: E-mail-cím megerősítése
       title: Fogadod %{name} e-mailes híreit?
     notification:
-      create_account: Mastodon-fiók létrehozása
+      create_account: Pirtch-fiók létrehozása
       footer:
-        privacy_html: 'Az e-mailek innen lesznek küldve: %{domain}, egy Mastodon-kiszolgálóról. Hogy megértsd, hogy ez a kiszolgáló hogyan dolgozza fel a személyes adataidat, nézd meg az <a href="%{privacy_policy_path}">Adatvédelmi szabályzatot</a>.'
+        privacy_html: 'Az e-mailek innen lesznek küldve: %{domain}, egy Pirtch-kiszolgálóról. Hogy megértsd, hogy ez a kiszolgáló hogyan dolgozza fel a személyes adataidat, nézd meg az <a href="%{privacy_policy_path}">Adatvédelmi szabályzatot</a>.'
         reason_for_email_html: Azért kapod ezt az e-mailt, mert kérted, hogy e-mailben megkapd %{name} bejegyzéseit. Nem akarod megkapni ezeket a leveleket? <a href="%{unsubscribe_path}">Leiratkozás</a>
       interact_with_this_post:
         one: Interakció ezzel a bejegyzéssel, és hasonlóak felfedezése.
@@ -1889,7 +1889,7 @@ hu:
       title: Az oldal nem megfelelő
     '503': Az oldalt átmeneti kiszolgálóprobléma miatt nem lehet kiszolgálni.
     go_home: Ugrás a kezdőlapra
-    noscript_html: A Mastodon webalkalmazás használatához engedélyezned kell a JavaScriptet. A másik megoldás, hogy kipróbálsz egy platformodnak megfelelő <a href="%{apps_path}">alkalmazást</a>.
+    noscript_html: A Pirtch webalkalmazás használatához engedélyezned kell a JavaScriptet. A másik megoldás, hogy kipróbálsz egy platformodnak megfelelő <a href="%{apps_path}">alkalmazást</a>.
   existing_username_validator:
     not_found: ezzel a névvel nem találtunk helyi felhasználót
     not_found_multiple: nem találtuk %{usernames} felhasználó(ka)t
@@ -2177,10 +2177,10 @@ hu:
     collection_update:
       title_html: "%{name} frissített egy gyűjteményt, amelyben szerepelsz"
     generic:
-      sign_in: Jelentkezz be a Mastodon webalkalmazásba
-      summary_html: Olyan alkalmazást használsz, amely nem támogatja a Mastodon legfrissebb verzióját. %{link} a teljes funkcionalitáshoz.
+      sign_in: Jelentkezz be a Pirtch webalkalmazásba
+      summary_html: Olyan alkalmazást használsz, amely nem támogatja a Pirtch legfrissebb verzióját. %{link} a teljes funkcionalitáshoz.
     moderation_warning:
-      summary_html: Olyan alkalmazást használsz, amely nem támogatja a Mastodon legfrissebb verzióját. %{link}.
+      summary_html: Olyan alkalmazást használsz, amely nem támogatja a Pirtch legfrissebb verzióját. %{link}.
       title: Moderációs figyelmeztetést kaptál.
     severed_relationships:
       summary_html: 'A(z) %{from} egy rendszergazdája felfüggesztette ezt: %{target}, ez azt jelenti, hogy többé nem kapsz értesítést onnan, és nem tudsz interakcióba lépni velük. %{link} az elveszett kapcsolatok felsorolásáért.'
@@ -2281,15 +2281,15 @@ hu:
     public_timelines: Nyilvános idővonalak
   privacy:
     email_subscriptions: Bejegyzések küldése e-mailben
-    email_subscriptions_hint_html: E-mailes regisztrációs űrlap hozzáadása a profilodhoz, amely a kijelentkezett felhasználóknak jelenik meg. Ha a látogátok beírják az e-mail-címüket és kérik, akkor a Mastodon e-maileket fog írni a nyilvános bejegyzéseidről.
-    hint_html: "<strong>Testreszabható a profil és a bejegyzések megjelenése.</strong> A Mastodon számos funkciója segíthet szélesebb közönség elérésében, ha engedélyezve van. Szánj egy percet a beállítások áttekintésére, hogy megbizonyosodj arról, hogy ezek megfelelnek a te felhasználási esetednek."
+    email_subscriptions_hint_html: E-mailes regisztrációs űrlap hozzáadása a profilodhoz, amely a kijelentkezett felhasználóknak jelenik meg. Ha a látogátok beírják az e-mail-címüket és kérik, akkor a Pirtch e-maileket fog írni a nyilvános bejegyzéseidről.
+    hint_html: "<strong>Testreszabható a profil és a bejegyzések megjelenése.</strong> A Pirtch számos funkciója segíthet szélesebb közönség elérésében, ha engedélyezve van. Szánj egy percet a beállítások áttekintésére, hogy megbizonyosodj arról, hogy ezek megfelelnek a te felhasználási esetednek."
     privacy: Adatvédelem
     privacy_hint_html: Szabályozd, hogy mások számára miket szeretnél nyilvánosságra hozni. Az emberek érdekes profilokat és nagyszerű alkalmazásokat fedezhetnek fel, amikor böngésznek mások követései között és látják, hogy mely alkalmazásokból tesznek közzé bejegyzéseket, de az is lehet, hogy inkább elrejtenéd ezeket az infókat.
     reach: Elérés
     reach_hint_html: Szabályozd, hogy szeretnéd-e, hogy új emberek felfedezzenek és kövessenek. Szeretnéd, hogy a bejegyzéseid megjelenjenek a Felfedezés képernyőn? Szeretnéd, hogy mások is lássanak téged a követési ajánlataikban? Szeretnéd automatikusan elfogadni az összes új követőt vagy egyesével szabályozni mindegyiket?
     relays_hint_html: Továbbá feliratkozhatsz előre beállított továbbítókra, melyek szélesebb közösséggel osztják meg a nyilvános bejegyzéseidet a födiverzumban.
     search: Keresés
-    search_hint_html: Irányítsd, hogyan találjanak meg. Szeretnéd, hogy az emberek megtaláljanak az alapján, amiről nyilvános bejegyzést írtál? Szeretnéd, hogy a Mastodonon kívüli emberek megtalálják a profilodat, amikor az interneten keresnek? Ne feledd, hogy a nyilvános információk esetében nem garantálható az összes keresőmotorból való teljes kizárás.
+    search_hint_html: Irányítsd, hogyan találjanak meg. Szeretnéd, hogy az emberek megtaláljanak az alapján, amiről nyilvános bejegyzést írtál? Szeretnéd, hogy a Pirtchon kívüli emberek megtalálják a profilodat, amikor az interneten keresnek? Ne feledd, hogy a nyilvános információk esetében nem garantálható az összes keresőmotorból való teljes kizárás.
     title: Adatvédelem és elérés
     view_relays: Saját továbbítók kezelése
   privacy_policy:
@@ -2400,7 +2400,7 @@ hu:
     aliases: Fiók aliasok
     appearance: Megjelenés
     authorized_apps: Jóváhagyott alkalmazások
-    back: Vissza a Mastodonhoz
+    back: Vissza a Pirtchhoz
     development: Fejlesztőknek
     edit_profile: Profil szerkesztése
     export: Exportálás
@@ -2474,9 +2474,9 @@ hu:
       direct: Privát említés
       private: Csak követőknek
       public: Nyilvános
-      public_long: Bárki a Mastodonon és azon kívül
+      public_long: Bárki a Pirtchon és azon kívül
       unlisted: Csendes nyilvános
-      unlisted_long: Elrejtve a Mastodon keresési találataiban, a felkapottak között és a nyilvános idővonalakon
+      unlisted_long: Elrejtve a Pirtch keresési találataiban, a felkapottak között és a nyilvános idővonalakon
   statuses_cleanup:
     enabled: Régi bejegyzések automatikus törlése
     enabled_hint: Automatikusan törli a bejegyzéseidet, ahogy azok elérik a megadott korhatárt, kivéve azokat, melyek illeszkednek valamely alábbi kivételre
@@ -2527,7 +2527,7 @@ hu:
     review_link: Felhasználási feltételek áttekintése
     title: A(z) %{domain} felhasználási feltételei megváltoznak
   themes:
-    default: Mastodon
+    default: Pirtch
   time:
     formats:
       default: "%Y. %b %d., %H:%M"
@@ -2553,7 +2553,7 @@ hu:
     recovery_codes_regenerated: A visszaállítási kódokat sikeresen újrageneráltuk
     recovery_instructions_html: A visszaállítási kódok egyikének segítségével tudsz majd belépni, ha elveszítenéd a telefonod. <strong>Tartsd biztos helyen a visszaállítási kódjaid</strong>! Például nyomtasd ki őket és tárold a többi fontos iratoddal együtt.
     resume_app_authorization: Alkalmazás jogosultság-ellenőrzésének folytatása
-    role_requirement: A(z) %{domain} megköveteli a kétlépcsős hitelesítés beállítása a Mastodon használata előtt.
+    role_requirement: A(z) %{domain} megköveteli a kétlépcsős hitelesítés beállítása a Pirtch használata előtt.
     webauthn: Biztonsági kulcsok
   unsubscriptions:
     create:
@@ -2562,7 +2562,7 @@ hu:
         confirmation_html: 'Már nem fogsz leveleket kapni róla: %{name}.'
       title: Leiratkoztál
       user:
-        confirmation_html: 'Már nem fogsz %{type}et kapni a Mastodontól innnen: %{domain}.'
+        confirmation_html: 'Már nem fogsz %{type}et kapni a Pirtchtól innnen: %{domain}.'
     notification_emails:
       favourite: kedvencnek jelölésről szóló értesítő levelek
       follow: követésről szóló értesítő levelek
@@ -2575,7 +2575,7 @@ hu:
         confirmation_html: Nem fogsz többé leveleket kapni, ha ez a fiók új bejegyzéseket tesz közzé.
         title: 'Leiratkozol róla: %{name}?'
       user:
-        confirmation_html: 'Már nem fogsz %{type}et kapni a Mastodontól innnen: %{domain}.'
+        confirmation_html: 'Már nem fogsz %{type}et kapni a Pirtchtól innnen: %{domain}.'
         title: Leiratkozol a %{type}ről?
   user_mailer:
     announcement_published:
@@ -2594,7 +2594,7 @@ hu:
       subtitle: A fellebbezésedet visszautasították.
       title: Fellebbezés visszautasítva
     backup_ready:
-      explanation: A Mastodon fiókod teljes biztonsági mentését kérted.
+      explanation: A Pirtch fiókod teljes biztonsági mentését kérted.
       extra: Már letöltésre kész!
       subject: Az adataidról készült archív letöltésre kész
       title: Archiválás
@@ -2663,7 +2663,7 @@ hu:
       apps_android_action: Beszerzés a Google Play-en
       apps_ios_action: Letöltés az App Store-ból
       apps_step: Hivatalos alkalmazásaink letöltése.
-      apps_title: Mastodon alkalmazások
+      apps_title: Pirtch alkalmazások
       checklist_subtitle: 'Indulás a közösségi érintkezés új élvonalába:'
       checklist_title: Üdvözlő ellenőrzőlista
       edit_profile_action: Személyre szabás
@@ -2671,16 +2671,16 @@ hu:
       edit_profile_title: Profil testreszabása
       explanation: Néhány tipp a kezdeti lépésekhez
       feature_action: További információk
-      feature_audience: A Mastodon egyedülálló lehetőséget biztosít arra, hogy közvetítők nélkül kezeld a közönségedet. A saját infrastruktúrádra telepített Mastodon lehetővé teszi, hogy kövess másokat, és ők is tudjanak követni bármely más online Mastodon-kiszolgálóról, és ez ne legyen saját magadon kívül senki más irányítása alatt.
+      feature_audience: A Pirtch egyedülálló lehetőséget biztosít arra, hogy közvetítők nélkül kezeld a közönségedet. A saját infrastruktúrádra telepített Pirtch lehetővé teszi, hogy kövess másokat, és ők is tudjanak követni bármely más online Pirtch-kiszolgálóról, és ez ne legyen saját magadon kívül senki más irányítása alatt.
       feature_audience_title: Építsd magabiztosan a közönségedet
-      feature_control: Te tudod legjobban, hogy mit szeretnél látni a kezdőlapodon. Nincsenek algoritmusok vagy reklámok, melyek pazarolnák az idődet. Kövess bárkit, bármelyik Mastodon-kiszolgálón, egyetlen fiókkal, és fogadd a bejegyzéseiket időrendi sorrendben, így a saját ízlésednek tetszővé teheted az internet egy kis szegletét.
+      feature_control: Te tudod legjobban, hogy mit szeretnél látni a kezdőlapodon. Nincsenek algoritmusok vagy reklámok, melyek pazarolnák az idődet. Kövess bárkit, bármelyik Pirtch-kiszolgálón, egyetlen fiókkal, és fogadd a bejegyzéseiket időrendi sorrendben, így a saját ízlésednek tetszővé teheted az internet egy kis szegletét.
       feature_control_title: Vedd kézbe az idővonalad feletti irányítást
-      feature_creativity: A Mastodon támogatja a hangot, a videót és a képeket tartalmazó bejegyzéseket, az akadálymentesítési leírásokat, a szavazásokat, a tartalmi figyelmeztetéseket, az animált profilképeket, az egyéni emodzsikat, a bélyegképek körbevágását és még több mindent, hogy segítsen az online önkifejezésben. Tegyél közzé műalkotásokat, zenét vagy podcastet, a Mastodonra számíthatsz.
+      feature_creativity: A Pirtch támogatja a hangot, a videót és a képeket tartalmazó bejegyzéseket, az akadálymentesítési leírásokat, a szavazásokat, a tartalmi figyelmeztetéseket, az animált profilképeket, az egyéni emodzsikat, a bélyegképek körbevágását és még több mindent, hogy segítsen az online önkifejezésben. Tegyél közzé műalkotásokat, zenét vagy podcastet, a Pirtchra számíthatsz.
       feature_creativity_title: Páratlan kreativitás
-      feature_moderation: A Mastodon visszaadja a döntést a te kezedbe. Minden kiszolgáló saját szabályokkal rendelkezik, melyeket helyben tartatnak be, és nem központilag, mint a céges közösségi médiánál, így a lehető legrugalmasabban lehet válaszolni emberek különböző csoportjainak igényeire. Csatlakozz egy kiszolgálóhoz, melynek egyetértesz a szabályaival, vagy készíts egy sajátot.
+      feature_moderation: A Pirtch visszaadja a döntést a te kezedbe. Minden kiszolgáló saját szabályokkal rendelkezik, melyeket helyben tartatnak be, és nem központilag, mint a céges közösségi médiánál, így a lehető legrugalmasabban lehet válaszolni emberek különböző csoportjainak igényeire. Csatlakozz egy kiszolgálóhoz, melynek egyetértesz a szabályaival, vagy készíts egy sajátot.
       feature_moderation_title: Moderálás, ahogy annak lennie kell
       follow_action: Követés
-      follow_step: A Mastodon az érdekes emberek követéséről szól.
+      follow_step: A Pirtch az érdekes emberek követéséről szól.
       follow_title: Kezdőlapi hírfolyam testreszabása
       follows_subtitle: Jól ismert fiókok követése
       follows_title: Kit érdemes követni
@@ -2694,10 +2694,10 @@ hu:
       post_action: Bejegyzés írása
       post_step: Köszöntsd a világot szöveggel, fotókkal, videókkal vagy szavazásokkal.
       post_title: Az első bejegyzés létrehozása
-      share_step: Tudasd az ismerőseiddel, hogyan találhatnak meg a Mastodonon.
-      share_title: Oszd meg a Mastodon profilodat
+      share_step: Tudasd az ismerőseiddel, hogyan találhatnak meg a Pirtchon.
+      share_title: Oszd meg a Pirtch profilodat
       sign_in_action: Bejelentkezés
-      subject: Üdvözöl a Mastodon
+      subject: Üdvözöl a Pirtch
       title: Üdv a fedélzeten, %{name}!
   users:
     follow_limit_reached: Nem követhetsz több, mint %{limit} embert
@@ -2714,7 +2714,7 @@ hu:
   verification:
     extra_instructions_html: <strong>Tipp:</strong> A hivatkozás a weboldaladon lehet láthatatlan. A fontos rész a <code>rel="me"</code>, mely megakadályozza, hogy mások a nevedben lépjenek fel olyan oldalakon, ahol van felhasználók által előállított tartalom. A <code>link</code> tag-et az oldal fejlécében is használhatod az <code>a</code> tag helyett, de a HTML-nek elérhetőnek kell lennie JavaScript futtatása nélkül is.
     here_is_how: Itt van, hogyan kell
-    hint_html: "<strong>A személyazonosságod ellenőrizhetősége a Mastodonon mindenki számára elérhető.</strong> Ez nyílt webes szabványok alapján, most és mindörökké szabadon és ingyenesen történik. Ehhez csak egy saját weboldalra van szükséged, mely alapján mások felismernek téged. Ha a profilodról erre a weboldalra hivatkozol, mi ellenőrizzük, hogy erről az oldalról visszahivatkozol-e a profilodra, és siker esetén erről vizuális jelzést is adunk a profilodon."
+    hint_html: "<strong>A személyazonosságod ellenőrizhetősége a Pirtchon mindenki számára elérhető.</strong> Ez nyílt webes szabványok alapján, most és mindörökké szabadon és ingyenesen történik. Ehhez csak egy saját weboldalra van szükséged, mely alapján mások felismernek téged. Ha a profilodról erre a weboldalra hivatkozol, mi ellenőrizzük, hogy erről az oldalról visszahivatkozol-e a profilodra, és siker esetén erről vizuális jelzést is adunk a profilodon."
     instructions_html: Az alábbi kódot másold be a weboldalad HTML kódjába. Ezután add hozzá a weboldalad címét a profilod egyik extra mezőjéhez a "Profil szerkesztése" fülön és mentsd a változásokat.
     verification: Ellenőrzés
     verified_links: Ellenőrzött hivatkozásaid
@@ -2737,5 +2737,5 @@ hu:
     not_supported: Ez a böngésző nem támogatja a biztonsági kulcsokat
     registered_on: 'Regisztráció ekkor: %{date}'
   wrapstodon:
-    description: Nézd meg, hogy %{name} hogyan használta a Mastodont az éven!
+    description: Nézd meg, hogy %{name} hogyan használta a Pirtcht az éven!
     title: Wrapstodon %{year} – %{name}

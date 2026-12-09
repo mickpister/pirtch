@@ -10,7 +10,7 @@ class MigrateDefaultThemeSetting < ActiveRecord::Migration[8.0]
     return unless setting.present? && setting.attributes['value'].present?
 
     theme = YAML.safe_load(setting.attributes['value'], permitted_classes: [ActiveSupport::HashWithIndifferentAccess, Symbol])
-    return unless %w(mastodon-light contrast system).include?(theme)
+    return unless %w(pirtch-light contrast system).include?(theme)
 
     setting.update_column('value', "--- default\n")
   end

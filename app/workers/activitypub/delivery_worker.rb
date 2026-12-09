@@ -67,7 +67,7 @@ class ActivityPub::DeliveryWorker
           elsif response_error_unsalvageable?(response) || unsalvageable_authorization_failure?(response)
             @unsalvageable = true
           else
-            raise Mastodon::UnexpectedResponseError, response
+            raise Pirtch::UnexpectedResponseError, response
           end
         end
       end

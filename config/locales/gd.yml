@@ -1,11 +1,11 @@
 ---
 gd:
   about:
-    about_mastodon_html: 'An lìonra sòisealta dhan àm ri teachd: Gun sanasachd, gun chaithris corporra, dealbhadh beusail agus dì-mheadhanachadh! Gabh sealbh air an dàta agad fhèin le Mastodon!'
+    about_pirtch_html: 'An lìonra sòisealta dhan àm ri teachd: Gun sanasachd, gun chaithris corporra, dealbhadh beusail agus dì-mheadhanachadh! Gabh sealbh air an dàta agad fhèin le Pirtch!'
     contact_missing: Cha deach a shuidheachadh
     contact_unavailable: Chan eil seo iomchaidh
     default_thumbnail_description: Tha dà mhastodon cartùin (seo ainmhidhean coltach ri ailbheanan) le fiamh-ghàire orra a’ sadadh plèana pàipear eatorra. Tha speur gorm ’s planaidean a’ fleòdradh mun timcheall le craobhan is barrachd mhastodonaichean orra.
-    hosted_on: Mastodon ’ga òstadh air %{domain}
+    hosted_on: Pirtch ’ga òstadh air %{domain}
     title: Mu dhèidhinn
   accounts:
     api_errors:
@@ -620,7 +620,7 @@ gd:
       index:
         disabled:
           cannot_be_enabled: Cha do chuir an solaraiche teicnigeach agad an gleus seo an comas air an fhrithealaiche agad.
-          description: Leigidh an gleus seo le cunntasan sònraichte widget a chur ris na pròifilean aca a bheir comas do dh’aoighean aig nach eil cunntas Mastodon am postaichean fhaighinn air a’ phost-d.
+          description: Leigidh an gleus seo le cunntasan sònraichte widget a chur ris na pròifilean aca a bheir comas do dh’aoighean aig nach eil cunntas Pirtch am postaichean fhaighinn air a’ phost-d.
           get_started: Dèan toiseach-tòiseachaidh
         lead: Leigidh seo le aoighean postaichean o chunntasan sònraichte air an fhrithealaiche seo fhaighinn air a’ phost-d.
         title: Cuairt-litrichean puist-d
@@ -1117,7 +1117,7 @@ gd:
               cluster_health_red_html: Tha droch-shlàinte air bagaid Elasticsearch (staid dhearg), chan eil gleusan an luirg ri fhaighinn
               cluster_health_yellow_html: Tha droch-shlàinte air bagaid Elasticsearch (staid bhuidhe), bu chòir dhut sgrùdadh carson
               index_mismatch_html: Tha mapachaidhean nan inneacsan Elasticsearch ro shean. Ruith <code>tootctl search deploy --only=%{mismatched_indexes_str}</code>
-              preset_html: Tha iomadh nòd aig a’ bhagaid Elasticsearch agad ach cha deach Mastodon a rèiteachadh gus an cleachdadh uile
+              preset_html: Tha iomadh nòd aig a’ bhagaid Elasticsearch agad ach cha deach Pirtch a rèiteachadh gus an cleachdadh uile
               preset_single_node_html: Chan eil ach aon nòd a-mhàin air a’ bhagaid Elasticsearch agad, bu chòir dhut <code>single_node_cluster</code> a chur air <code>ES_PRESET</code>
               reset_chewy_html: Tha inneacs siostam Elasticsearch ro shean ri linn atharrachadh roghainne. Ruith <code>tootctl search deploy --reset-chewy</code> airson ùrachadh
               running_check_html: Cha b’ urrainn dhuinn ceangal ri Elasticsearch. Dearbh thu bheil e a’ ruith no cuir an lorg làn-teacsa à comas
@@ -1168,13 +1168,13 @@ gd:
           error:
             title: Thachair mearachd le toirt sùil airson ùrachaidhean a’ bhathair-bhog
           ok:
-            title: Tha an t-ionstans Mastodon agad cho ùr ’s a ghabhas
+            title: Tha an t-ionstans Pirtch agad cho ùr ’s a ghabhas
           pending:
             lead:
-              patch_html: Tha ùrachadh Mastodon le càraidhean ri fhaighinn
+              patch_html: Tha ùrachadh Pirtch le càraidhean ri fhaighinn
               regular_html: Tha tionndadh ùr de Mhastodon ri fhaighinn
-              urgent_html: Tha ùrachadh èiginneach air Mastodon ri fhaighinn, ùraich cho luath ’s a ghabhas
-            title: Ùraich an t-ionstans Mastodon agad
+              urgent_html: Tha ùrachadh èiginneach air Pirtch ri fhaighinn, ùraich cho luath ’s a ghabhas
+            title: Ùraich an t-ionstans Pirtch agad
           running:
             title: Tha am frithealaiche a’ toirt sùil a bheil ùrachadh bathair-bhog ri dhèiligeadh ann
           unprocessed:
@@ -1196,8 +1196,8 @@ gd:
         rules_hint: Tha roinn sònraichte ann dha na riaghailtean air am bu chòir an luchd-cleachdaidh agad a leantainn.
         title: Mu dhèidhinn
       allow_referrer_origin:
-        desc: Nuair a bhriogas an luchd-cleachdaidh agad ceanglaichean gu làraichean air ann taobh a-muigh, dh’fhaoidte gun cuir am brabhsair aca seòladh an fhrithealaiche Mastodon agad thuca mar an referrer. Cuir seo à comas ma dh’aithnicheadh sin an luchd-cleachdaidh fa leth agad, can mas e frithealaiche Mastodon pearsanta a th’ ann.
-        title: Ceadaich gum faic làraichean air an taobh a-muigh an fhrithealaiche Mastodon agad mar thùs trafaige
+        desc: Nuair a bhriogas an luchd-cleachdaidh agad ceanglaichean gu làraichean air ann taobh a-muigh, dh’fhaoidte gun cuir am brabhsair aca seòladh an fhrithealaiche Pirtch agad thuca mar an referrer. Cuir seo à comas ma dh’aithnicheadh sin an luchd-cleachdaidh fa leth agad, can mas e frithealaiche Pirtch pearsanta a th’ ann.
+        title: Ceadaich gum faic làraichean air an taobh a-muigh an fhrithealaiche Pirtch agad mar thùs trafaige
       appearance:
         preamble: Gnàthaich eadar-aghaidh-lìn Mhastodon.
         title: Coltas
@@ -1209,14 +1209,14 @@ gd:
         title: Iarr air cleachdaichean ùra gum fuasgail iad CAPTCHA gus an cunntas aca a dhearbhadh
       content_retention:
         danger_zone: Earrann chunnartach
-        preamble: Stiùirich mar a tha susbaint an luchd-cleachdaidh ’ga stòradh ann am Mastodon.
+        preamble: Stiùirich mar a tha susbaint an luchd-cleachdaidh ’ga stòradh ann am Pirtch.
         title: Glèidheadh na susbaint
       default_noindex:
         desc_html: Bidh buaidh air a h-uile cleachdaiche nach do dh’atharraich an roghainn seo dhaibh fhèin
         title: Thoir air falbh ro-aonta nan cleachdaichean air inneacsadh le einnseanan-luirg mar a’ bhun-roghainn
       discovery:
         follow_recommendations: Molaidhean leantainn
-        preamble: Tha tighinn an uachdar susbainte inntinniche fìor-chudromach airson toiseach-tòiseachaidh an luchd-cleachdaidh ùr nach eil eòlach air duine sam bith air Mastodon, ma dh’fhaoidte. Stiùirich mar a dh’obraicheas gleusan an rùrachaidh air an fhrithealaiche agad.
+        preamble: Tha tighinn an uachdar susbainte inntinniche fìor-chudromach airson toiseach-tòiseachaidh an luchd-cleachdaidh ùr nach eil eòlach air duine sam bith air Pirtch, ma dh’fhaoidte. Stiùirich mar a dh’obraicheas gleusan an rùrachaidh air an fhrithealaiche agad.
         profile_directory: Eòlaire nam pròifil
         public_timelines: Loidhnichean-ama poblach
         title: Rùrachadh
@@ -1265,7 +1265,7 @@ gd:
     skip_to_content: Thoir leum dhan t-susbaint
     software_updates:
       critical_update: Èiginneach – ùraich cho luath ’s a ghabhas
-      description: Mholamaid gun cùm thu an stàladh agad de Mhastodon ùraichte ach am faigh thu buannachd às na càraidhean ’s gleusan as ùire. A bharrachd air sin, bidh e èiginneach aig amannan gun ùraich thu Mastodon gun dàil airson duilgheadasan tèarainteachd a sheachnadh. Seo as adhbhar gun doir Mastodon sùil airson ùrachaidhean gach leth-uair a thìde ’s gun cuir e brath thugad a-rèir nan roghainnean puist-d agad.
+      description: Mholamaid gun cùm thu an stàladh agad de Mhastodon ùraichte ach am faigh thu buannachd às na càraidhean ’s gleusan as ùire. A bharrachd air sin, bidh e èiginneach aig amannan gun ùraich thu Pirtch gun dàil airson duilgheadasan tèarainteachd a sheachnadh. Seo as adhbhar gun doir Pirtch sùil airson ùrachaidhean gach leth-uair a thìde ’s gun cuir e brath thugad a-rèir nan roghainnean puist-d agad.
       documentation_link: Barrachd fiosrachaidh
       nearing_eol: Chan fhaigh am branch a tha thu a’ cleachdadh taic tuilleadh on %{date} a-mach, beachdaich air ùrachadh.
       release_notes: Nòtaichean sgaoilidh
@@ -1502,17 +1502,17 @@ gd:
       webhook: Webhook
   admin_mailer:
     auto_close_registrations:
-      body: Ri linn dìth gnìomhachd nam maor o chionn goirid, dh’atharraich Mastodon modh nan clàraidhean aig %{instance} ach am feum cunntasan ùra aontachadh a làimh leis an amas gun dèid %{instance} a dhìon o chleachdadh air dòighean droch-rùnach. ’S urrainn dhut na clàraidhean fhosgladh a-rithist uair sam bith.
+      body: Ri linn dìth gnìomhachd nam maor o chionn goirid, dh’atharraich Pirtch modh nan clàraidhean aig %{instance} ach am feum cunntasan ùra aontachadh a làimh leis an amas gun dèid %{instance} a dhìon o chleachdadh air dòighean droch-rùnach. ’S urrainn dhut na clàraidhean fhosgladh a-rithist uair sam bith.
       subject: Feumaidh clàradh le %{instance} aontachadh a-nis
     end_of_support_out_of_support_warning:
       body: Chan eil taic tuilleadh ris an tionndadh de Mhastodon a tha am frithealaiche agad a chleachdadh. Mholamaid gun dèan thu ùrachadh cho luath ’s a ghabhas!
-      subject: Chan eil taic tuilleadh ri Mastodon %{branch} a tha ’ga chleachdadh air %{instance}!
+      subject: Chan eil taic tuilleadh ri Pirtch %{branch} a tha ’ga chleachdadh air %{instance}!
     end_of_support_three_months_warning:
       body: Cha bhi taic tuilleadh ris an tionndadh de Mhastodon a tha am frithealaiche a’ cleachdadh an ceann 3 mìosan. Mholamaid gun dèan thu ùrachadh gu branch nas ùire roimhe sin.
-      subject: Thig an taic ri Mastodon %{branch} a tha ’ga chleachdadh air %{instance} gu crìch an ceann 3 mìosan.
+      subject: Thig an taic ri Pirtch %{branch} a tha ’ga chleachdadh air %{instance} gu crìch an ceann 3 mìosan.
     end_of_support_two_weeks_warning:
       body: Cha bhi taic tuilleadh ris an tionndadh de Mhastodon a tha am frithealaiche a’ cleachdadh an ceann 2 mhìos. Mholamaid gun dèan thu ùrachadh gu branch nas ùire roimhe sin.
-      subject: Thig an taic ri Mastodon %{branch} a tha ’ga chleachdadh air %{instance} gu crìch an ceann 2 mhìos.
+      subject: Thig an taic ri Pirtch %{branch} a tha ’ga chleachdadh air %{instance} gu crìch an ceann 2 mhìos.
     new_appeal:
       actions:
         delete_statuses: sguabadh às nam postaichean aca
@@ -1527,7 +1527,7 @@ gd:
       subject: Tha %{username} ag ath-thagradh co-dhùnadh na maorsainneachd air %{instance}
     new_critical_software_updates:
       body: Chaidh tionndaidhean èiginneach ùra de Mhastodon a sgaoileadh, bu chòir dhut ùrachadh cho luath ’s a ghabhas!
-      subject: Tha ùrachaidhean èiginneach air Mastodon ri fhaighinn dha %{instance}!
+      subject: Tha ùrachaidhean èiginneach air Pirtch ri fhaighinn dha %{instance}!
     new_pending_account:
       body: Chì thu mion-fhiosrachadh a’ chunntais ùir gu h-ìosal. ’S urrainn dhut gabhail ris an iarrtas seo no a dhiùltadh.
       subject: Tha cunntas ùr air %{instance} a’ feitheamh air lèirmheas (%{username})
@@ -1560,7 +1560,7 @@ gd:
     boosting_preferences: Roghainnean brosnachaidh
     boosting_preferences_info_html: "<strong>Gliocas:</strong> Ge b’ e dè na roghainnean, ma nì thu<kbd>Shift</kbd> + <kbd>Briogadh</kbd> air ìomhaigheag%{icon} a’ bhrosnachaidh, thèid a bhrosnachadh sa bhad."
     localization:
-      body: Tha Mastodon ’ga eadar-theangachadh le saor-thoilich.
+      body: Tha Pirtch ’ga eadar-theangachadh le saor-thoilich.
       guide_link: https://crowdin.com/project/mastodon
       guide_link_text: "’S urrainn do neach sam bith cuideachadh."
     sensitive_content: Susbaint fhrionasach
@@ -1599,8 +1599,8 @@ gd:
     delete_account_html: Nam bu mhiann leat an cunntas agad a sguabadh às, <a href="%{path}">nì thu an-seo e</a>. Thèid dearbhadh iarraidh ort.
     description:
       prefix_invited_by_user: Thug @%{name} cuireadh dhut ach am faigh thu ballrachd air an fhrithealaiche seo de Mhastodon!
-      prefix_sign_up: Clàraich le Mastodon an-diugh!
-      suffix: Le cunntas, ’s urrainn dhut daoine a leantainn, naidheachdan a phostadh agus conaltradh leis an luchd-chleachdaidh air frithealaiche Mastodon sam bith is a bharrachd!
+      prefix_sign_up: Clàraich le Pirtch an-diugh!
+      suffix: Le cunntas, ’s urrainn dhut daoine a leantainn, naidheachdan a phostadh agus conaltradh leis an luchd-chleachdaidh air frithealaiche Pirtch sam bith is a bharrachd!
     didnt_get_confirmation: Nach d’fhuair thu an ceangal dearbhaidh?
     dont_have_your_security_key: Nach eil iuchair tèarainteachd agad?
     forgot_password: Na dhìochuimhnich thu am facal-faire agad?
@@ -1640,8 +1640,8 @@ gd:
     setup:
       correct_email: Ceartaich am post-d
       email_below_hint_html: Thoir sùil air pasgan an spama agad no iarr fear eile. ’S urrainn dhut an seòladh puist-d agad a chur ceart ma tha e ceàrr.
-      email_settings_hint_html: Briog air a’ cheangal a chuir sinn gu %{email} airson tòiseachadh air Mastodon a chleachdadh. Fuirichidh sinn ort an-seo.
-      email_settings_hint_wait_html: Tha d’ iarrtas ’ga sgrùdadh. Bu chòir dhut post-d fhaighinn air %{email} a dh’aithghearr. Nuair a bhios ru air fhaighinn, briog air a’ cheangal a thòiseachadh air Mastodon a chleachdadh. Fuirichidh sinn ort an-seo.
+      email_settings_hint_html: Briog air a’ cheangal a chuir sinn gu %{email} airson tòiseachadh air Pirtch a chleachdadh. Fuirichidh sinn ort an-seo.
+      email_settings_hint_wait_html: Tha d’ iarrtas ’ga sgrùdadh. Bu chòir dhut post-d fhaighinn air %{email} a dh’aithghearr. Nuair a bhios ru air fhaighinn, briog air a’ cheangal a thòiseachadh air Pirtch a chleachdadh. Fuirichidh sinn ort an-seo.
       link_not_received: Nach d’fhuair thu ceangal?
       new_confirmation_instructions_sent: Gheibh thu post-d ùr le ceangal dearbhaidh an ceann corra mionaid!
       title: Thoir sùil air a’ bhogsa a-steach agad
@@ -1653,7 +1653,7 @@ gd:
       title: Clàraich a-steach gu %{domain}
     sign_up:
       manual_review: Nì na maoir againn lèirmheas a làimh air clàraidhean air %{domain}. Airson ar cuideachadh le làimhseachadh do chlàraidh, sgrìobh beagan mu do dhèidhinn agus carson a tha thu ag iarraidh cunntas air %{domain}.
-      preamble: Le cunntas air an fhrithealaiche Mastodon seo, ’s urrainn dhut neach sam bith a leantainn air a’ cho-shaoghal, ge b’ e càit a bheil an cunntas aca-san ’ga òstadh.
+      preamble: Le cunntas air an fhrithealaiche Pirtch seo, ’s urrainn dhut neach sam bith a leantainn air a’ cho-shaoghal, ge b’ e càit a bheil an cunntas aca-san ’ga òstadh.
       title: Suidhicheamaid %{domain} dhut.
     status:
       account_status: Staid a’ chunntais
@@ -1669,7 +1669,7 @@ gd:
     user_privacy_agreement_html: Leugh mi is tha mi ag aontachadh ris a’ <a href="%{privacy_policy_path}" target="_blank">phoileasaidh prìobhaideachd</a>
   author_attribution:
     example_title: Ball-sampaill teacsa
-    hint_html: An sgrìobh thu naidheachdan no bloga taobh a-muigh Mhastodon? Stiùirich mar a thèid iomradh a thoirt ort nuair a bhios na h-artaigilean agad ’gan co-roinneadh air Mastodon.
+    hint_html: An sgrìobh thu naidheachdan no bloga taobh a-muigh Mhastodon? Stiùirich mar a thèid iomradh a thoirt ort nuair a bhios na h-artaigilean agad ’gan co-roinneadh air Pirtch.
     instructions: 'Dèan cinnteach gu bheil an còd seo am broinn HTML an artaigil agad:'
     more_from_html: Barrachd o %{name}
     s_blog: Bloga aig %{name}
@@ -1777,7 +1777,7 @@ gd:
       subject: Dearbh an seòladh puist-d agad
       title: A bheil thu airson naidheachdan %{name} fhaighinn air a’ phost-d?
     notification:
-      create_account: Cruthaich cunntas Mastodon
+      create_account: Cruthaich cunntas Pirtch
       footer:
         privacy_html: Thèid puist-d a chur o %{domain}, seo frithealaiche le cumhachd Mhastodon. Airson tuigsinn mar a nì am frithealaiche seo pròiseasadh air an dàta phearsanta agad, faic am <a href="%{privacy_policy_path}">poileasaidh prìobhaideachd</a>.
         reason_for_email_html: Fhuair thu am post-d seo on a chuir thu romhad naidheachdan %{name} fhaighinn air a’ phost-d. Nach eil thu airson na puist-d seo fhaighinn? <a href="%{unsubscribe_path}">Cuir crìoch air an fho-sgrìobhadh</a>
@@ -1824,7 +1824,7 @@ gd:
       title: Chan eil an duilleag seo mar bu chòir
     '503': Cha b’ urrainn an duilleag fhrithealadh ri linn mearachd sealach an fhrithealaiche.
     go_home: Dhachaigh
-    noscript_html: Airson aplacaid-lìn Mastodon a chleachdadh, cuir JavaScript an comas. Mar roghainn eile, ’s urrainn dhut fear dhe na <a href="%{apps_path}">cliantan tùsail</a> airson Mastodon dhan ùrlar agad fheuchainn.
+    noscript_html: Airson aplacaid-lìn Pirtch a chleachdadh, cuir JavaScript an comas. Mar roghainn eile, ’s urrainn dhut fear dhe na <a href="%{apps_path}">cliantan tùsail</a> airson Pirtch dhan ùrlar agad fheuchainn.
   existing_username_validator:
     not_found: cha b’ urrainn dhuinn cleachdaiche ionadail a lorg air a bheil an t-ainm-cleachdaiche seo
     not_found_multiple: cha b’ urrainn dhuinn %{usernames} a lorg
@@ -2264,14 +2264,14 @@ gd:
     public_timelines: Loidhnichean-ama poblach
   privacy:
     email_subscriptions: Cuir postaichean air a’ phost-d
-    email_subscriptions_hint_html: Cuir foirm clàradh puist-d ris a’ phròifil agad a nochdas do chleachdaichean nach do rinn clàradh a-steach. Nuair a chuireas aoighean an seòladh puist-d aca a-steach is ma ghabhas iad ris, cuiridh Mastodon naidheachdan mu na postaichean poblach agad thuca air a’ phost-d.
-    hint_html: "<strong>Gnàthaich an dòigh air an dèid a’ phròifil ’s na postaichean agad a lorg.</strong> Tha grunn ghleusan aig Mastodon a chuidicheas ach an ruig thu èisteachd nas fharsainge nuair a bhios iad an comas. Thoir sùil air na roghainnean seo a dhèanamh cinnteach gum freagair iad ri d’ fheumalachdan."
+    email_subscriptions_hint_html: Cuir foirm clàradh puist-d ris a’ phròifil agad a nochdas do chleachdaichean nach do rinn clàradh a-steach. Nuair a chuireas aoighean an seòladh puist-d aca a-steach is ma ghabhas iad ris, cuiridh Pirtch naidheachdan mu na postaichean poblach agad thuca air a’ phost-d.
+    hint_html: "<strong>Gnàthaich an dòigh air an dèid a’ phròifil ’s na postaichean agad a lorg.</strong> Tha grunn ghleusan aig Pirtch a chuidicheas ach an ruig thu èisteachd nas fharsainge nuair a bhios iad an comas. Thoir sùil air na roghainnean seo a dhèanamh cinnteach gum freagair iad ri d’ fheumalachdan."
     privacy: Prìobhaideachd
     privacy_hint_html: Stiùirich na tha thu airson foillseachadh do chàch. Gheibh daoine lorg air pròifilean inntinneach is deagh aplacaidean a’ brabhsadh cò tha daoine eile a’ leantainn ’s a’ faicinn nan aplacaidean a chleachdas iad airson postadh ach dh’fhaoidte gum b’ fheàrr leat seo a chumail falaichte.
     reach: Ruigse
     reach_hint_html: Stiùirich am bu mhiann leat gun rùraich ’s gun lean daoine ùra thu gus nach bu mhiann. A bheil thu airson ’s gun nochd na postaichean agad air duilleag an rùrachaidh? No gum faic càch thu am measg nam molaidhean leantainn aca? An gabh thu ri luchd-leantainn ùr sam bith gu fèin-obrachail no an cùm thu fhèin smachd air gach neach fa leth?
     search: Lorg
-    search_hint_html: Stiùirich an dòigh air an dèid do lorg. Am bu mhiann leat gun lorg daoine thu leis na phostaich thu gu poblach? Am bu mhiann leat gun lorg daoine taobh a-muigh Mastodon a’ phròifil agad nuair a bhios iad a lorg an lìn? Thoir an aire nach urrainn dhuinn gealladh le cinnt gun dèid am fiosrachadh poblach agad a dhùnadh a-mach gu tur às gach einnsean-luirg poblach.
+    search_hint_html: Stiùirich an dòigh air an dèid do lorg. Am bu mhiann leat gun lorg daoine thu leis na phostaich thu gu poblach? Am bu mhiann leat gun lorg daoine taobh a-muigh Pirtch a’ phròifil agad nuair a bhios iad a lorg an lìn? Thoir an aire nach urrainn dhuinn gealladh le cinnt gun dèid am fiosrachadh poblach agad a dhùnadh a-mach gu tur às gach einnsean-luirg poblach.
     title: Prìobhaideachd ’s ruigse
   privacy_policy:
     title: Poileasaidh prìobhaideachd
@@ -2354,7 +2354,7 @@ gd:
     current_session: An seisean làithreach
     date: Ceann-là
     description: "%{browser} air %{platform}"
-    explanation: Seo na bhrabhsairean-lìn a tha clàraichte a-staigh sa chunntas Mastodon agad aig an àm seo.
+    explanation: Seo na bhrabhsairean-lìn a tha clàraichte a-staigh sa chunntas Pirtch agad aig an àm seo.
     ip: IP
     platforms:
       adobe_air: Adobe Air
@@ -2380,7 +2380,7 @@ gd:
     aliases: Aliasan a’ chunntais
     appearance: Coltas
     authorized_apps: Aplacaidean ùghdarraichte
-    back: Till gu Mastodon
+    back: Till gu Pirtch
     development: Leasachadh
     edit_profile: Deasaich a’ phròifil
     export: Às-phortadh
@@ -2515,7 +2515,7 @@ gd:
     review_link: Dèan lèirmheas air teirmichean na seirbheise
     title: Tha teirmichean na seirbheise aig %{domain} gu bhith atharrachadh
   themes:
-    default: Mastodon
+    default: Pirtch
   time:
     formats:
       default: "%d %b %Y, %H:%M"
@@ -2541,7 +2541,7 @@ gd:
     recovery_codes_regenerated: Chaidh na còdan aiseig ath-ghintinn
     recovery_instructions_html: Ma chailleas tu an t-inntrigeadh dhan fhòn agad, ’s urrainn dhut fear dhe na còdan aisig gu h-ìosal a chleachdadh airson faighinn a-steach dhan chunntas agad a-rithist. <strong>Cùm na còdan aisig sàbhailte</strong>. Mar eisimpleir, ’s urrainn dhut an clò-bhualadh ’s a chumail far a bheil thu a’ cumail na sgrìobhainnean cudromach eile agad.
     resume_app_authorization: Lean air ùghdarrachadh na h-aplacaid
-    role_requirement: Tha %{domain} ag iarraidh gun suidhich thu dearbhadh dà-cheumnach mus cleachd thu Mastodon.
+    role_requirement: Tha %{domain} ag iarraidh gun suidhich thu dearbhadh dà-cheumnach mus cleachd thu Pirtch.
     webauthn: Iuchraichean tèarainteachd
   unsubscriptions:
     create:
@@ -2582,7 +2582,7 @@ gd:
       subtitle: Chaidh an t-ath-thagradh agad a dhiùltadh.
       title: Chaidh ath-thagradh a dhiùltadh
     backup_ready:
-      explanation: Dh’iarr thu lethbhreac-glèidhidh slàn dhen chunntas Mastodon agad.
+      explanation: Dh’iarr thu lethbhreac-glèidhidh slàn dhen chunntas Pirtch agad.
       extra: Tha e deis ri luchdadh a-nuas a-nis!
       subject: Tha an tasg-lann agad deis ri luchdadh a-nuas
       title: Tasg-lann dhut
@@ -2651,7 +2651,7 @@ gd:
       apps_android_action: Faigh aplacaid air Google Play
       apps_ios_action: Luchdaich a-nuas aplacaid on App Store
       apps_step: Luchdaich a-nuas na h-aplacaidean oifigeil againn.
-      apps_title: Aplacaidean Mastodon
+      apps_title: Aplacaidean Pirtch
       checklist_subtitle: 'Seo toiseach-tòiseachaidh dhut air an t-saoghal shòisealta ùr:'
       checklist_title: Liosta-chromagan fàilteachaidh
       edit_profile_action: Cuir dreach pearsanta air
@@ -2659,13 +2659,13 @@ gd:
       edit_profile_title: Cuir dreach pearsanta air a’ phròifil agad
       explanation: Seo gliocas no dhà gus tòiseachadh
       feature_action: Barrachd fiosrachaidh
-      feature_audience: Bheir Mastodon comas sònraichte dhut gun stiùirich thu d’ èisteachd gun eadar-mheadhanaich. Ma ruitheas tu Mastodon air a’ bhun-structar agad fhèin, ’s urrainn dhut frithealaiche Mastodon sam bith a leantainn air loidhne ’s an caochladh agus cha bhi smachd aig duine sam bith air ach agad fhèin.
+      feature_audience: Bheir Pirtch comas sònraichte dhut gun stiùirich thu d’ èisteachd gun eadar-mheadhanaich. Ma ruitheas tu Pirtch air a’ bhun-structar agad fhèin, ’s urrainn dhut frithealaiche Pirtch sam bith a leantainn air loidhne ’s an caochladh agus cha bhi smachd aig duine sam bith air ach agad fhèin.
       feature_audience_title: Stèidhich d’ èisteachd le misneachd
-      feature_control: Chan eil duine sam bith nas eòlaiche air na bu mhiann leat fhaicinn air do dhachaigh na thu fhèin. Cha chaith algairim no sanasachd d’ ùine. Lean duine sam bith air frithealaiche Mastodon sam bith on aon chunntas agus faigh na postaichean aca ann an òrdugh na h-ama agus cuir dreach nas pearsanta air an oisean agad-sa dhen eadar-lìon.
+      feature_control: Chan eil duine sam bith nas eòlaiche air na bu mhiann leat fhaicinn air do dhachaigh na thu fhèin. Cha chaith algairim no sanasachd d’ ùine. Lean duine sam bith air frithealaiche Pirtch sam bith on aon chunntas agus faigh na postaichean aca ann an òrdugh na h-ama agus cuir dreach nas pearsanta air an oisean agad-sa dhen eadar-lìon.
       feature_control_title: Cùm smachd air an loidhne-ama agad
-      feature_creativity: Cuiridh Mastodon taic ri postaichean le faidhlichean fuaime, videothan is dealbhan, tuairisgeulan so-ruigsinneachd, cunntasan-bheachd, rabhaidhean susbainte, avataran beòthaichte, emojis gnàthaichte, smachd air bearradh nan dealbhagan is mòran a bharrachd ach an cuir thu do bheachdan an cèill air loidhne. Ge b’ e a bheil thu a’ foillseachadh an obair-ealain, an ceòl no am pod-chraoladh agad, tha Mastodon ri làimh dhut.
+      feature_creativity: Cuiridh Pirtch taic ri postaichean le faidhlichean fuaime, videothan is dealbhan, tuairisgeulan so-ruigsinneachd, cunntasan-bheachd, rabhaidhean susbainte, avataran beòthaichte, emojis gnàthaichte, smachd air bearradh nan dealbhagan is mòran a bharrachd ach an cuir thu do bheachdan an cèill air loidhne. Ge b’ e a bheil thu a’ foillseachadh an obair-ealain, an ceòl no am pod-chraoladh agad, tha Pirtch ri làimh dhut.
       feature_creativity_title: Cho cruthachail ’s a ghabhas
-      feature_moderation: Cuiridh Mastodon na co-dhùnaidhean ’nad làmhan fhèin. Cruthaichidh gach frithealaiche na riaghailtean aige fhèin a thèid a chur an gnìomh gu h-ionadail seach on àirde mar a thachras air meadhanan sòisealta corporra agus mar sin dheth, ’s urrainnear freagairt gu sùbailte do dh’fheumalachdan choimhearsnachdan eadar-dhealaichte. Faigh ballrachd air frithealaiche far a bheil thu ag aontachadh ris na riaghailtean ann no òstaich fear agad fhèin.
+      feature_moderation: Cuiridh Pirtch na co-dhùnaidhean ’nad làmhan fhèin. Cruthaichidh gach frithealaiche na riaghailtean aige fhèin a thèid a chur an gnìomh gu h-ionadail seach on àirde mar a thachras air meadhanan sòisealta corporra agus mar sin dheth, ’s urrainnear freagairt gu sùbailte do dh’fheumalachdan choimhearsnachdan eadar-dhealaichte. Faigh ballrachd air frithealaiche far a bheil thu ag aontachadh ris na riaghailtean ann no òstaich fear agad fhèin.
       feature_moderation_title: Maorsainneachd mar gu chòir
       follow_action: Lean
       follow_step: Tha leantainn dhaoine inntinneach air cridhe Mhastodon.
@@ -2684,10 +2684,10 @@ gd:
       post_action: Sgrìobh
       post_step: Cuir an aithne air an t-saoghal le teacsa, dealbhan, videothan no cunntasan-bheachd.
       post_title: Cruthaich a’ chiad phost agad
-      share_step: Leig fios dha do charaidean mar a gheibh iad grèim ort air Mastodon.
-      share_title: Co-roinn a’ phròifil Mastodon agad
+      share_step: Leig fios dha do charaidean mar a gheibh iad grèim ort air Pirtch.
+      share_title: Co-roinn a’ phròifil Pirtch agad
       sign_in_action: Clàraich a-steach
-      subject: Fàilte gu Mastodon
+      subject: Fàilte gu Pirtch
       title: Fàilte air bòrd, %{name}!
   users:
     follow_limit_reached: Chan urrainn dhut còrr is %{limit} daoine a leantainn
@@ -2704,7 +2704,7 @@ gd:
   verification:
     extra_instructions_html: <strong>Gliocas:</strong>Faodaidh an ceangal air an làrach-lìn agad a bhith do-fhaicsinneach. ’S e <code>rel="me"</code> a tha sa phàirt chudromach a bhacas riochd cuideigin eile air làraichean-lìn le susbaint air a gintinn o chleachdaiche. ’S urrainn dhut fiù taga <code>link</code> a chleachdadh ann am bann-cinn na duilleige seach <code>a</code> ach feumaidh sinn an HTML ruigsinn gun a bhith a’ ruith JavaScript.
     here_is_how: Seo mar a nì thu e
-    hint_html: "<strong>Gheibh duine sam bith dearbhadh an aithne air Mastodon.</strong> Tha seo stèidhichte air stannardan-lìn fosgailte agus bidh e saor ’s an-asgaidh gu bràth. Chan fheum thu dad ach làrach-lìn phearsanta leis an aithnich daoine thu. Nuair a nì thu ceangal dhan làrach-lìn sin on phròifil agad, dearbhaidh sinn gu bheil an làrach-lìn a’ ceangal air ais dhan phròifil agad agus seallaidh sinn taisbeanair lèirsinneach oirre."
+    hint_html: "<strong>Gheibh duine sam bith dearbhadh an aithne air Pirtch.</strong> Tha seo stèidhichte air stannardan-lìn fosgailte agus bidh e saor ’s an-asgaidh gu bràth. Chan fheum thu dad ach làrach-lìn phearsanta leis an aithnich daoine thu. Nuair a nì thu ceangal dhan làrach-lìn sin on phròifil agad, dearbhaidh sinn gu bheil an làrach-lìn a’ ceangal air ais dhan phròifil agad agus seallaidh sinn taisbeanair lèirsinneach oirre."
     instructions_html: Dèan lethbhreac dhen chòd gu h-ìosal is cuir a-steach ann an HTML na làraich-lìn agad e. An uairsin, cuir seòladh na làraich-lìn agad ri fear dhe na raointean a bharrachd air a’ phròifil agad o thaba “Deasaich a’ phròifil” agus sàbhail na h-atharraichean.
     verification: Dearbhadh
     verified_links: Na ceanglaichean dearbhte agad
@@ -2727,5 +2727,5 @@ gd:
     not_supported: Cha chuir am brabhsair seo taic ri iuchraichean tèarainteachd
     registered_on: Air a chlàradh %{date}
   wrapstodon:
-    description: Seall mar a chleachd %{name} Mastodon am bliadhna!
+    description: Seall mar a chleachd %{name} Pirtch am bliadhna!
     title: Wrapstodon %{year} dha %{name}

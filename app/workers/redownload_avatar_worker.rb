@@ -17,7 +17,7 @@ class RedownloadAvatarWorker
     account.save!
   rescue ActiveRecord::RecordNotFound
     # Do nothing
-  rescue Mastodon::UnexpectedResponseError => e
+  rescue Pirtch::UnexpectedResponseError => e
     response = e.response
 
     raise(e) unless response_error_unsalvageable?(response)

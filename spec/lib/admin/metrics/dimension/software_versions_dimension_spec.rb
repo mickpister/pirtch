@@ -22,7 +22,7 @@ RSpec.describe Admin::Metrics::Dimension::SoftwareVersionsDimension do
       it 'reports on the running software' do
         expect(subject.data.map(&:symbolize_keys))
           .to include(
-            include(key: 'mastodon', value: Mastodon::Version.to_s),
+            include(key: 'pirtch', value: Pirtch::Version.to_s),
             include(key: 'ruby', value: include(RUBY_VERSION)),
             include(key: 'redis', human_key: redis_human_key, value: redis_version)
           )

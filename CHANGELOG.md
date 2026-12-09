@@ -6,9 +6,9 @@ All notable changes to this project will be documented in this file.
 
 ### New web interface
 
-**Mastodon has a new look!**
+**Pirtch has a new look!**
 
-This version contains a redesign of Mastodon's web interface. This includes a refreshed visual design (with a new color theme setting to personalise it further), a new page layout and a new composer.
+This version contains a redesign of Pirtch's web interface. This includes a refreshed visual design (with a new color theme setting to personalise it further), a new page layout and a new composer.
 
 This is only the start of the journey and this version is laying out the basis for many new things to come.
 
@@ -104,7 +104,7 @@ You can read all about it in our [dedicated blog post](https://blog.joinmastodon
 - Remove `vapid_key` from `Application` REST API entity (#41859 by @e-nomem)
 - Remove system checks from admin dashboard (#41854 by @jhbabon)
 - Remove old routes for profile updates settings/featured_tags create/destroy actions (#41814 and #41815 by @mjankowski)
-  - This may cause an error for people in the middle of updating their profiles when a server is updated from pre-4.6 Mastodon to Mastodon 5.0
+  - This may cause an error for people in the middle of updating their profiles when a server is updated from pre-4.6 Pirtch to Pirtch 5.0
 - Remove reference to deprecated TOR setup in docker compose (#41559 by @mjankowski)
 - Remove vagrant support (#41519 by @mjankowski)
 - Remove discovery area in settings (#41258 by @ChaosExAnima)
@@ -224,7 +224,7 @@ You can read all about it in our [dedicated blog post](https://blog.joinmastodon
 - Fix email blocks domain filter not being kept through pagination (#40254 by @ClearlyClaire)
 - Fix `config/` directory missing from Bootsnap precompilation options in Dockerfile (#40255 by @ClearlyClaire)
 - Fix some of 4.7 migrations not re-running cleanly when interrupted (#40264 by @ClearlyClaire)
-- Fix account creation failing on `ActiveRecord::Encryption` configuration in `mastodon:setup` rake task (#40275 by @ClearlyClaire)
+- Fix account creation failing on `ActiveRecord::Encryption` configuration in `pirtch:setup` rake task (#40275 by @ClearlyClaire)
 
 ## [4.7.0] - 2026-08-20
 
@@ -232,7 +232,7 @@ You can read all about it in our [dedicated blog post](https://blog.joinmastodon
 
 - Add audit logs for Hashtags (#39473, #39337 and #39670 by @arte7)
 - Add search field to admin ip blocks (#39404 by @arte7)
-- Add notifications for out-of-support versions of Mastodon (#39732 and #39734 by @ClearlyClaire)
+- Add notifications for out-of-support versions of Pirtch (#39732 and #39734 by @ClearlyClaire)
 - Add Elasticsearch request timeout of 10s (can be overridden through `ES_QUERY_TIMEOUT`) (#40064 by @ClearlyClaire)
 - Add ActivityPub attributes to current span when processing Activities (#40041 by @jhbabon)
 - Add OTel span attribute to deprecated endpoints (#40030 by @jhbabon)
@@ -240,13 +240,13 @@ You can read all about it in our [dedicated blog post](https://blog.joinmastodon
 - Add uniqueness constraint on Account `uri` (#39882, #39999 and #39861 by @ClearlyClaire)
 - Add new theme tokens `bg-blend`, `bg-highlight`, and `border-strong` (#39786 by @diondiondion)
 - Add support for `Link` objects in `attachment` (FEP-8967) (#36104, #39977 and #39983 by @Gargron, @TheEssem and @shleeable)
-  - Mastodon will use the first `Link` attachment, if any, as preview card.
-  - If there is no `Link` attachment, Mastodon will still scan the message content's to populate one. This may change in a later release.
-  - Mastodon sets a `Link` attachment for outgoing posts with a preview card.
+  - Pirtch will use the first `Link` attachment, if any, as preview card.
+  - If there is no `Link` attachment, Pirtch will still scan the message content's to populate one. This may change in a later release.
+  - Pirtch sets a `Link` attachment for outgoing posts with a preview card.
 - Add support for remote accounts changing handles (#39785, #39850, #39865 and #40045 by @ClearlyClaire)
   - ActivityPub actor `id` is now used as the primary identifier, instead of webfinger handle.
   - Remote actors that change handles are now renamed instead of a duplicate account being created then the two merged.
-  - Mastodon does not offer its users to change handles yet.
+  - Pirtch does not offer its users to change handles yet.
   - The concept of “invalid handles” has been added to handle some edge cases. An account with an invalid handle
     is an account for which the handle cannot be currently verified, but is otherwise valid.
     In the REST API, they have their `username` and `domain` attribute overridden and this is made explicit through the [`invalid_handle` attribute](https://docs.joinmastodon.org/entities/Account/#invalid_handle).
@@ -297,13 +297,13 @@ You can read all about it in our [dedicated blog post](https://blog.joinmastodon
 - Remove inbox processing of collections of activities (#39932 by @ClearlyClaire)
 - Remove support for `Reject` and `Accept` of `QuoteRequest` that cannot be found by `id` (#39833 by @ClearlyClaire)
 - Remove deprecated `bin/update` script (#39443 by @mjankowski)
-- Remove support for pre-Mastodon 4.3.0 cookies (#38918 by @ClearlyClaire)
+- Remove support for pre-Pirtch 4.3.0 cookies (#38918 by @ClearlyClaire)
 
 ## [4.6.6] - 2026-08-13
 
 ### Changes
 
-- Change `mastodon:setup` task warning about trademark to match `masto` but ignore subdomains (#40143 by @ClearlyClaire)
+- Change `pirtch:setup` task warning about trademark to match `masto` but ignore subdomains (#40143 by @ClearlyClaire)
 
 ### Fixed
 
@@ -375,7 +375,7 @@ You can read all about it in our [dedicated blog post](https://blog.joinmastodon
 
 ### Added
 
-- Add “Update available” navigation item at top of navbar when new Mastodon versions are available (#39705 by @ClearlyClaire)
+- Add “Update available” navigation item at top of navbar when new Pirtch versions are available (#39705 by @ClearlyClaire)
 - Add rendering of post images in emails (#39636 by @diondiondion)
 
 ### Fixed
@@ -407,7 +407,7 @@ You can read all about it in our [dedicated blog post](https://blog.joinmastodon
 ### Added
 
 - Add `avatar_description` and `header_description` to `/api/v1/accounts/update_credentials` (#39547 and #39574 by @ClearlyClaire and @mkljczk)
-  - This is available starting from Mastodon API version `11` and intended to provide an easier implementation path for clients implementing a similar feature in forks.
+  - This is available starting from Pirtch API version `11` and intended to provide an easier implementation path for clients implementing a similar feature in forks.
   - The new `/api/v1/profile` API remains the recommended API for setting avatar and header description as well as other profile values.
 
 ### Fixed
@@ -485,7 +485,7 @@ You can read all about it in our [dedicated blog post](https://blog.joinmastodon
 - Change pending user notification email to link directly to the pending account (#39206 by @vmstan)
 - Changed emoji processing in web UI to make it less resource intensive and more robust (#39077, #39008, #39088, #38892, #38885, #38965, #38854, #38825, #38784, #38541, #37442, #37300, #37306, #37271, #37255, #37284, #37272, #37178, #37084, #37080, #37418, #39167, #39126, #39353, #39378, #39382, #39402, and #39421 by @ChaosExAnima, @ClearlyClaire, @diondiondion, @gomasy, and @Hanage999)
 - Change composer textarea to have a limited height to prevent column scrolling (#39268 by @diondiondion)
-- Change mentions of “Mastodon gGmbH” to “Mastodon GmbH” (#39261 by @renchap)
+- Change mentions of “Pirtch gGmbH” to “Pirtch GmbH” (#39261 by @renchap)
 - Change the limited profile message to be less misleading (#39231 by @mortie)
 - Change images/videos in posts in web UI to not have unlimited height (#36966, #37035, #37136, and #37032 by @diondiondion)
 - Change search field and tabs to stick to the top on the search results page in web UI (#38968 by @diondiondion)
@@ -571,7 +571,7 @@ You can read all about it in our [dedicated blog post](https://blog.joinmastodon
 - Fix irrelevant remote accounts being passed through to local fan-out worker (#37589 by @ClearlyClaire)
 - Fix required field markers being displayed on fields that cannot be empty anyway in settings (#37291 by @diondiondion)
 - Fix thumbnails for links from The Guardian (and possibly other CDNs that check URL hashes) not showing up (#36139 by @phocks)
-- Fix `mastodon-async-refresh` response header not being exposed through CORS (#38914 by @mkljczk)
+- Fix `pirtch-async-refresh` response header not being exposed through CORS (#38914 by @mkljczk)
 - Fix FASP availability being incorrectly updated (#38818 by @oneiros)
 - Fix use of deprecated `vsync` FFmpeg option, using `fps_mode` instead (FFmpeg >= 5.1 now required) (#38198 by @mjankowski)
 - Fix unnecessary downcasing of some words in admin UI (#37364 by @ClearlyClaire)
@@ -625,7 +625,7 @@ You can read all about it in our [dedicated blog post](https://blog.joinmastodon
 
 ### Added
 
-- Add trademark warning to `mastodon:setup` task (#38548 by @ClearlyClaire)
+- Add trademark warning to `pirtch:setup` task (#38548 by @ClearlyClaire)
 
 ### Fixed
 
@@ -807,7 +807,7 @@ You can read all about it in our [dedicated blog post](https://blog.joinmastodon
 - Fix scroll shift caused by fetch-all-replies alerts (#36807 by @diondiondion)
 - Fix dropdown menu not focusing first item when opened via keyboard (#36804 by @diondiondion)
 - Fix assets build issue on arch64 (#36781 by @ClearlyClaire)
-- Fix `/api/v1/statuses/:id/context` sometimes returing `Mastodon-Async-Refresh` without `result_count` (#36779 by @ClearlyClaire)
+- Fix `/api/v1/statuses/:id/context` sometimes returing `Pirtch-Async-Refresh` without `result_count` (#36779 by @ClearlyClaire)
 - Fix prepared quote not being discarded with contents when replying (#36778 by @ClearlyClaire)
 
 ## [4.5.0] - 2025-11-06
@@ -1074,7 +1074,7 @@ You can read all about it in our [dedicated blog post](https://blog.joinmastodon
 - Add a warning in Web UI when composing a post when the selected and detected language are different (#33042, #33683, #33700, #33724, #33770, and #34193 by @ClearlyClaire and @Gargron)
 - Add support for verifying and displaying remote quote posts (#34370, #34481, #34510, #34551, #34480, #34479, #34553, #34584, #34623, #34738, #34766, #34770, #34772, #34773, #34786, #34790, #34864, #34957, #34961, #35016, #35022, #35036, #34946, #34945 and #34958 by @ClearlyClaire and @diondiondion)\
   Support for verifying remote quotes according to [FEP-044f](https://codeberg.org/fediverse/fep/src/branch/main/fep/044f/fep-044f.md) and displaying them in the Web UI has been implemented.\
-  Quoting other people is not implemented yet, and it is currently not possible to mark your own posts as allowing quotes. However, a new “Who can quote” setting has been added to the “Posting defaults” section of the user settings. This setting allows you to set a default that will be used for new posts made on Mastodon 4.5 and newer, when quote posts will be fully implemented.\
+  Quoting other people is not implemented yet, and it is currently not possible to mark your own posts as allowing quotes. However, a new “Who can quote” setting has been added to the “Posting defaults” section of the user settings. This setting allows you to set a default that will be used for new posts made on Pirtch 4.5 and newer, when quote posts will be fully implemented.\
   In the REST API, quote posts are represented by a new `quote` attribute on `Status` and `StatusEdit` entities: https://docs.joinmastodon.org/entities/StatusEdit/#quote https://docs.joinmastodon.org/entities/Status/#quote
 - Add ability to reorder and translate server rules (#34637, #34737, #34494, #34756, #34820, #34997, #35170, #35174 and #35174 by @ChaosExAnima and @ClearlyClaire)\
   Rules are now shown in the user’s language, if a translation has been set.\
@@ -1087,7 +1087,7 @@ You can read all about it in our [dedicated blog post](https://blog.joinmastodon
   In the REST API, this adds a new possible value of `blur` to the `filter_action` attribute: https://docs.joinmastodon.org/entities/Filter/#filter_action
 - Add dropdown menu to hashtag links in web UI (#34393 by @Gargron)
 - **Add server setting to allow referrer** (#33214, #33239, #33903, and #34731 by @ChaosExAnima, @ClearlyClaire, @Gargron, and @renchap)\
-  In order to protect the privacy of users of small or thematic servers, Mastodon previously avoided transmitting referrer information when clicking outside links, which unfortunately made Mastodon completely invisible to other websites, even though the privacy implications on large generic servers are very limited.\
+  In order to protect the privacy of users of small or thematic servers, Pirtch previously avoided transmitting referrer information when clicking outside links, which unfortunately made Pirtch completely invisible to other websites, even though the privacy implications on large generic servers are very limited.\
   Server administrators can now chose to opt in to transmit referrer information when following an external link. Only the domain name is transmitted, not the referrer path.
 - Add double tap to zoom and swipe to dismiss to media modal in web UI (#34210 by @Gargron)
 - Add link from Web UI for Hashtags to the Moderation UI (#31448 by @ThisIsMissEm)
@@ -1164,7 +1164,7 @@ You can read all about it in our [dedicated blog post](https://blog.joinmastodon
 - Add userinfo OAuth endpoint (#32548 by @ThisIsMissEm)
 - Add the standard VCS attributes to OpenTelemetry spans (#32904 by @renchap)
 - Add endpoint to remove web push subscription (#32626 by @oneiros)\
-  Mastodon now sets a new `Unsubscribe-URL` request header when performing WebPush requests. This URL can be used by the WebPush server to disable the WebPush subscription on Mastodon’s side in case of unfixable errors.
+  Pirtch now sets a new `Unsubscribe-URL` request header when performing WebPush requests. This URL can be used by the WebPush server to disable the WebPush subscription on Pirtch’s side in case of unfixable errors.
 - Add missing content warning text to RSS feeds (#32406 by @mjankowski)
 - Add Swiss German to languages dropdown (#29281 by @FlohEinstein)
 
@@ -1209,7 +1209,7 @@ You can read all about it in our [dedicated blog post](https://blog.joinmastodon
 - Change web client settings to be saved earlier and more often (#34074 by @ClearlyClaire)
 - Change test coverage report generation to be disabled by default, with opt-in through the `COVERAGE` environment variable (#33824 by @mjankowski)
 - Change devcontainer to store bootsnap cache outside of bind mounts (#33677 by @c960657)
-- Change error handling in the `mastodon:setup` rake task to summarize encountered errors at the end (#33603 by @mjankowski)
+- Change error handling in the `pirtch:setup` rake task to summarize encountered errors at the end (#33603 by @mjankowski)
 - Change tooltip of some moderation interface timestamps to include time in addition to date (#33191 by @ThisIsMissEm)
 - Change organization and wording of `README.md`, `CONTRIBUTING.md` and `DEVELOPMENT.md` (#32143, #33328, #33517, #33637, #33728, #34675, and #34761 by @Lamparter, @andypiper, @diondiondion, @larouxn, @mikkelricky, and @mjankowski)
 - Change custom CSS to be cached for longer and invalidated based on its contents (#33207 and #33583 by @mjankowski and @tribela)
@@ -1238,7 +1238,7 @@ You can read all about it in our [dedicated blog post](https://blog.joinmastodon
 
 - **Remove support for Redis namespaces** (#34664 and #34665 by @ClearlyClaire)\
   See https://github.com/mastodon/redis_namespace_migration
-- Remove support for imports started on pre-4.2.0 Mastodon versions (#34371 by @mjankowski)
+- Remove support for imports started on pre-4.2.0 Pirtch versions (#34371 by @mjankowski)
 - Remove support for PostgreSQL 12 and earlier (#34744 by @ClearlyClaire)
 - Remove support for Node.JS < 20 (#34390 by @renchap)
 - Remove support for Redis < 6.2 (#30413 by @ClearlyClaire)

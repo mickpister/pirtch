@@ -191,7 +191,7 @@ export default tseslint.config([
         {
           devDependencies: [
             'eslint.config.mjs',
-            'app/javascript/mastodon/performance.js',
+            'app/javascript/pirtch/performance.js',
             'app/javascript/testing/**/*',
             'app/javascript/**/__tests__/**',
             'app/javascript/**/*.stories.ts',
@@ -236,11 +236,11 @@ export default tseslint.config([
   },
   {
     files: [
-      'app/javascript/mastodon/common.js',
-      'app/javascript/mastodon/features/emoji/unicode_to_unified_name.js',
-      'app/javascript/mastodon/features/emoji/emoji_compressed.js',
-      'app/javascript/mastodon/features/emoji/unicode_to_filename.js',
-      'app/javascript/mastodon/service_worker/web_push_locales.js',
+      'app/javascript/pirtch/common.js',
+      'app/javascript/pirtch/features/emoji/unicode_to_unified_name.js',
+      'app/javascript/pirtch/features/emoji/emoji_compressed.js',
+      'app/javascript/pirtch/features/emoji/unicode_to_filename.js',
+      'app/javascript/pirtch/service_worker/web_push_locales.js',
       '**/*.config.js',
       '**/.*rc.js',
       '**/ide-helper.js',

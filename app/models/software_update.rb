@@ -39,7 +39,7 @@ class SoftwareUpdate < ApplicationRecord
 
   class << self
     def check_enabled?
-      Rails.configuration.x.mastodon.software_update_url.present?
+      Rails.configuration.x.pirtch.software_update_url.present?
     end
 
     def by_version
@@ -64,6 +64,6 @@ class SoftwareUpdate < ApplicationRecord
   private
 
   def runtime_version
-    Mastodon::Version.gem_version
+    Pirtch::Version.gem_version
   end
 end

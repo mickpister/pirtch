@@ -10,15 +10,15 @@ class Admin::Metrics::Dimension::SoftwareVersionsDimension < Admin::Metrics::Dim
   protected
 
   def perform_query
-    [mastodon_version, ruby_version, postgresql_version, redis_version, elasticsearch_version, libvips_version, ffmpeg_version].compact
+    [pirtch_version, ruby_version, postgresql_version, redis_version, elasticsearch_version, libvips_version, ffmpeg_version].compact
   end
 
-  def mastodon_version
-    value = Mastodon::Version.to_s
+  def pirtch_version
+    value = Pirtch::Version.to_s
 
     {
-      key: 'mastodon',
-      human_key: 'Mastodon',
+      key: 'pirtch',
+      human_key: 'Pirtch',
       value: value,
       human_value: value,
     }

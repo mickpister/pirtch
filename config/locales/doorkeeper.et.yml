@@ -130,7 +130,7 @@ et:
         admin/accounts: Kontode haldus
         admin/all: Kõik haldusfunktsioonid
         admin/reports: Raportite haldus
-        all: Täielik ligipääs Su Mastodoni kontole
+        all: Täielik ligipääs Su Pirtchi kontole
         blocks: Keelud
         bookmarks: Järjehoidjad
         conversations: Vestlused
@@ -143,7 +143,7 @@ et:
         media: Lisatud meedia
         mutes: Summutamised
         notifications: Teavitused
-        profile: Sinu Mastodoni profiil
+        profile: Sinu Pirtchi profiil
         push: Tõuketeated
         reports: Teavitused
         search: Otsing

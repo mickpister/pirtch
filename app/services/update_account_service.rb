@@ -15,7 +15,7 @@ class UpdateAccountService < BaseService
       process_hashtags(account)
       process_attribution_domains(account)
     end
-  rescue Mastodon::DimensionsValidationError, Mastodon::StreamValidationError => e
+  rescue Pirtch::DimensionsValidationError, Pirtch::StreamValidationError => e
     account.errors.add(:avatar, e.message)
     false
   end

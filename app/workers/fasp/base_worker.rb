@@ -12,7 +12,7 @@ class Fasp::BaseWorker
 
     begin
       yield
-    rescue *Mastodon::HTTP_CONNECTION_ERRORS
+    rescue *Pirtch::HTTP_CONNECTION_ERRORS
       raise if provider.available?
     ensure
       provider.update_availability!

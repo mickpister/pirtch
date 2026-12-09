@@ -1,7 +1,7 @@
 module.exports = {
   extends: ['stylelint-config-standard-scss'],
   ignoreFiles: [
-    'app/javascript/styles/mastodon/reset.scss',
+    'app/javascript/styles/pirtch/reset.scss',
     'coverage/**/*',
     'node_modules/**/*',
     'public/assets/**/*',

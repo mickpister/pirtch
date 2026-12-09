@@ -102,7 +102,7 @@ module Vite
       json = JSON.load_file(config.manifest_path)
       json.each do |key, raw|
         # Only select main entrypoints and locales
-        next unless raw['isEntry'] || key.start_with?('mastodon/locales/')
+        next unless raw['isEntry'] || key.start_with?('pirtch/locales/')
 
         import_ids, stylesheet_ids = resolve_relations(json, raw)
 

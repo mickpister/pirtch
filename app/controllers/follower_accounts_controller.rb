@@ -41,7 +41,7 @@ class FollowerAccountsController < ApplicationController
   end
 
   def protect_hidden_collections
-    raise Mastodon::NotPermittedError if page_requested? && @account.hide_collections?
+    raise Pirtch::NotPermittedError if page_requested? && @account.hide_collections?
   end
 
   def page_requested?

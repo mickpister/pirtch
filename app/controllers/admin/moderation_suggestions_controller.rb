@@ -71,7 +71,7 @@ class Admin::ModerationSuggestionsController < Admin::BaseController
   def set_current_state_by_target
     # TODO: handle other target types
 
-    if Rails.configuration.x.mastodon.limited_federation_mode
+    if Rails.configuration.x.pirtch.limited_federation_mode
       @current_state_by_target = DomainAllow.where(domain: @moderation_suggestion_targets.filter_map { |type, key| key if type == 'domain' }).pluck(:domain).to_h { |domain| [['domain', domain], 'accept'] }
       @current_state_by_target.default = 'reject'
     else
@@ -91,6 +91,6 @@ class Admin::ModerationSuggestionsController < Admin::BaseController
   end
 
   def check_feature_enabled
-    raise ActionController::RoutingError, 'Feature disabled' unless Mastodon::Feature.moderation_subscriptions_enabled?
+    raise ActionController::RoutingError, 'Feature disabled' unless Pirtch::Feature.moderation_subscriptions_enabled?
   end
 end

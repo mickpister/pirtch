@@ -1,11 +1,11 @@
 # frozen_string_literal: true
 
-require_relative '../../lib/mastodon/migration_helpers'
-require_relative '../../lib/mastodon/migration_warning'
+require_relative '../../lib/pirtch/migration_helpers'
+require_relative '../../lib/pirtch/migration_warning'
 
 class IdsToBigints < ActiveRecord::Migration[5.1]
-  include Mastodon::MigrationHelpers
-  include Mastodon::MigrationWarning
+  include Pirtch::MigrationHelpers
+  include Pirtch::MigrationWarning
 
   TABLE_COLUMN_MAPPING = [
     [:account_domain_blocks, :account_id],

@@ -1,11 +1,11 @@
 {
-  "name": "@mastodon/streaming",
+  "name": "@pirtch/streaming",
   "license": "AGPL-3.0-or-later",
   "packageManager": "yarn@4.19.0",
   "engines": {
     "node": ">=24"
   },
-  "description": "Mastodon's Streaming Server",
+  "description": "Pirtch's Streaming Server",
   "private": true,
   "type": "module",
   "repository": {

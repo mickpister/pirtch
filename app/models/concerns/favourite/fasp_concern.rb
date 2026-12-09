@@ -10,7 +10,7 @@ module Favourite::FaspConcern
   private
 
   def announce_trends_to_subscribed_fasp
-    return unless Mastodon::Feature.fasp_enabled?
+    return unless Pirtch::Feature.fasp_enabled?
 
     Fasp::AnnounceTrendWorker.perform_async(status_id, 'favourite')
   end

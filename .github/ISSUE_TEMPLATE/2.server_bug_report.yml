@@ -39,14 +39,14 @@ body:
       required: false
   - type: input
     attributes:
-      label: Mastodon instance
-      description: The address of the Mastodon instance where you experienced the issue
+      label: Pirtch instance
+      description: The address of the Pirtch instance where you experienced the issue
       placeholder: mastodon.social
     validations:
       required: false
   - type: input
     attributes:
-      label: Mastodon version
+      label: Pirtch version
       description: |
         This is displayed at the bottom of the About page, eg. `v4.4.0-beta.1`
       placeholder: v4.4.0-beta.1
@@ -58,7 +58,7 @@ body:
       description: |
         Any additional technical details you may have, like logs or error traces
       value: |
-        If this is happening on your own Mastodon server, please fill out those:
+        If this is happening on your own Pirtch server, please fill out those:
         - Ruby version: (from `ruby --version`, eg. v4.0.10)
         - Node.js version: (from `node --version`, eg. v22.16.0)
     validations:

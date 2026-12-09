@@ -1,11 +1,11 @@
 ---
 eu:
   about:
-    about_mastodon_html: 'Etorkizuneko sare soziala: ez iragarkirik eta ez zelatatze korporatiborik, diseinu etikoa eta deszentralizazioa! Izan zure datuen jabea Mastodonekin!'
+    about_pirtch_html: 'Etorkizuneko sare soziala: ez iragarkirik eta ez zelatatze korporatiborik, diseinu etikoa eta deszentralizazioa! Izan zure datuen jabea Pirtchekin!'
     contact_missing: Ezarri gabe
     contact_unavailable: E/E
-    default_thumbnail_description: Irribarrez dauden bi marrazki bizidunetako mastodonte (elefanteen antza dute) paperezko hegazkin bat elkarri botatzen ari dira. Inguruan zeru urdin argia dute eta zuhaitzak eta mastodonte gehiago dituzten planeta flotatzaileak.
-    hosted_on: Mastodon %{domain} domeinuan ostatatua
+    default_thumbnail_description: Irribarrez dauden bi marrazki bizidunetako pirtchte (elefanteen antza dute) paperezko hegazkin bat elkarri botatzen ari dira. Inguruan zeru urdin argia dute eta zuhaitzak eta pirtchte gehiago dituzten planeta flotatzaileak.
+    hosted_on: Pirtch %{domain} domeinuan ostatatua
     title: Honi buruz
   accounts:
     api_errors:
@@ -602,7 +602,7 @@ eu:
       index:
         disabled:
           cannot_be_enabled: Zure hornitzaile teknikoak ez du eginbide hau gaitu zure zerbitzarirako.
-          description: Eginbide honi esker, zehaztutako kontuek trepeta bat gehi dezakete beren profiletan, Mastodon konturik ez duten bisitariek haien bidalketak posta elektronikoz jaso ditzaten.
+          description: Eginbide honi esker, zehaztutako kontuek trepeta bat gehi dezakete beren profiletan, Pirtch konturik ez duten bisitariek haien bidalketak posta elektronikoz jaso ditzaten.
           get_started: Hasi
         lead: Baimendu bisitariei zerbitzari honetako kontu jakin batzuen bidalketak posta elektronikoz jasotzea.
         title: Buletin elektronikoak
@@ -1000,7 +1000,7 @@ eu:
         moderation: Moderazioa
         special: Berezia
       delete: Ezabatu
-      description_html: "<strong>Erabiltzaile rolak</strong> erabiliz erabiltzaileek Mastodonen ze funtzio eta lekutara sarbidea duten pertsonalizatu dezakezu."
+      description_html: "<strong>Erabiltzaile rolak</strong> erabiliz erabiltzaileek Pirtchen ze funtzio eta lekutara sarbidea duten pertsonalizatu dezakezu."
       edit: Editatu '%{name}' rola
       everyone: Baimen lehenetsiak
       everyone_full_description_html: Hau <strong>erabiltzaile guztiei</strong> eragiten dien <strong>oinarrizko rola</strong> da, rol bat esleitu gabekoei ere bai. Gainerako rolek honetatik heredatzen dituzte baimenak.
@@ -1109,7 +1109,7 @@ eu:
               cluster_health_red_html: Elasticsearch-en klusterra ez dago osasuntsu (egoera gorria), bilaketa-eginbideak ez daude erabilgarri
               cluster_health_yellow_html: Elasticsearch-en klusterra ez dago osasuntsu (egoera horia), baliteke arrazoia ikertu nahi izatea
               index_mismatch_html: Elasticsearch indexatze-mapeatzeak zaharkituta daude. Mesedez, exekutatu <code>tootctl search deploy --only=%{mismatched_indexes_str}</code>
-              preset_html: Zure Elasticsearch-eko klusterrak nodo bat baino gehiago dauka, baina Mastodon ez dago horiek erabiltzeko konfiguratuta
+              preset_html: Zure Elasticsearch-eko klusterrak nodo bat baino gehiago dauka, baina Pirtch ez dago horiek erabiltzeko konfiguratuta
               preset_single_node_html: Zure Elasticsearch-eko klusterrak nodo bakarra dauka; <code>ES_PRESET</code> <code>single_node_cluster</code> balioan ezarri beharko litzateke
               reset_chewy_html: Zure Elasticsearch-eko sistema-indizea zaharkituta dago ezarpen bat aldatu delako. Eguneratzeko, exekutatu <code>tootctl search deploy --reset-chewy</code>
               running_check_html: Ezin izan da Elasticsearch-era konektatu. Egiaztatu martxan dagoela, edo desgaitu testu osoko bilaketa
@@ -1161,13 +1161,13 @@ eu:
           error:
             title: Errore bat gertatu da software-eguneraketak egiaztatzean
           ok:
-            title: Zure Mastodon instantzia eguneratuta dago
+            title: Zure Pirtch instantzia eguneratuta dago
           pending:
             lead:
-              patch_html: Mastodonen akats-konponketako eguneraketa bat eskuragarri dago
-              regular_html: Mastodonen bertsio berri bat eskuragarri dago
-              urgent_html: Mastodonen eguneraketa kritiko bat eskuragarri dago, mesedez eguneratu ahal bezain azkar
-            title: Eguneratu zure Mastodon instantzia
+              patch_html: Pirtchen akats-konponketako eguneraketa bat eskuragarri dago
+              regular_html: Pirtchen bertsio berri bat eskuragarri dago
+              urgent_html: Pirtchen eguneraketa kritiko bat eskuragarri dago, mesedez eguneratu ahal bezain azkar
+            title: Eguneratu zure Pirtch instantzia
           running:
             title: Zerbitzaria egiaztatzen ari da software-eguneraketarik egiteke dagoen
           unprocessed:
@@ -1189,30 +1189,30 @@ eu:
         rules_hint: Erabiltzaileek jarraitu behar dituzten arauei eskainitako atal bat dago.
         title: Honi buruz
       allow_referrer_origin:
-        desc: Zure erabiltzaileek kanpoko guneetarako esteketan klik egiten dutenean, haien nabigatzaileak zure Mastodon zerbitzariaren helbidea bidal dezake jatorri gisa. Desgaitu hau zure erabiltzaileak modu bakarrean identifikatuko balitu, adibidez Mastodon zerbitzari pertsonala bada.
-        title: Baimendu kanpoko guneei zure Mastodon zerbitzaria trafiko-iturri gisa ikustea
+        desc: Zure erabiltzaileek kanpoko guneetarako esteketan klik egiten dutenean, haien nabigatzaileak zure Pirtch zerbitzariaren helbidea bidal dezake jatorri gisa. Desgaitu hau zure erabiltzaileak modu bakarrean identifikatuko balitu, adibidez Pirtch zerbitzari pertsonala bada.
+        title: Baimendu kanpoko guneei zure Pirtch zerbitzaria trafiko-iturri gisa ikustea
       appearance:
-        preamble: Mastodonen web interfazea pertsonalizatu.
+        preamble: Pirtchen web interfazea pertsonalizatu.
         title: Itxura
       branding:
-        preamble: 'Zure zerbitzariaren markak sareko beste zerbitzarietatik bereizten du. Informazio hau hainbat ingurunetan bistaratuko da: Mastodonen web interfazean, aplikazio natiboetan, esteken aurrebistak beste webguneetan eta mezularitza aplikazioetan eta abar. Horregatik, informazio hau garbia eta laburra izatea komeni da.'
+        preamble: 'Zure zerbitzariaren markak sareko beste zerbitzarietatik bereizten du. Informazio hau hainbat ingurunetan bistaratuko da: Pirtchen web interfazean, aplikazio natiboetan, esteken aurrebistak beste webguneetan eta mezularitza aplikazioetan eta abar. Horregatik, informazio hau garbia eta laburra izatea komeni da.'
         title: Marka
       captcha_enabled:
         desc_html: Hori egiteko hCaptcha-ko scriptak behar dira, hirugarrenenak izanik, segurtasun eta pribatutasun arazoak ekarri ditzaketeenak. Horrez gain, <strong>script horiengatik nabarmen zailagoa egiten zaie pertsona batzuei izena ematea (batez ere desgaitasunen bat duenei)</strong>. Hori dela eta, hausnartu beste neurri batzuk hartu ditzakezun, esaterako onarpenean oinarritutako izen ematea, edo gonbidapenen bidezkoa.
         title: Eskatu erabiltzaile berriei CAPTCHA bat ebazteko beren kontua berresteko
       content_retention:
         danger_zone: Eremu arriskutsua
-        preamble: Kontrolatu erabiltzaileek sortutako edukia nola biltegiratzen den Mastodonen.
+        preamble: Kontrolatu erabiltzaileek sortutako edukia nola biltegiratzen den Pirtchen.
         title: Edukia atxikitzea
       crawlers:
-        preamble: Kontrolatu nola elkarreragin dezaketen zure Mastodon zerbitzariarekin (ondo portatzen diren) botek, hala nola bilatzaileen arakatzaileek. Bot maltzurrek ez diete ezarpen hauei jaramonik egingo agian, eta sare-mailan blokeatu behar dira.
+        preamble: Kontrolatu nola elkarreragin dezaketen zure Pirtch zerbitzariarekin (ondo portatzen diren) botek, hala nola bilatzaileen arakatzaileek. Bot maltzurrek ez diete ezarpen hauei jaramonik egingo agian, eta sare-mailan blokeatu behar dira.
         title: Arakatzaileen kontrolak
       default_noindex:
         desc_html: Ezarpen hau aldatu ez duten erabiltzaile guztiei eragingo die
         title: Erabiltzaileei bilaketa-motorraren indexaziotik at egoteko aukera ematen die lehenetsitako aukera modura
       discovery:
         follow_recommendations: Jarraitzeko gomendioak
-        preamble: Eduki interesgarria aurkitzea garrantzitsua da Mastodoneko erabiltzaile berrientzat, behar bada inor ez dutelako ezagutuko. Kontrolatu zure zerbitzariko aurkikuntza-ezaugarriek nola funtzionatzen duten.
+        preamble: Eduki interesgarria aurkitzea garrantzitsua da Pirtcheko erabiltzaile berrientzat, behar bada inor ez dutelako ezagutuko. Kontrolatu zure zerbitzariko aurkikuntza-ezaugarriek nola funtzionatzen duten.
         profile_directory: Profil-direktorioa
         public_timelines: Denbora-lerro publikoak
         title: Aurkitzea
@@ -1228,7 +1228,7 @@ eu:
           description: Baimendu zure zerbitzaria zerbitzarien direktorioetan agertzea, hala nola https://joinmastodon.org/servers helbidean dagoenean.
           title: Sartu zure zerbitzaria zerbitzarien direktorioan
         opt_in_server_recommendation:
-          description: Baimendu zure zerbitzaria izena ematean gomendatzea, Mastodonen bezero ofizialak bezalako aplikazioetan.
+          description: Baimendu zure zerbitzaria izena ematean gomendatzea, Pirtchen bezero ofizialak bezalako aplikazioetan.
           title: Sartu zure zerbitzaria zerbitzari-gomendioetan
         preamble: Kontrolatu zure zerbitzariari buruzko zenbat informazio partekatzen den beste zerbitzuekin eta zenbateraino izan behar duen aurkigarri.
         privacy: Pribatutasuna
@@ -1280,7 +1280,7 @@ eu:
     skip_to_content: Joan edukira
     software_updates:
       critical_update: Kritikoa — mesedez, eguneratu azkar
-      description: Gomendagarria da Mastodon instalazioa eguneratuta mantentzea azken konponketa eta funtzioez baliatzeko. Gainera, batzuetan ezinbestekoa da Mastodon garaiz eguneratzea segurtasun arazoak saihesteko. Arrazoi hauengatik, Mastodonek 30 minuturo eguneratzeak egiaztatzen ditu, eta zure posta elektroniko bidezko jakinarazpenen lehentasunen arabera jakinaraziko dizu.
+      description: Gomendagarria da Pirtch instalazioa eguneratuta mantentzea azken konponketa eta funtzioez baliatzeko. Gainera, batzuetan ezinbestekoa da Pirtch garaiz eguneratzea segurtasun arazoak saihesteko. Arrazoi hauengatik, Pirtchek 30 minuturo eguneratzeak egiaztatzen ditu, eta zure posta elektroniko bidezko jakinarazpenen lehentasunen arabera jakinaraziko dizu.
       documentation_link: Informazio gehiago
       nearing_eol: Une honetan erabiltzen ari zaren adarraren laguntza %{date} egunean amaituko da; eguneratzea gomendatzen dizugu.
       release_notes: Bertsio oharrak
@@ -1505,7 +1505,7 @@ eu:
     webhooks:
       add_new: Gehitu amaiera-puntua
       delete: Ezabatu
-      description_html: "<strong>Webhook</strong> batek aukera ematen dio Mastodoni zure aplikazioari aukeratutako gertaeren <strong>jakinarazpenak denbora errealean</strong> bidaltzeko, zure aplikazioak <strong>automatikoki erantzunak abiarazi ditzan</strong>."
+      description_html: "<strong>Webhook</strong> batek aukera ematen dio Pirtchi zure aplikazioari aukeratutako gertaeren <strong>jakinarazpenak denbora errealean</strong> bidaltzeko, zure aplikazioak <strong>automatikoki erantzunak abiarazi ditzan</strong>."
       disable: Desgaitu
       disabled: Desgaituta
       edit: Editatu amaiera-puntua
@@ -1527,14 +1527,14 @@ eu:
       body: Duela gutxi moderatzaile gutxi aritu direla eta, %{instance} instantziako izen-emateek eskuzko berrikuspena beharko dute automatikoki, %{instance} instantzia eragile okerren plataforma gisa erabili dadin ekiditeko. Izen-emate irekiak berriro gai ditzakezu nahi duzunean.
       subject: "%{instance} instantziako izen-emateek onarpena beharko dute orain"
     end_of_support_out_of_support_warning:
-      body: Zure zerbitzarian erabiltzen ari den Mastodonen bertsioak ez du laguntzarik jada. Lehenbailehen eguneratzea gomendatzen dizugu!
-      subject: "%{instance} zerbitzarian erabilitako Mastodon %{branch} bertsioak ez du laguntzarik jada!"
+      body: Zure zerbitzarian erabiltzen ari den Pirtchen bertsioak ez du laguntzarik jada. Lehenbailehen eguneratzea gomendatzen dizugu!
+      subject: "%{instance} zerbitzarian erabilitako Pirtch %{branch} bertsioak ez du laguntzarik jada!"
     end_of_support_three_months_warning:
-      body: Zure zerbitzarian erabiltzen ari den Mastodonen bertsioak laguntza galduko du 3 hilabete barru. Agian adar berriago batera eguneratu nahiko duzu aldez aurretik.
-      subject: "%{instance} zerbitzarian erabilitako Mastodon %{branch} bertsioaren laguntza 3 hilabete barru amaituko da."
+      body: Zure zerbitzarian erabiltzen ari den Pirtchen bertsioak laguntza galduko du 3 hilabete barru. Agian adar berriago batera eguneratu nahiko duzu aldez aurretik.
+      subject: "%{instance} zerbitzarian erabilitako Pirtch %{branch} bertsioaren laguntza 3 hilabete barru amaituko da."
     end_of_support_two_weeks_warning:
-      body: Zure zerbitzarian erabiltzen ari den Mastodonen bertsioak laguntza galduko du 2 aste barru. Aldez aurretik adar berriago batera eguneratzea gomendatzen dizugu.
-      subject: "%{instance} zerbitzarian erabilitako Mastodon %{branch} bertsioaren laguntza 2 aste barru amaituko da."
+      body: Zure zerbitzarian erabiltzen ari den Pirtchen bertsioak laguntza galduko du 2 aste barru. Aldez aurretik adar berriago batera eguneratzea gomendatzen dizugu.
+      subject: "%{instance} zerbitzarian erabilitako Pirtch %{branch} bertsioaren laguntza 2 aste barru amaituko da."
     new_appeal:
       actions:
         delete_statuses: bidalketak ezabatzea
@@ -1548,7 +1548,7 @@ eu:
       next_steps: Apelazioa onartu dezakezu moderazio erabakia desegiteko, edo ez ikusia egin.
       subject: "%{username} erabiltzailea %{instance} instantziako moderazio erabaki bat apelatzen ari da"
     new_critical_software_updates:
-      body: Mastodon-en bertsio kritiko berriak kaleratu dira, agian lehenbailehen eguneratu nahi duzu!
+      body: Pirtch-en bertsio kritiko berriak kaleratu dira, agian lehenbailehen eguneratu nahi duzu!
       subject: "%{instance} ek eguneraketa kritikoak eskuragarri ditu!"
     new_moderation_suggestions:
       body: Zure zerbitzaria harpidetuta dagoen moderazio-zerrendek iradokizun berriak argitaratu dituzte.
@@ -1564,8 +1564,8 @@ eu:
       body_remote: "%{domain} domeinuko norbaitek %{target} salatu du"
       subject: Salaketa berria %{instance} instantzian (#%{id})
     new_software_updates:
-      body: Mastodon bertsio berria atera da, eguneratu nahiko duzu, ezta!
-      subject: Mastodon bertsio berriak %{instance} rentzat eskuragarri daude!
+      body: Pirtch bertsio berria atera da, eguneratu nahiko duzu, ezta!
+      subject: Pirtch bertsio berriak %{instance} rentzat eskuragarri daude!
     new_trends:
       body: 'Ondorengo elementuak berrikusi behar dira publikoki bistaratu aurretik:'
       new_trending_links:
@@ -1588,7 +1588,7 @@ eu:
     boosting_preferences: Bultzaden hobespenak
     boosting_preferences_info_html: "<strong>Aholkua:</strong> Ezarpenak edozein direla ere, <kbd>Shift</kbd> + <kbd>Klik</kbd> %{icon} Bultzada ikonoan sakatzeak berehala emango dio bultzada."
     localization:
-      body: Mastodon boluntarioek itzultzen dute.
+      body: Pirtch boluntarioek itzultzen dute.
       guide_link: https://crowdin.com/project/mastodon
       guide_link_text: Edonork lagundu dezake.
     sensitive_content: Eduki hunkigarria
@@ -1626,9 +1626,9 @@ eu:
     delete_account: Ezabatu kontua
     delete_account_html: Kontua ezabatu nahi baduzu, <a href="%{path}">jarraitu hemen</a>. Berrestea eskatuko zaizu.
     description:
-      prefix_invited_by_user: "@%{name} erabiltzaileak Mastodon zerbitzari honetara elkartzera gonbidatzen zaitu!"
-      prefix_sign_up: Eman izena Mastodon-en!
-      suffix: Kontu bat baduzu, jendeari jarraitu ahal izango diozu, bidalketak sortu eta Mastodon zein kanpoko zerbitzarietako erabiltzaileekin elkarrizketan aritu!
+      prefix_invited_by_user: "@%{name} erabiltzaileak Pirtch zerbitzari honetara elkartzera gonbidatzen zaitu!"
+      prefix_sign_up: Eman izena Pirtch-en!
+      suffix: Kontu bat baduzu, jendeari jarraitu ahal izango diozu, bidalketak sortu eta Pirtch zein kanpoko zerbitzarietako erabiltzaileekin elkarrizketan aritu!
     didnt_get_confirmation: Ez al duzu berrespen-esteka jaso?
     dont_have_your_security_key: Ez daukazu zure segurtasun gakoa?
     forgot_password: Pasahitza ahaztu duzu?
@@ -1668,8 +1668,8 @@ eu:
     setup:
       correct_email: Helbide zuzena
       email_below_hint_html: Begiratu zure spameko karpetan, edo eskatu beste bat. Zure helbide elektronikoa zuzen dezakezu oker badago.
-      email_settings_hint_html: Egin klik %{email} helbidera bidali dizugun estekan Mastodon erabiltzen hasteko. Hemen itxarongo dugu.
-      email_settings_hint_wait_html: Zure eskaera berrikusten ari dira. Laster mezu bat jaso beharko zenuke %{email} helbidean. Jasotzean, egin klik estekan Mastodon erabiltzen hasteko. Hemen itxarongo dugu.
+      email_settings_hint_html: Egin klik %{email} helbidera bidali dizugun estekan Pirtch erabiltzen hasteko. Hemen itxarongo dugu.
+      email_settings_hint_wait_html: Zure eskaera berrikusten ari dira. Laster mezu bat jaso beharko zenuke %{email} helbidean. Jasotzean, egin klik estekan Pirtch erabiltzen hasteko. Hemen itxarongo dugu.
       link_not_received: Ez duzu estekarik jaso?
       new_confirmation_instructions_sent: Minutu gutxiren buruan baieztapen-esteka duen mezu elektroniko bat jasoko duzu!
       title: Begiratu zure sarrera-ontzia
@@ -1681,7 +1681,7 @@ eu:
       title: "%{domain}-(e)an saioa hasi"
     sign_up:
       manual_review: "%{domain}-(e)n eginiko izen-emateak gure moderatzaileek eskuz aztertzen dituzte. Zure izen-ematea prozesatzen lagun gaitzazun, idatz ezazu zertxobait zuri buruz eta azaldu zergatik nahi duzun %{domain}-(e)n kontu bat."
-      preamble: Mastodon zerbitzari honetako kontu batekin, aukera izango duzu fedibertsoko edozein pertsona jarraitzeko, ez dio axola kontua non ostatatua dagoen.
+      preamble: Pirtch zerbitzari honetako kontu batekin, aukera izango duzu fedibertsoko edozein pertsona jarraitzeko, ez dio axola kontua non ostatatua dagoen.
       title: "%{domain} zerbitzariko kontua prestatuko dizugu."
     status:
       account_status: Kontuaren egoera
@@ -1697,7 +1697,7 @@ eu:
     user_privacy_agreement_html: <a href="%{privacy_policy_path}" target="_blank">pribatutasun-politika</a> irakurri dut eta onartzen dut
   author_attribution:
     example_title: Testu-lagina
-    hint_html: Berriak edo blog-artikuluak idazten dituzu Mastodonetik kanpo? Kontrolatu nola aitortzen zaizun egiletza Mastodonen partekatzen direnean.
+    hint_html: Berriak edo blog-artikuluak idazten dituzu Pirtchetik kanpo? Kontrolatu nola aitortzen zaizun egiletza Pirtchen partekatzen direnean.
     instructions: 'Ziurtatu kode hau zure artikuluaren HTMLan dagoela:'
     more_from_html: "%{name} erabiltzaileaz gehiago jakin"
     s_blog: "%{name}(r)en bloga"
@@ -1805,9 +1805,9 @@ eu:
       subject: Berretsi zure helbide elektronikoa
       title: "%{name}(r)en eguneraketak posta elektronikoz jaso?"
     notification:
-      create_account: Sortu Mastodon kontu bat
+      create_account: Sortu Pirtch kontu bat
       footer:
-        privacy_html: Mezuak %{domain} zerbitzaritik bidaltzen dira, Mastodonekin dabilen zerbitzari batetik. Zerbitzari honek zure datu pertsonalak nola tratatzen dituen jakiteko, ikusi <a href="%{privacy_policy_path}">Pribatutasun-politika</a>.
+        privacy_html: Mezuak %{domain} zerbitzaritik bidaltzen dira, Pirtchekin dabilen zerbitzari batetik. Zerbitzari honek zure datu pertsonalak nola tratatzen dituen jakiteko, ikusi <a href="%{privacy_policy_path}">Pribatutasun-politika</a>.
         reason_for_email_html: Mezu hau jasotzen ari zara %{name}(r)en eguneraketak posta elektronikoz jasotzea aukeratu duzulako. Ez duzu mezu hauek jaso nahi? <a href="%{unsubscribe_path}">Kendu harpidetza</a>
       interact_with_this_post:
         one: Elkarreragin bidalketa honekin eta aurkitu antzeko gehiago.
@@ -1850,7 +1850,7 @@ eu:
       title: Orri hau ez da zuzena
     '503': Orria ezin izan da zerbitzatu zerbitzariaren behin behineko arazo bat dela eta.
     go_home: Joan hasierara
-    noscript_html: Mastodon web aplikazioa erabiltzeko, gaitu JavaScript. Bestela, probatu Mastodon plataformarako <a href="%{apps_path}">aplikazio natibo</a>ren bat.
+    noscript_html: Pirtch web aplikazioa erabiltzeko, gaitu JavaScript. Bestela, probatu Pirtch plataformarako <a href="%{apps_path}">aplikazio natibo</a>ren bat.
   existing_username_validator:
     not_found: ezin izan da izen hori duen kide lokalik aurkitu
     not_found_multiple: ezin izan dira aurkitu %{usernames}
@@ -2138,10 +2138,10 @@ eu:
     collection_update:
       title_html: "%{name}(e)k zu zauden bilduma bat eguneratu du"
     generic:
-      sign_in: Hasi saioa Mastodonen web-aplikazioan
-      summary_html: Mastodonen bertsio berriena onartzen ez duen aplikazio batean zaude. %{link} funtzionalitate guztiak izateko.
+      sign_in: Hasi saioa Pirtchen web-aplikazioan
+      summary_html: Pirtchen bertsio berriena onartzen ez duen aplikazio batean zaude. %{link} funtzionalitate guztiak izateko.
     moderation_warning:
-      summary_html: Mastodonen bertsio berriena onartzen ez duen aplikazio batean zaude. %{link}.
+      summary_html: Pirtchen bertsio berriena onartzen ez duen aplikazio batean zaude. %{link}.
       title: Moderazio-abisu bat jaso duzu.
     severed_relationships:
       summary_html: "%{from} zerbitzariko administratzaile batek %{target} kanporatu du; horrek esan nahi du ezin duzula haren eguneraketarik jaso edo harekin elkarreragin. %{link} galdutako harremanen zerrenda eskuratzeko."
@@ -2242,14 +2242,14 @@ eu:
     public_timelines: Denbora-lerro publikoak
   privacy:
     email_subscriptions: Bidali bidalketak posta elektronikoz
-    email_subscriptions_hint_html: Gehitu zure profilean saioa hasi gabeko erabiltzaileentzat agertzen den posta elektroniko bidezko izen-emate inprimaki bat. Bisitariek beren helbide elektronikoa idatzi eta onartzen dutenean, Mastodonek zure bidalketa publikoen eguneraketak bidaliko ditu posta elektronikoz.
-    hint_html: "<strong>Pertsonalizatu nola nahi duzun zure profila eta argitalpenak aurkitzea.</strong> Mastodonen hainbat ezaugarri gaituta daudenean lagungarri izan dakizkizuke publiko zabalago batera iristeko. Hartu une bat ezarpen horiek berrikusteko, zure erabilerara egokitzen direla ziurtatzeko."
+    email_subscriptions_hint_html: Gehitu zure profilean saioa hasi gabeko erabiltzaileentzat agertzen den posta elektroniko bidezko izen-emate inprimaki bat. Bisitariek beren helbide elektronikoa idatzi eta onartzen dutenean, Pirtchek zure bidalketa publikoen eguneraketak bidaliko ditu posta elektronikoz.
+    hint_html: "<strong>Pertsonalizatu nola nahi duzun zure profila eta argitalpenak aurkitzea.</strong> Pirtchen hainbat ezaugarri gaituta daudenean lagungarri izan dakizkizuke publiko zabalago batera iristeko. Hartu une bat ezarpen horiek berrikusteko, zure erabilerara egokitzen direla ziurtatzeko."
     privacy: Pribatutasuna
     privacy_hint_html: Kontrolatu besteen onurarako zenbat partekatu nahi duzun. Jendeak profil interesgarriak eta aplikazio apartak aurki ditzazke zuk nor jarraitzen duzun eta argitaratzeko darabilzun aplikazioak ikustean, baina baliteke ezkutuan mantentzea nahiago izatea.
     reach: Irismena
     reach_hint_html: Kontrolatu jende berriak zu jarrai eta aurki zaitzakeen. Zure mezuak Arakatu pantailan agertzea nahi duzu? Beste pertsona batzuek nor jarraitzeko gomendioetan zu ikus zaitzaten nahi duzu? Automatikoki onartu nahi dituzu jarraitzaile berri guztiak, edo bakoitzaren gainean erabaki?
     search: Bilatu
-    search_hint_html: Kontrolatu nola aurki zaitzaketen. Nahi duzu jendeak publikoki argitaratu duzunagatik aurki zaitzala? Nahi duzu Mastodonetik kanpoko pertsonek weba arakatzean zure profila aurki dezatela? Kontuan izan bilaketa-motor guztien erabateko bazterketa ezin dela bermatu jendaurreko informaziorako.
+    search_hint_html: Kontrolatu nola aurki zaitzaketen. Nahi duzu jendeak publikoki argitaratu duzunagatik aurki zaitzala? Nahi duzu Pirtchetik kanpoko pertsonek weba arakatzean zure profila aurki dezatela? Kontuan izan bilaketa-motor guztien erabateko bazterketa ezin dela bermatu jendaurreko informaziorako.
     title: Pribatutasuna eta irismena
   privacy_policy:
     title: Pribatutasun politika
@@ -2328,7 +2328,7 @@ eu:
     current_session: Uneko saioa
     date: Data
     description: "%{browser} - %{platform}"
-    explanation: Zure Mastodon kontuan saioa hasita duten nabigatzaileak daude.
+    explanation: Zure Pirtch kontuan saioa hasita duten nabigatzaileak daude.
     ip: IP-a
     platforms:
       adobe_air: Adobe Air
@@ -2354,7 +2354,7 @@ eu:
     aliases: Kontuaren ezizenak
     appearance: Itxura
     authorized_apps: Baimendutako aplikazioak
-    back: Itzuli Mastodon-era
+    back: Itzuli Pirtch-era
     development: Garapena
     edit_profile: Editatu profila
     export: Esportatu
@@ -2428,9 +2428,9 @@ eu:
       direct: Aipu pribatua
       private: Jarraitzaileentzat soilik
       public: Publikoa
-      public_long: Mastodonen dagoen edo ez dagoen edonor
+      public_long: Pirtchen dagoen edo ez dagoen edonor
       unlisted: Ikusgarritasun mugatua
-      unlisted_long: Ezkutatuta Mastodon bilaketen emaitzetatik, joeretatik, eta denbora-lerro publikoetatik
+      unlisted_long: Ezkutatuta Pirtch bilaketen emaitzetatik, joeretatik, eta denbora-lerro publikoetatik
   statuses_cleanup:
     enabled: Ezabatu bidalketa zaharrak automatikoki
     enabled_hint: Zure bidalketa zaharrak automatikoki ezabatzen ditu zehazturiko denbora mugara iristean, beheko baldintza bat betetzen ez bada
@@ -2481,7 +2481,7 @@ eu:
     review_link: Berrikusi zerbitzu-baldintzak
     title: "%{domain} zerbitzariaren zerbitzu-baldintzak aldatzen ari dira"
   themes:
-    default: Mastodon
+    default: Pirtch
   time:
     formats:
       default: "%Y(e)ko %b %d, %H:%M"
@@ -2507,7 +2507,7 @@ eu:
     recovery_codes_regenerated: Berreskuratze kodeak ongi sortu dira
     recovery_instructions_html: Zure telefonora sarbidea galtzen baduzu, beheko berreskuratze kode bat erabili dezakezu kontura berriro sartu ahal izateko. <strong>Gore barreskuratze kodeak toki seguruan</strong>. Adibidez inprimatu eta dokumentu garrantzitsuekin batera gorde.
     resume_app_authorization: Jarraitu aplikazioaren baimentzearekin
-    role_requirement: "%{domain} zerbitzariak bi urratseko autentifikazioa konfiguratzea eskatzen dizu Mastodon erabili aurretik."
+    role_requirement: "%{domain} zerbitzariak bi urratseko autentifikazioa konfiguratzea eskatzen dizu Pirtch erabili aurretik."
     webauthn: Segurtasun gakoak
   unsubscriptions:
     create:
@@ -2516,7 +2516,7 @@ eu:
         confirmation_html: Ez duzu %{name}(r)en mezurik jasoko aurrerantzean.
       title: Harpidetza kendu da
       user:
-        confirmation_html: Ez duzu %{domain} zerbitzariko Mastodonen %{type} jasoko aurrerantzean.
+        confirmation_html: Ez duzu %{domain} zerbitzariko Pirtchen %{type} jasoko aurrerantzean.
     notification_emails:
       favourite: gogokoen jakinarazpen-mezuak
       follow: jarraitzaileen jakinarazpen-mezuak
@@ -2529,7 +2529,7 @@ eu:
         confirmation_html: Ez duzu mezurik jasoko kontu honek bidalketa berriak argitaratzen dituenean.
         title: Kendu %{name}(r)en harpidetza?
       user:
-        confirmation_html: Ez duzu %{domain} zerbitzariko Mastodonen %{type} jasoko.
+        confirmation_html: Ez duzu %{domain} zerbitzariko Pirtchen %{type} jasoko.
         title: Kendu %{type} harpidetza?
   user_mailer:
     announcement_published:
@@ -2548,7 +2548,7 @@ eu:
       subtitle: Zure apelazioa baztertu da.
       title: Apelazioa baztertuta
     backup_ready:
-      explanation: Mastodon kontuaren babeskopia osoa eskatu duzu.
+      explanation: Pirtch kontuaren babeskopia osoa eskatu duzu.
       extra: Deskargatzeko prest!
       subject: Zure artxiboa deskargatzeko prest dago
       title: Artxiboa jasotzea
@@ -2617,7 +2617,7 @@ eu:
       apps_android_action: Eskuratu Google Play-en
       apps_ios_action: Deskargatu App Store-n
       apps_step: Deskargatu gure aplikazio ofizialak.
-      apps_title: Mastodon-en aplikazioak
+      apps_title: Pirtch-en aplikazioak
       checklist_subtitle: 'Murgil zaitez sare sozialen aro berri honetan:'
       checklist_title: Ongietorrien kontrol-zerrenda
       edit_profile_action: Pertsonalizatu
@@ -2625,16 +2625,16 @@ eu:
       edit_profile_title: Pertsonalizatu profila
       explanation: Hona hasteko aholku batzuk
       feature_action: Informazio gehiago
-      feature_audience: Mastodon-ek hartzaileak kudeatzeko aukera paregabea eskaintzen dizu tartean inor egon gabe. Mastodon zeure azpiegituran inplementatua izanik, lineako beste edozein Mastodon zerbitzarko edonor jarrai dezakezu, baita edonork zeu jarraitu ere. Soilik zeure kontrolpean.
+      feature_audience: Pirtch-ek hartzaileak kudeatzeko aukera paregabea eskaintzen dizu tartean inor egon gabe. Pirtch zeure azpiegituran inplementatua izanik, lineako beste edozein Pirtch zerbitzarko edonor jarrai dezakezu, baita edonork zeu jarraitu ere. Soilik zeure kontrolpean.
       feature_audience_title: Bildu hartzaileak uste osoarekin
-      feature_control: Aski ondo dakizu zer ikusi nahi duzun hasierako jarioan. Denbora galarazten duten algoritmorik edo iragarkirik gabe. Jarraitu beste Mastodon zerbitzarietako edozein kontu bakarretik eta jaso bere argitalpenak ordena kronologikoan. Zure interneteko txokoa zu bezala izan dadila.
+      feature_control: Aski ondo dakizu zer ikusi nahi duzun hasierako jarioan. Denbora galarazten duten algoritmorik edo iragarkirik gabe. Jarraitu beste Pirtch zerbitzarietako edozein kontu bakarretik eta jaso bere argitalpenak ordena kronologikoan. Zure interneteko txokoa zu bezala izan dadila.
       feature_control_title: Egon zure denbora-lerroaren kontrolpean
-      feature_creativity: Mastodon-ek audioa, bideoa edo irudia duen argitalpenak, erabilerraztasun-azalpenak, inkestak, edukiaren abisuak, abatar animatuak, emoji pertsonalizatuak, miniaturen mozketaren kontrola eta funtzio gehiago onartzen ditu, linean aditzera eman zaitezen laguntzeko. Artea, musika edo podcastak partekatzen badituzu, Mastodon hortxe duzu.
+      feature_creativity: Pirtch-ek audioa, bideoa edo irudia duen argitalpenak, erabilerraztasun-azalpenak, inkestak, edukiaren abisuak, abatar animatuak, emoji pertsonalizatuak, miniaturen mozketaren kontrola eta funtzio gehiago onartzen ditu, linean aditzera eman zaitezen laguntzeko. Artea, musika edo podcastak partekatzen badituzu, Pirtch hortxe duzu.
       feature_creativity_title: Sormen paregabea
-      feature_moderation: Mastodon-ek erabakiak hartzeko ahalmena dakar bueltan. Zerbitzari bakoitzak bere arau eta murrizketa propioak sortzen ditu, lokalki indarrean jartzen dira eta ez orokorki korporazioen sare-sozialen gisa. Era honetara, jende talde ezberdinen mesedeak asetzeko malguago bilakatzen da. Batu bertako arauekin ados zauden zerbitzari batera edo ostatatu zeurea.
+      feature_moderation: Pirtch-ek erabakiak hartzeko ahalmena dakar bueltan. Zerbitzari bakoitzak bere arau eta murrizketa propioak sortzen ditu, lokalki indarrean jartzen dira eta ez orokorki korporazioen sare-sozialen gisa. Era honetara, jende talde ezberdinen mesedeak asetzeko malguago bilakatzen da. Batu bertako arauekin ados zauden zerbitzari batera edo ostatatu zeurea.
       feature_moderation_title: Moderazioa behar lukeen bezalaxe
       follow_action: Jarraitu
-      follow_step: Jende interesgarria jarraitzean datza Mastodon.
+      follow_step: Jende interesgarria jarraitzean datza Pirtch.
       follow_title: Pertsonalizatu hasierako jarioa
       follows_subtitle: Jarraitu kontu ospetsuak
       follows_title: Nor jarraitu
@@ -2648,10 +2648,10 @@ eu:
       post_action: Idatzi
       post_step: Agurtu munduari testu, argazki, bideo zein inkesta batekin.
       post_title: Idatzi zeure lehen argitalpena
-      share_step: Esaiezu lagunei nola aurki zaitzaketen Mastodon-en.
-      share_title: Partekatu Mastodon profila
+      share_step: Esaiezu lagunei nola aurki zaitzaketen Pirtch-en.
+      share_title: Partekatu Pirtch profila
       sign_in_action: Hasi saioa
-      subject: Ongi etorri Mastodon-era
+      subject: Ongi etorri Pirtch-era
       title: Ongi etorri, %{name}!
   users:
     follow_limit_reached: Ezin dituzu %{limit} pertsona baino gehiago jarraitu
@@ -2668,7 +2668,7 @@ eu:
   verification:
     extra_instructions_html: <strong>Aholkua:</strong> webguneko esteka ikusezina izan daiteke. Muina <code>rel="me"</code> da, erabiltzaileak sortutako edukia duten webguneetan beste inor zure burutzat aurkeztea eragozten duena. <code>a</code> beharrean <code>esteka</code> motako etiketa bat ere erabil dezakezu orriaren goiburuan, baina HTMLak erabilgarri egon behar du JavaScript exekutatu gabe.
     here_is_how: Argibidea
-    hint_html: "<strong>Mastodonen nortasun-egiaztapena guztiontzat da.</strong> Web estandar irekietan oinarritua, orain eta betiko doan. Behar duzun guztia jendeak ezagutzen duen webgune pertsonal bat da. Mastodon profiletik webgune honetara estekatzen duzunean, webguneak Mastodon profilera estekatzen duela egiaztatuko dugu eta adierazle bat erakutsiko du."
+    hint_html: "<strong>Pirtchen nortasun-egiaztapena guztiontzat da.</strong> Web estandar irekietan oinarritua, orain eta betiko doan. Behar duzun guztia jendeak ezagutzen duen webgune pertsonal bat da. Pirtch profiletik webgune honetara estekatzen duzunean, webguneak Pirtch profilera estekatzen duela egiaztatuko dugu eta adierazle bat erakutsiko du."
     instructions_html: Kopiatu eta itsatsi ondoko kodea zure webguneko HTMLan. Ondoren, gehitu zure webgunearen helbidea zure profileko eremu gehigarrietako batean, "Editatu profila" fitxatik eta gorde aldaketak.
     verification: Egiaztaketa
     verified_links: Zure lotura egiaztatuak
@@ -2691,5 +2691,5 @@ eu:
     not_supported: Nabigatzaile honek ez ditu segurtasun gakoak onartzen
     registered_on: "%{date}(e)an erregistratua"
   wrapstodon:
-    description: Begira nola erabili duen Mastodon %{name}(e)k urte honetan!
+    description: Begira nola erabili duen Pirtch %{name}(e)k urte honetan!
     title: "%{year}(e)ko Wrapstodona, %{name}(e)rentzat"

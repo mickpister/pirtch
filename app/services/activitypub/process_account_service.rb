@@ -42,7 +42,7 @@ class ActivityPub::ProcessAccountService < BaseService
     @request_id = request_id || "#{Time.now.utc.to_i}-#{@username}@#{@domain}"
 
     with_redis_lock("process_account:#{@uri}") do
-      # Now that Mastodon supports renaming accounts, assume URI is the most
+      # Now that Pirtch supports renaming accounts, assume URI is the most
       # stable/trustworthy identifier.
       @account ||= Account.remote.find_by(uri: @uri) # rubocop:disable Rails/FindByOrAssignmentMemoization
 
@@ -109,7 +109,7 @@ class ActivityPub::ProcessAccountService < BaseService
       @account.update!(username: @username, domain: @domain)
     rescue ActiveRecord::RecordInvalid, ActiveRecord::RecordNotUnique
       # This account (identified by ActivityPub `id`) is being renamed to a handle that was
-      # previously known by this Mastodon server as a different account…
+      # previously known by this Pirtch server as a different account…
 
       rename_conflicting_account!
 
@@ -132,7 +132,7 @@ class ActivityPub::ProcessAccountService < BaseService
     @username, @domain = split_acct(@json['webfinger']) if @json['webfinger'].present? && @json['webfinger'].is_a?(String)
 
     if @username.blank? || @domain.blank?
-      raise Error, "Actor #{@uri} has no `preferredUsername`, and either a bogus or missing `webfinger`, which is a requirement for Mastodon compatibility" if @json['preferredUsername'].blank?
+      raise Error, "Actor #{@uri} has no `preferredUsername`, and either a bogus or missing `webfinger`, which is a requirement for Pirtch compatibility" if @json['preferredUsername'].blank?
 
       Rails.logger.debug { "Actor #{@uri} has an invalid `webfinger` value, falling back to `preferredUsername`" } if @json['webfinger'].present?
       @username = @json['preferredUsername']
@@ -270,7 +270,7 @@ class ActivityPub::ProcessAccountService < BaseService
       @account.avatar_remote_url = avatar_url || '' unless skip_download?
       @account.avatar = nil if @account.avatar_remote_url.blank?
       @account.avatar_description = avatar_description || ''
-    rescue Mastodon::UnexpectedResponseError, *Mastodon::HTTP_CONNECTION_ERRORS
+    rescue Pirtch::UnexpectedResponseError, *Pirtch::HTTP_CONNECTION_ERRORS
       RedownloadAvatarWorker.perform_in(rand(PROCESSING_DELAY), @account.id)
     end
     begin
@@ -278,7 +278,7 @@ class ActivityPub::ProcessAccountService < BaseService
       @account.header_remote_url = header_url || '' unless skip_download?
       @account.header = nil if @account.header_remote_url.blank?
       @account.header_description = header_description || ''
-    rescue Mastodon::UnexpectedResponseError, *Mastodon::HTTP_CONNECTION_ERRORS
+    rescue Pirtch::UnexpectedResponseError, *Pirtch::HTTP_CONNECTION_ERRORS
       RedownloadHeaderWorker.perform_in(rand(PROCESSING_DELAY), @account.id)
     end
     @account.statuses_count    = outbox_total_items    if outbox_total_items.present?
@@ -502,7 +502,7 @@ class ActivityPub::ProcessAccountService < BaseService
     total_items = collection.is_a?(Hash) && collection['totalItems'].present? && collection['totalItems'].is_a?(Numeric) ? collection['totalItems'] : nil
     has_first_page = collection.is_a?(Hash) && collection['first'].present?
     @collections[type] = [total_items, has_first_page]
-  rescue *Mastodon::HTTP_CONNECTION_ERRORS, Mastodon::LengthValidationError
+  rescue *Pirtch::HTTP_CONNECTION_ERRORS, Pirtch::LengthValidationError
     @collections[type] = [nil, nil]
   end
 

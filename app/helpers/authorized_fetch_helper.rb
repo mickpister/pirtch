@@ -13,14 +13,14 @@ module AuthorizedFetchHelper
   end
 
   def authorized_fetch_mode?
-    authorized_fetch_mode == 'all' || Rails.configuration.x.mastodon.limited_federation_mode
+    authorized_fetch_mode == 'all' || Rails.configuration.x.pirtch.limited_federation_mode
   end
 
   def actors_require_signature?
-    %w(actors all).include?(authorized_fetch_mode) || Rails.configuration.x.mastodon.limited_federation_mode
+    %w(actors all).include?(authorized_fetch_mode) || Rails.configuration.x.pirtch.limited_federation_mode
   end
 
   def authorized_fetch_overridden?
-    ENV.key?('AUTHORIZED_FETCH') || Rails.configuration.x.mastodon.limited_federation_mode
+    ENV.key?('AUTHORIZED_FETCH') || Rails.configuration.x.pirtch.limited_federation_mode
   end
 end

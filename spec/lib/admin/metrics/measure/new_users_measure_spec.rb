@@ -14,12 +14,12 @@ RSpec.describe Admin::Metrics::Measure::NewUsersMeasure do
       before do
         travel_to 2.days.ago do
           # We specify the `id` because `travel_to` doesn't affect the database
-          3.times { Fabricate :account, id: Mastodon::Snowflake.id_at(Time.now.utc) }
+          3.times { Fabricate :account, id: Pirtch::Snowflake.id_at(Time.now.utc) }
         end
 
         travel_to 1.day.ago do
           # We specify the `id` because `travel_to` doesn't affect the database
-          2.times { Fabricate :account, id: Mastodon::Snowflake.id_at(Time.now.utc) }
+          2.times { Fabricate :account, id: Pirtch::Snowflake.id_at(Time.now.utc) }
         end
 
         Fabricate :user

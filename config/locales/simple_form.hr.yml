@@ -11,7 +11,7 @@ hr:
         password: Mora biti najmanje 8 znakova
         username: Mora sadržavati samo slova, brojeve i _
       imports:
-        data: CSV datoteka izvezena iz drugog Mastodonovog poslužitelja
+        data: CSV datoteka izvezena iz drugog Pirtchovog poslužitelja
     labels:
       account_warning_preset:
         title: Naslov

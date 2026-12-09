@@ -54,7 +54,7 @@ RSpec.describe AddAccountToCollectionService do
       it 'raises an error' do
         expect do
           subject.call(collection, account)
-        end.to raise_error(Mastodon::NotPermittedError)
+        end.to raise_error(Pirtch::NotPermittedError)
       end
     end
   end

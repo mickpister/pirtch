@@ -27,7 +27,7 @@
 end
 
 %w(
-  mastodon
+  pirtch
   mastadon
 ).each do |str|
   UsernameBlock.create_with(username: str, exact: false).find_or_create_by(username: str)

@@ -1,4 +1,4 @@
-/* This plugin provides the `virtual:mastodon-sw-locales` import
+/* This plugin provides the `virtual:pirtch-sw-locales` import
    which exports translations for every locales, but only with the
    keys defined below.
    This is used by the notifications code in the service-worker, to
@@ -39,14 +39,14 @@ const KEEP_KEYS = [
   'notifications.group',
 ];
 
-export function MastodonServiceWorkerLocales(): Plugin {
-  const virtualModuleId = 'virtual:mastodon-sw-locales';
+export function PirtchServiceWorkerLocales(): Plugin {
+  const virtualModuleId = 'virtual:pirtch-sw-locales';
   const resolvedVirtualModuleId = '\0' + virtualModuleId;
 
   let config: ResolvedConfig;
 
   return {
-    name: 'mastodon-sw-locales',
+    name: 'pirtch-sw-locales',
     configResolved(resolvedConfig) {
       config = resolvedConfig;
     },
@@ -60,7 +60,7 @@ export function MastodonServiceWorkerLocales(): Plugin {
     load(id) {
       if (id === resolvedVirtualModuleId) {
         const filteredLocales: Record<string, Record<string, string>> = {};
-        const localesPath = path.resolve(config.root, 'mastodon/locales');
+        const localesPath = path.resolve(config.root, 'pirtch/locales');
 
         const filenames = fs.readdirSync(localesPath);
 

@@ -19,7 +19,7 @@ class ActivityPub::FetchRemoteActorService < BaseService
       else
         body_to_json(prefetched_body, compare_id: uri)
       end
-    rescue Mastodon::UnexpectedResponseError => e
+    rescue Pirtch::UnexpectedResponseError => e
       queue_deletion!(uri) if e.response.code == 410
 
       raise Error, "Error fetching actor JSON at #{uri} (HTTP #{e.response.code})"
@@ -31,7 +31,7 @@ class ActivityPub::FetchRemoteActorService < BaseService
     raise Error, "Unsupported JSON-LD context for document #{uri}" unless supported_context?
     raise Error, "Unexpected object type for actor #{uri} (expected any of: #{SUPPORTED_TYPES})" unless expected_type?
     raise Error, "Actor #{uri} has moved to #{@json['movedTo']}" if break_on_redirect && @json['movedTo'].present?
-    raise Error, "Actor #{uri} has neither 'preferredUsername' nor `webfinger`, which is a requirement for Mastodon compatibility" if @json['preferredUsername'].blank? && @json['webfinger'].blank?
+    raise Error, "Actor #{uri} has neither 'preferredUsername' nor `webfinger`, which is a requirement for Pirtch compatibility" if @json['preferredUsername'].blank? && @json['webfinger'].blank?
 
     @uri = @json['id']
 
